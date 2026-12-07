@@ -1,0 +1,352 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sport in Niamey’s refugee sites | Two field visits</title>
+<style>:root {
+  color-scheme: light;
+  --page: #f6f3e9;
+  --surface: #fffdf6;
+  --ink: #202b23;
+  --muted: #4d594f;
+  --green: #173c30;
+  --deep: #102e25;
+  --line: #a8ad9a;
+  --tint: #e7eddf;
+  --sand: #f1e8d5;
+  --gold: #f4d593;
+  --serif: Georgia, 'Times New Roman', serif;
+}
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+html { font: 100%/1.62 system-ui, sans-serif; background: var(--page); color: var(--ink); }
+body { margin: 0; overflow-wrap: anywhere; }
+:focus-visible { outline: 3px solid #8a3018; outline-offset: 4px; }
+h1, h2, h3, h4, p, figure { margin: 0; }
+p + p { margin-top: 1em; }
+h1, h2, h3 { font-family: var(--serif); font-weight: 400; line-height: 1.12; }
+h1 { font-size: clamp(2.8rem, 6vw, 5.6rem); max-width: 12ch; letter-spacing: -.055em; }
+h2 { font-size: clamp(1.9rem, 4vw, 3.4rem); letter-spacing: -.036em; }
+h3 { font-size: clamp(1.68rem, 3.2vw, 2.7rem); letter-spacing: -.025em; }
+a { color: var(--green); text-decoration-thickness: .08em; text-underline-offset: .22em; }
+a:hover { text-decoration-thickness: .16em; }
+button, select, .button { font: inherit; }
+button, .button, select {
+  min-height: 44px; border: 1px solid var(--green); color: var(--green);
+  background: var(--surface); border-radius: 4px;
+}
+button, .button { padding: .55rem .95rem; font-weight: 650; cursor: pointer; }
+.button { display: inline-flex; align-items: center; text-decoration: none; }
+.filled { background: var(--green); color: var(--surface); }
+.filled:hover { background: var(--deep); }
+.quiet:hover { background: var(--tint); }
+.frame { width: min(78rem, calc(100% - clamp(2rem, 8vw, 8rem))); margin-inline: auto; }
+.skip { position: absolute; z-index: 3; top: .5rem; left: .5rem; transform: translateY(-150%); padding: .65rem; background: var(--surface); }
+.skip:focus { transform: none; }
+.masthead { border-bottom: 1px solid var(--line); }
+.mast-inner { display: flex; gap: .25rem 2rem; flex-wrap: wrap; justify-content: space-between; padding-block: .95rem; }
+.mast-title { font-family: var(--serif); font-size: 1.16rem; font-weight: bold; }
+.edition { color: var(--muted); font-size: .9rem; }
+.hero { display: grid; grid-template-columns: 1.55fr 1fr; gap: clamp(1.25rem, 6vw, 6rem); align-items: end; padding-block: clamp(2.4rem, 4vw, 4.2rem) clamp(2.4rem, 4vw, 4.2rem); }
+.hero-main, .snapshot, .finding, .period, .matrix li > * { min-width: 0; }
+.lead { max-width: 55ch; font-size: clamp(1.03rem, 1.6vw, 1.22rem); margin-top: 1.3rem; }
+.hero-actions { display: flex; flex-wrap: wrap; gap: .65rem; margin-top: 1.5rem; }
+.snapshot { background: var(--green); color: var(--surface); border-radius: 5px; padding: clamp(1.1rem, 2.8vw, 2.35rem); }
+.snapshot a { display: inline-block; padding-block: .35rem; margin-top: .45rem; color: var(--gold); }
+.snapshot :focus-visible { outline-color: var(--gold); }
+.court { width: 100%; max-height: 9rem; margin-bottom: 1rem; fill: none; stroke: #a7bcab; stroke-width: 1.2; }
+.snapshot .label { color: var(--gold); }
+.years { display: flex; flex-wrap: wrap; gap: 0 1rem; justify-content: space-between; margin: .5rem 0; font: 400 clamp(1.85rem, 4vw, 3.6rem)/1.15 var(--serif); }
+.years + p { margin-top: 0; }
+.label { font-size: .79rem; font-weight: 720; letter-spacing: .075em; text-transform: uppercase; color: var(--muted); }
+.section-heading { margin-bottom: 1.25rem; border-top: 1px solid var(--line); padding-top: 1.4rem; }
+.section-heading p { margin-top: .6rem; max-width: 70ch; }
+.matrix { border: 1px solid var(--line); background: var(--surface); }
+.matrix ul { list-style: none; margin: 0; padding: 0; }
+.matrix-head, .matrix li { display: grid; grid-template-columns: .85fr 1fr 1fr; }
+.matrix-head { background: var(--green); color: var(--surface); font-weight: 650; }
+.matrix-head > *, .matrix li > * { padding: .7rem clamp(.65rem, 2.2vw, 1.5rem); }
+.matrix li { border-bottom: 1px solid var(--line); }
+.matrix li:last-child { border-bottom: 0; }
+.matrix li > :nth-child(2) { background: var(--sand); }
+.matrix li > :nth-child(3) { background: var(--tint); }
+.matrix li > a { font-weight: 700; align-content: center; }
+.mobile-year, .sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.evidence-heading { margin-top: clamp(3rem, 7vw, 6rem); }
+.finding { background: var(--surface); border: 1px solid var(--line); border-radius: 5px; padding: clamp(.9rem, 3vw, 2.5rem); margin-bottom: 1.1rem; scroll-margin-top: 1rem; }
+.finding-header h3 { margin: .3rem 0 .9rem; max-width: 29ch; }
+.finding > p { max-width: 76ch; margin-top: 1rem; }
+.periods, .compare-results.paired { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .65rem; }
+.periods { margin-top: 1.15rem; }
+.period { padding: .75rem clamp(.65rem, 1.9vw, 1.1rem); border: 1px solid var(--line); border-radius: 4px; background: var(--sand); }
+.period:nth-child(2) { background: var(--tint); }
+.period h4 { margin-bottom: .3rem; font-size: .87rem; }
+.limit { padding: .65rem .85rem; border-inline-start: 3px solid var(--green); background: var(--page); }
+.limit strong { display: block; }
+.locator { font-size: .9rem; }
+.back-item { margin-top: .3rem; }
+.study-table { margin-top: 1rem; max-width: 42rem; }
+table { border-collapse: collapse; width: 100%; }
+caption { text-align: left; font-weight: 650; padding-bottom: .4rem; }
+td, th { text-align: left; vertical-align: top; border: 1px solid var(--line); padding: .45rem .55rem; }
+thead { background: var(--tint); }
+.status:empty { display: none; }
+.status, .selection-status { margin-top: .55rem; color: var(--muted); }
+.explore-header { display: flex; justify-content: space-between; flex-wrap: wrap; align-items: start; gap: .8rem 1.5rem; margin-top: clamp(1.8rem, 5vw, 4rem); }
+.explore-header h1 { margin: .25rem 0 .65rem; font-size: clamp(1.9rem, 4vw, 3.4rem); max-width: none; letter-spacing: -.036em; }
+.explore-header p { max-width: 67ch; }
+select { width: 100%; padding: .4rem .55rem; }
+.compare-results { margin-top: 1rem; }
+.compare-results.paired { gap: 1rem; align-items: start; }
+.paired .finding { padding: clamp(.85rem, 2.3vw, 1.45rem); }
+.footer { margin-top: 2rem; padding-block: 2rem 2.5rem; background: var(--green); color: var(--surface); }
+.footer h2 { font-size: 1.5rem; margin-bottom: .65rem; }
+.footer p { max-width: 80ch; }
+.footer a { color: var(--gold); }
+.footer :focus-visible { outline-color: var(--gold); }
+.footer-links { display: flex; flex-wrap: wrap; gap: .3rem 1.2rem; }
+.footer-links a { display: inline-block; padding-block: .4rem; }
+@media (max-width: 55rem) { .compare-results.paired { grid-template-columns: 1fr; } }
+@media (max-width: 43rem) {
+  .hero { grid-template-columns: 1fr; }
+  .court { max-height: 6rem; }
+  .years { justify-content: flex-start; gap: .45rem 1.4rem; }
+}
+@media (max-width: 31rem) {
+  .matrix-head { display: none; }
+  .matrix li { grid-template-columns: 1fr; }
+  .matrix li > * { padding-block: .55rem; }
+  .mobile-year { display: block; position: static; width: auto; height: auto; margin: 0; overflow: visible; clip-path: none; font-weight: 700; font-size: .85rem; }
+  .periods { grid-template-columns: 1fr; }
+}
+@media (forced-colors: active) {
+  .matrix, .matrix li, .finding, .period, .snapshot, .limit, td, th { border-color: CanvasText; }
+  .court { stroke: CanvasText; }
+}
+
+.trace-board { display: grid; grid-template-columns: minmax(12rem, 1fr) minmax(0, 3.4fr); gap: 1rem; margin-top: 1.6rem; }
+.trace-topics, .trace-display { border: 1px solid var(--line); border-radius: 5px; padding: clamp(.75rem,2vw,1.4rem); }
+.trace-topics { background: var(--tint); }
+.trace-topics h2, .trace-display h2 { font-size: clamp(1.4rem,2.3vw,2.2rem); letter-spacing: -.025em; margin-bottom: .85rem; }
+#topic-buttons { display: grid; gap: .4rem; }
+#topic-buttons button { text-align: left; width: 100%; }
+#topic-buttons button[aria-pressed=true] { background: var(--green); color: var(--surface); border-width: 2px; }
+.trace-display { background: var(--surface); }
+.path-years { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: .5rem; }
+.path-years .period strong { display: block; margin-bottom: .25rem; }
+.path-results { list-style: none; padding: 0; margin: 1rem 0; }
+.path-results li { position: relative; border-inline-start: 1px solid var(--line); padding: .5rem .7rem; margin-inline-start: .35rem; }
+.path-results li.is-linked { border-inline-start: 4px solid var(--green); background: var(--tint); margin-bottom: .25rem; }
+.path-results li strong { display: block; }
+.path-results li:not(.is-linked) strong { color: var(--muted); font-weight: 550; }
+.path-kind { color: var(--muted); font-weight: 700; display: block; font-size: .84rem; }
+.path-results li p { margin-top: .15rem; }
+.path-related { display: flex; flex-wrap: wrap; align-items: baseline; column-gap: .7rem; font-size: .85rem; }
+.path-related > a { padding-block: .3rem; font-weight: 640; }
+.path-related > span { color: var(--muted); padding-block: .3rem; }
+.trace-note { font-size: .92rem; padding: .45rem .75rem; border-inline-start: 3px solid var(--line); }
+.trace-label { display: block; }
+.trace-kind { font-weight: 650; }
+.compare-option { max-width: 32rem; margin-top: 1rem; }
+.compare-option summary { cursor:pointer; width:fit-content; padding-block: .6rem; font-weight: 680; color: var(--green); }
+.compare-option label { display:block; margin-block:.3rem; }
+@media (max-width: 48rem) { .trace-board { grid-template-columns: 1fr; } #topic-buttons { grid-template-columns: repeat(2,minmax(0,1fr)); } }
+@media (max-width: 31rem) { .path-years { grid-template-columns: 1fr; } }
+@media (forced-colors: active) {
+  #topic-buttons button[aria-pressed=true] { border: 3px solid SelectedItem; }
+  .path-results li.is-linked { border-color: SelectedItem; }
+}
+
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to main content</a>
+<header class="masthead"><div class="frame mast-inner"><span class="mast-title">Sport in Niamey’s refugee sites</span><span class="edition">Niger · 2019 and 2022</span></div></header>
+<main id="main" class="frame" tabindex="-1">
+<span id="load-announcement" class="sr-only" role="status"></span>
+<div id="read">
+<header class="hero">
+<div class="hero-main">
+<h1>What changed when sport kept going?</h1>
+<p class="lead">At Niamey’s refugee sites, coaches and organisations changed between visits, yet sessions still focused on sporting performance. New pitches gave residents more places to play. The authors argue that keeping programmes going over time was harder than putting on similar sessions.</p>
+<div class="hero-actions"><a class="button filled" href="#comparison">Compare the two visits</a><button type="button" class="explore-action quiet" data-start="coaching" hidden>Explore interactively</button></div>
+</div>
+<aside class="snapshot" aria-label="The study at a glance">
+<svg class="court" viewBox="0 0 300 128" aria-hidden="true" focusable="false">
+<rect x="2" y="2" width="296" height="124" rx="2"/><path d="M150 2v124M2 32h44v64H2m296-64h-44v64h44"/><circle cx="150" cy="64" r="23"/><circle cx="150" cy="64" r="2"/>
+</svg>
+<p class="label">The fieldwork</p>
+<p class="years"><span>2019</span><span>2022</span></p>
+<p>Two one-month visits to the same refugee site complex.</p>
+<a href="#study">See how the study was done</a>
+</aside>
+</header>
+<section class="comparison" aria-labelledby="comparison">
+<div class="section-heading"><h2 id="comparison">Two visits, five comparisons</h2>
+<p>Read across the two visits. Choose a topic to find the evidence, what remains uncertain and where it appears in the paper.</p></div>
+<figure class="matrix">
+<figcaption class="matrix-head"><span>Topic</span><span>2019 visit</span><span>2022 visit</span></figcaption>
+<ul><li><a href="#coaching">Coaching</a>
+<div><span class="mobile-year">2019</span>Local coaches trained skills and fitness</div>
+<div><span class="mobile-year">2022</span>New staff, similar performance focus</div></li><li><a href="#outreach">Outreach</a>
+<div><span class="mobile-year">2019</span>Outreach workers actively recruited</div>
+<div><span class="mobile-year">2022</span>The role remained, with little sport recruitment</div></li><li><a href="#providers">Programme providers</a>
+<div><span class="mobile-year">2019</span>An international charity ran sport</div>
+<div><span class="mobile-year">2022</span>A local organisation ran sport</div></li><li><a href="#facilities">Hamdallaye site</a>
+<div><span class="mobile-year">2019</span>Newer camp, with many residents housed in the city</div>
+<div><span class="mobile-year">2022</span>More residents and more places to play</div></li><li><a href="#disruption">Pandemic disruption</a>
+<div><span class="mobile-year">2019</span>Sport observed before the pandemic</div>
+<div><span class="mobile-year">2022</span>An officer recalled a long interruption</div></li></ul></figure></section>
+<section aria-labelledby="evidence"><div class="section-heading evidence-heading"><h2 id="evidence">Evidence from the paper</h2></div>
+<div id="records"><article class="finding" id="coaching" data-label="Coaching">
+<header class="finding-header">
+<p class="label">Coaching</p>
+<h3 tabindex="-1">The coaches changed. The way they trained players largely held.</h3>
+<button type="button" class="explore-action quiet" data-start="coaching" hidden>Explore interactively</button>
+</header><div class="periods"><div class="period"><h4>2019 visit</h4><p>Local coaches with professional sport backgrounds led training aimed at fitness, technique and tactics.</p></div><div class="period"><h4>2022 visit</h4><p>The delivery staff had all changed, yet training retained much the same performance focus. Football and taekwondo were observed on both visits.</p></div></div><p>Michelini and Norrito describe coaches organising tournaments and friendlies and report complaints about cancellations, delays and equipment in both periods. For football, the authors describe motives including socialising, passing the time and, for some players, ambitions to play professionally.</p><p class="limit"><strong>How to read this evidence</strong> The authors describe a recurring pattern. They also record exceptions to the frequent sense of starting over, including experienced young taekwondo participants setting an example for newcomers in 2022. The study did not measure skill or health gains.</p><p class="locator"><a href="https://e-space.mmu.ac.uk/641206/1/Organised%20sport%20in%20Niamey%20s%20refugee%20sites%20%20a%20multilevel%20analysis%20of%20changes%20between%202019%20and%202022.pdf#page=10">Published paper · §§4.1–4.2 · article pp. 8–10 · PDF pp. 10–12</a></p><p class="trace-note" data-path="sessions"><strong class="trace-label">How sessions were run</strong><span class="trace-kind">Observed in both visits</span> <span class="trace-copy">New staff still coached fitness, technique and tactics.</span></p><p class="trace-note" data-path="continuity"><strong class="trace-label">What kept programmes going</strong><span class="trace-kind">Authors’ interpretation</span> <span class="trace-copy">Recurring changes in groups made it harder to build skills over successive sessions.</span></p></article><article class="finding" id="outreach" data-label="Outreach">
+<header class="finding-header">
+<p class="label">Outreach</p>
+<h3 tabindex="-1">Outreach workers stepped back from recruiting for sport.</h3>
+<button type="button" class="explore-action quiet" data-start="outreach" hidden>Explore interactively</button>
+</header><div class="periods"><div class="period"><h4>2019 visit</h4><p>Outreach workers, called sensitisers in the paper, made rounds to encourage participation and sometimes entered rooms or shelters.</p></div><div class="period"><h4>2022 visit</h4><p>The outreach role still existed, but those workers rarely recruited for sport or other leisure activities. The authors describe frustration and conflict with sport staff.</p></div></div><p>Michelini and Norrito describe some 2019 recruitment as intrusive and shaped by a power imbalance. Coaches also negotiated rooms, materials and scheduling with site managers.</p><p class="limit"><strong>How to read this evidence</strong> The researcher could not establish why outreach changed. The observations do not quantify the effect on attendance.</p><p class="locator"><a href="https://e-space.mmu.ac.uk/641206/1/Organised%20sport%20in%20Niamey%20s%20refugee%20sites%20%20a%20multilevel%20analysis%20of%20changes%20between%202019%20and%202022.pdf#page=13">Published paper · §4.3 · article pp. 10–11 · PDF pp. 12–13</a></p><p class="trace-note" data-path="continuity"><strong class="trace-label">What kept programmes going</strong><span class="trace-kind">Observed change, reason unclear</span> <span class="trace-copy">Sport recruitment fell sharply. The study leaves open why it fell and how attendance was affected.</span></p></article><article class="finding" id="providers" data-label="Programme providers">
+<header class="finding-header">
+<p class="label">Programme providers</p>
+<h3 tabindex="-1">Providers turned over, interrupting continuity.</h3>
+<button type="button" class="explore-action quiet" data-start="providers" hidden>Explore interactively</button>
+</header><div class="periods"><div class="period"><h4>2019 visit</h4><p>An international charity worked closely with the UN Refugee Agency (UNHCR) and brought a medical and psychological focus.</p></div><div class="period"><h4>2022 visit</h4><p>A local non-governmental organisation (NGO) had stronger municipal ties and an arts focus. The authors report little corresponding change in the way sport was run.</p></div></div><p>The paper describes three different providers, including an international sport-for-development NGO between the two cases discussed here. The authors interpret unstable contracts as a barrier to sustaining programmes, and see coaches’ experience and preferences as shaping the content of sessions.</p><p class="limit"><strong>How to read this evidence</strong> The study could not assess the intervening NGO or establish why working relationships with providers repeatedly broke down. The paper also describes the provider as having “changed three times” without giving a dated handover log.</p><p class="locator"><a href="https://e-space.mmu.ac.uk/641206/1/Organised%20sport%20in%20Niamey%20s%20refugee%20sites%20%20a%20multilevel%20analysis%20of%20changes%20between%202019%20and%202022.pdf#page=13">Published paper · §4.4 · article pp. 11–13 · PDF pp. 13–15</a></p><p class="trace-note" data-path="sessions"><strong class="trace-label">How sessions were run</strong><span class="trace-kind">Observed in both visits</span> <span class="trace-copy">The charity and local NGO had different priorities, yet training looked broadly similar.</span></p><p class="trace-note" data-path="continuity"><strong class="trace-label">What kept programmes going</strong><span class="trace-kind">Authors’ interpretation</span> <span class="trace-copy">Unstable contracts interrupted continuity. The researchers could not establish why the relationships broke down.</span></p></article><article class="finding" id="facilities" data-label="Hamdallaye site">
+<header class="finding-header">
+<p class="label">Hamdallaye site</p>
+<h3 tabindex="-1">New pitches expanded where residents could play.</h3>
+<button type="button" class="explore-action quiet" data-start="facilities" hidden>Explore interactively</button>
+</header><div class="periods"><div class="period"><h4>2019 visit</h4><p>Hamdallaye, the main camp outside Niamey, was newly built and not yet fully occupied. Many residents were housed in the city.</p></div><div class="period"><h4>2022 visit</h4><p>Hamdallaye was more populated and developed. Two concrete multi-use pitches and a grass football pitch, built in 2020, offered more space for organised and informal sport.</p></div></div><p>The authors identify the new facilities as the clearest positive change for sport. They also describe tightening security and opportunities for larger or more varied activities that were only partly taken up by 2022.</p><p class="limit"><strong>How to read this evidence</strong> The grass dried out in hot weather and flooded in the rainy season. Some materials struggled with the heat. The study gives no comparable counts of facility use across visits.</p><p class="locator"><a href="https://e-space.mmu.ac.uk/641206/1/Organised%20sport%20in%20Niamey%20s%20refugee%20sites%20%20a%20multilevel%20analysis%20of%20changes%20between%202019%20and%202022.pdf#page=16">Published paper · §§4.4–4.5 and §5 · article pp. 12, 14–15 · PDF pp. 14, 16–17</a></p><p class="trace-note" data-path="opportunity"><strong class="trace-label">Where residents could play</strong><span class="trace-kind">Observed change</span> <span class="trace-copy">New pitches increased opportunities to play by 2022. Heat, flooding and limited use constrained what they offered.</span></p></article><article class="finding" id="disruption" data-label="Pandemic disruption">
+<header class="finding-header">
+<p class="label">Pandemic disruption</p>
+<h3 tabindex="-1">The pandemic interrupted sport between the visits.</h3>
+<button type="button" class="explore-action quiet" data-start="disruption" hidden>Explore interactively</button>
+</header><div class="periods"><div class="period"><h4>2019 visit</h4><p>Michelini observed organised sessions during the pre-pandemic visit.</p></div><div class="period"><h4>2022 visit</h4><p>Officer 1, interviewed in 2022, recalled that sport in the refugee centres was suspended for almost a year and that restarting was difficult after routines had been lost.</p></div></div><p>Coach 1, also interviewed in 2022, described cancellations and closures in Niger’s wider sport sector. The officer’s account is the evidence about the refugee centres specifically.</p><p class="limit"><strong>How to read this evidence</strong> The duration is the officer’s retrospective account. The fieldwork consisted of two short visits, so it gives no continuous record of closures or reopening between them.</p><p class="locator"><a href="https://e-space.mmu.ac.uk/641206/1/Organised%20sport%20in%20Niamey%20s%20refugee%20sites%20%20a%20multilevel%20analysis%20of%20changes%20between%202019%20and%202022.pdf#page=16">Published paper · §3 and §4.5 · article pp. 6 and 14 · PDF pp. 8 and 16</a></p><p class="trace-note" data-path="continuity"><strong class="trace-label">What kept programmes going</strong><span class="trace-kind">Officer’s retrospective account</span> <span class="trace-copy">Officer 1 recalled that routines were lost during a suspension and were hard to restart.</span></p></article><article class="finding" id="continuity" data-label="Authors’ interpretation">
+<header class="finding-header">
+<p class="label">Authors’ interpretation</p>
+<h3 tabindex="-1">Keeping sport going takes more than keeping it on the schedule.</h3>
+<button type="button" class="explore-action quiet" data-start="continuity" hidden>Explore interactively</button>
+</header>
+<p>Michelini and Norrito see turnover at two levels. Changing providers can interrupt programmes, while changing coaches and participants makes it harder to build on earlier sessions. Coaches recruited from similar professional sporting backgrounds could produce similar sessions even as people and providers changed. Sport could offer a break from the uncertainty of waiting for resettlement.</p>
+<p>The authors propose paying and training a pool of coaches in advance, preferably people with refugee backgrounds, so routines and knowledge can be passed on. They also argue for greater resident involvement in decisions and recognise the burden this can add for people already living with uncertainty.</p>
+<p class="limit"><strong>What remains open</strong> The proposed coaching system was not trialled in this study. The evidence supports a case-specific interpretation of continuity and turnover. It gives no estimate of how much each factor contributed or whether the proposal would work.</p>
+<p class="locator"><a href="https://e-space.mmu.ac.uk/641206/1/Organised%20sport%20in%20Niamey%20s%20refugee%20sites%20%20a%20multilevel%20analysis%20of%20changes%20between%202019%20and%202022.pdf#page=17">Published paper · §5 · article pp. 14–17 · PDF pp. 16–19</a></p><p class="trace-note" data-path="sessions"><strong class="trace-label">How sessions were run</strong><span class="trace-kind">Authors’ interpretation</span> <span class="trace-copy">Similar coaching backgrounds help explain why training stayed familiar.</span></p><p class="trace-note" data-path="continuity"><strong class="trace-label">What kept programmes going</strong><span class="trace-kind">Authors’ interpretation</span> <span class="trace-copy">Turnover made it harder to preserve routines. The proposal to train a pool of coaches remains untested.</span></p></article><article class="finding" id="study" data-label="Study scope">
+<header class="finding-header">
+<p class="label">Study scope</p>
+<h3 tabindex="-1">Two visits to the same refugee site complex</h3>
+<button type="button" class="explore-action quiet" data-start="study" hidden>Explore interactively</button>
+</header>
+<p>Enrico Michelini joined activities, spoke with residents and staff, and reviewed documents at the Emergency Transit Mechanism (ETM) in Niger. The UNHCR programme received people evacuated from detention in Libya. The study covered houses in Niamey and the Hamdallaye camp outside the city. Michelini and Alessio Norrito analysed the material across several levels, from people in sessions to organisations and the wider context.</p>
+<div class="study-table"><table>
+<caption>Fieldwork in each period (hours are approximate)</caption>
+<thead><tr><th scope="col">Fieldwork</th><th scope="col">2019</th><th scope="col">2022</th></tr></thead>
+<tbody><tr><th scope="row">Visit length</th><td>One month</td><td>One month</td></tr>
+<tr><th scope="row">In sport</th><td>60 hours</td><td>40 hours</td></tr>
+<tr><th scope="row">On site outside sport</th><td>60 hours</td><td>80 hours</td></tr></tbody>
+</table></div>
+<p>In 2019, Michelini coached for about 20 of the 60 hours in sport and formally interviewed 10 staff, including three interpreters with refugee backgrounds. In 2022 he participated without coaching. The methods prose reports four formal staff interviews and notes from extended informal conversations with three residents.</p>
+<p class="limit"><strong>Reading Table 1</strong> Its 2022 interview row groups three refugees, one officer and two coaches under “Interviews.” The prose describes the resident conversations separately and specifies two managers and two trainers among the four formal interviews. The prose also reports document review in both years, while the table's document row does not give a distinct 2022 entry. The account here follows the prose for those distinctions.</p>
+<p class="limit"><strong>Study boundary</strong> The authors identify the short visits, single complex and lead researcher’s dominant perspective as limitations. People knew his role and sometimes prepared activities for his visit. This was a qualitative study of how sport was organised. It did not track a fixed group of residents or establish effects on health, education or longer-term outcomes.</p>
+<p class="locator"><a href="https://e-space.mmu.ac.uk/641206/1/Organised%20sport%20in%20Niamey%20s%20refugee%20sites%20%20a%20multilevel%20analysis%20of%20changes%20between%202019%20and%202022.pdf#page=9">Published paper · §3 and Table 1 · article pp. 5–7 · PDF pp. 7–9</a></p><p class="locator"><a href="https://e-space.mmu.ac.uk/641206/1/Organised%20sport%20in%20Niamey%20s%20refugee%20sites%20%20a%20multilevel%20analysis%20of%20changes%20between%202019%20and%202022.pdf#page=19">Research limitations · §§4.3 and 5 · article pp. 10–11, 17 · PDF pp. 12–13, 19</a></p></article></div>
+</section></div>
+<section id="explore" aria-labelledby="explore-title" hidden></section>
+<template id="explore-template">
+<div class="explore-header">
+<div><p class="label">Explore</p><h1 id="explore-title" tabindex="-1">How did sport continue through change?</h1><p>Choose a topic to trace what it tells us about sessions, programme continuity or places to play.</p></div>
+<button type="button" class="quiet" id="return-read">Return to Read</button>
+</div>
+<div class="trace-board">
+<div class="trace-topics">
+<h2 id="topic-heading">Choose a topic</h2>
+<div id="topic-buttons" role="group" aria-labelledby="topic-heading"></div>
+</div>
+<div class="trace-display">
+<h2 id="path-title" tabindex="-1"></h2>
+<div id="path-years" class="path-years"></div>
+<ul id="path-results" class="path-results"></ul>
+<a id="trace-source" href="#coaching">Read the evidence and source</a>
+</div>
+</div>
+<p id="selection-status" class="selection-status" role="status"></p>
+<details class="compare-option">
+<summary>Compare with a second topic</summary>
+<label for="comparison-topic">Second topic</label>
+<select id="comparison-topic"><option value="">No second topic</option></select>
+</details>
+<h2 id="selected-evidence" class="sr-only" tabindex="-1">Selected evidence</h2>
+<div id="compare-results" class="compare-results"></div>
+</template>
+</main>
+<footer class="footer"><div class="frame"><h2>Source</h2>
+<p>Adapted from Enrico Michelini and Alessio Norrito, <cite>Organised sport in Niamey’s refugee sites: a multilevel analysis of changes between 2019 and 2022</cite>, <em>International Journal of Sport Policy and Politics</em>. Published online 30 July 2025. DOI 10.1080/19406940.2025.2529202.</p>
+<p>Page links use the Manchester Metropolitan University repository copy. Its two cover pages make the PDF page number two higher than the article page number. The 2026 journal issue uses pp. 17–37.</p>
+<p class="footer-links"><a href="https://e-space.mmu.ac.uk/641206/1/Organised%20sport%20in%20Niamey%20s%20refugee%20sites%20%20a%20multilevel%20analysis%20of%20changes%20between%202019%20and%202022.pdf#page=1">Repository PDF</a><a href="https://doi.org/10.1080/19406940.2025.2529202">Publisher article</a><a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0 source licence</a></p>
+</div></footer>
+
+<script>(() => {
+  const read = document.querySelector('#read');
+  const announcement = document.querySelector('#load-announcement');
+  let pending = false;
+  let previousStatus;
+
+  function showStatus(button, message) {
+    if (previousStatus && previousStatus !== button.nextElementSibling) {
+      previousStatus.textContent = '';
+    }
+    let status = button.nextElementSibling;
+    if (!status?.matches('[data-explore-status]')) {
+      status = document.createElement('span');
+      status.className = 'status';
+      status.setAttribute('aria-hidden', 'true');
+      status.dataset.exploreStatus = '';
+      button.after(status);
+    }
+    status.textContent = message;
+    announcement.textContent = message;
+    previousStatus = status;
+  }
+
+  read.addEventListener('click', event => {
+    const button = event.target.closest('[data-start]');
+    if (!button || pending) return;
+    const id = button.dataset.start;
+    if (location.hash !== '#' + id) history.replaceState(null, '', '#' + id);
+
+    function open() {
+      try {
+        if (!window.niameyExplore) throw new Error('Explore failed to start');
+        window.niameyExplore(id);
+        showStatus(button, '');
+      } catch {
+        showStatus(button, 'Explore could not open. Continue reading here or try again.');
+      }
+    }
+
+    if (window.niameyExplore) {
+      open();
+      return;
+    }
+    pending = true;
+    const script = document.createElement('script');
+    script.src = './explore.js';
+    script.onload = () => {
+      pending = false;
+      open();
+    };
+    script.onerror = () => {
+      pending = false;
+      script.remove();
+      showStatus(button, 'Explore could not load. Continue reading here or try again.');
+    };
+    document.head.append(script);
+  });
+
+  read.querySelectorAll('[data-start]').forEach(button => { button.hidden = false; });
+})();
+
+</script>
+</body>
+</html>

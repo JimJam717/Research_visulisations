@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Interactive research explainers for papers by Prof. Alessio Norrito on sport, forced migration, refugee sites, sport for development, and football culture.">
+  <title>Prof. Alessio Norrito — Research Explainers</title>
+  <style>
+    :root { color-scheme: light; --ink: #192b35; --muted: #52636b; --line: #d9e1e3; --paper: #f5f7f5; --card: #fff; --accent: #1d6259; }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: var(--paper); color: var(--ink); font: 16px/1.6 system-ui, -apple-system, "Segoe UI", sans-serif; }
+    main { width: min(900px, calc(100% - 2rem)); margin: 0 auto; padding: 3.5rem 0 4rem; }
+    .skip { position: absolute; left: .75rem; top: .75rem; transform: translateY(-200%); background: var(--card); color: var(--accent); padding: .5rem .9rem; border: 2px solid var(--accent); border-radius: 6px; font-weight: 600; text-decoration: none; }
+    .skip:focus { transform: none; }
+    .crumb { margin: 0 0 1.25rem; font-size: .95rem; }
+    .crumb a { color: var(--accent); text-underline-offset: .18em; }
+    .intro { max-width: 680px; margin-bottom: 2rem; }
+    h1 { font-family: Georgia, "Times New Roman", serif; font-size: clamp(2rem, 5vw, 3.3rem); line-height: 1.08; letter-spacing: -.02em; margin: 0 0 .9rem; }
+    .intro p { color: var(--muted); font-size: 1.08rem; margin: 0; }
+    h2 { font-size: .85rem; letter-spacing: .1em; text-transform: uppercase; color: var(--muted); margin: 2.25rem 0 1rem; }
+    .list { display: grid; gap: .85rem; }
+    .item { display: block; color: inherit; text-decoration: none; background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 1.2rem 1.35rem; transition: border-color .15s, transform .15s; }
+    .item:hover, .item:focus-visible { border-color: var(--accent); transform: translateY(-2px); outline: 3px solid var(--accent); outline-offset: 2px; }
+    .item strong { display: block; font-family: Georgia, "Times New Roman", serif; font-size: 1.22rem; line-height: 1.3; color: var(--ink); }
+    .item .meta { display: block; color: var(--accent); font-size: .9rem; font-weight: 600; margin-top: .3rem; }
+    .item span.desc { display: block; color: var(--muted); margin-top: .4rem; }
+    footer { border-top: 1px solid var(--line); margin-top: 3rem; padding-top: 1rem; color: var(--muted); font-size: .92rem; }
+    @media (prefers-reduced-motion: reduce) { *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; } }
+  </style>
+</head>
+<body>
+  <a class="skip" href="#papers-list">Skip to papers</a>
+  <main>
+    <p class="crumb"><a href="index.html">All research collections</a></p>
+    <header class="intro">
+      <h1>Research Explainers: Alessio Norrito</h1>
+      <p>Interactive, source-linked explainers for five published papers. Select any study to read the plain-language summary, explore the evidence interactively, and jump straight to cited pages in the source PDF.</p>
+    </header>
+    <section id="papers-list" tabindex="-1" aria-labelledby="papers-heading">
+      <h2 id="papers-heading">5 papers in this collection</h2>
+      <nav class="list" aria-label="Papers by Alessio Norrito">
+        <a class="item" href="outputs_allesio/Deconstructing%20sport%20for%20development%20and%20peace%20in%20China%20through%20assemblage%20theory.html">
+          <strong>Deconstructing sport for development and peace in China through assemblage theory</strong>
+          <span class="meta">Sport, Education and Society (2026) · Read + Interactive Explorer</span>
+          <span class="desc">What happens when village sport, digital platforms, and global brands all shape what sport is meant to do?</span>
+        </a>
+        <a class="item" href="outputs_allesio/The%20global%20life%20of%20the%20football%20shirt%20-%20A%20critical%20agenda.html">
+          <strong>The global life of the football shirt: A critical agenda</strong>
+          <span class="meta">Football Studies (2026) · Read + Interactive Explorer</span>
+          <span class="desc">How does a football shirt gain different kinds of value as it moves between people?</span>
+        </a>
+        <a class="item" href="outputs_allesio/Between%20hope%20and%20cruel%20optimism%20-%20The%20dangers%20and%20possibilities%20of%20football%20in%20fostering%20hope%20for%20male%20refugees.html">
+          <strong>Between hope and cruel optimism? The dangers and possibilities of football in fostering hope for male refugees</strong>
+          <span class="meta">Leisure Studies (2026) · Read + Interactive Explorer</span>
+          <span class="desc">When does football give people who have fled home something to hope for, and when can the professional dream put them at risk?</span>
+        </a>
+        <a class="item" href="outputs_allesio/Organised%20sport%20in%20Niamey%E2%80%99s%20refugee%20sites%20-%20a%20multilevel%20analysis%20of%20changes%20between%202019%20and%202022.html">
+          <strong>Organised sport in Niamey’s refugee sites: a multilevel analysis of changes between 2019 and 2022</strong>
+          <span class="meta">International Journal of Sport Policy and Politics (2026) · Read + Interactive Explorer</span>
+          <span class="desc">How could sport sessions look familiar when the conditions for running them kept changing?</span>
+        </a>
+        <a class="item" href="outputs_allesio/Understanding%20cross-cultural%20interactions%20and%20diversity%20in%20professional%20sports%20organizations%20-%20the%20case%20of%20football%20and%20forced%20migration%20in%20Germany%20and%20Italy.html">
+          <strong>Understanding cross-cultural interactions and diversity in professional sports organizations: the case of football and forced migration in Germany and Italy</strong>
+          <span class="meta">European Sport Management Quarterly (2026) · Read + Interactive Explorer</span>
+          <span class="desc">What opens doors for players who have experienced forced migration, and what can keep those doors closed?</span>
+        </a>
+      </nav>
+    </section>
+    <footer>Each explainer opens in a readable view first (works without scripts) and links directly to cited pages in the source PDF.</footer>
+  </main>
+</body>
+</html>

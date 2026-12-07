@@ -1,0 +1,900 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="When does football give people who have fled home something to hope for, and when can the professional dream put them at risk?">
+<title>Between hope and cruel optimism? The dangers and possibilities of football in fostering hope for male refugees</title>
+<style>
+/* Hallmark · checked: 2026-12-05 · genre: editorial (inferred)
+   built: the project · redesign: polish */
+  :root {
+    color-scheme: light;
+    --paper: #f7f5ee;
+    --surface: #fffdf6;
+    --surface-quiet: #eeebe1;
+    --ink: #202925;
+    --muted: #4b5650;
+    --line: #a0aa9e;
+    --accent: #784021;
+    --on-accent: #fffaf0;
+    --diagram-line: #7e8e81;
+    --diagram-grid: #e1e3d9;
+    --scrim: rgb(32 41 37 / .48);
+    --system-text: CanvasText;
+    --system-highlight: Highlight;
+    --display-font: Georgia, serif;
+    --body-font: system-ui, sans-serif;
+  }
+  html, body { overflow-x: clip; }
+  * { box-sizing: border-box; }
+  [hidden] { display: none !important; }
+  body { margin: 0; background: var(--paper); color: var(--ink); font: 1rem/1.62 var(--body-font); overflow-wrap: anywhere; }
+  a { color: var(--accent); text-underline-offset: .19em; }
+  a:hover { text-decoration-thickness: .13em; }
+  :focus-visible, [tabindex="-1"]:focus { outline: 3px solid var(--accent); outline-offset: 4px; }
+  .skip { position: absolute; inset: .6rem auto auto .6rem; transform: translateY(-200%); background: var(--paper); padding: .5rem 1rem; }
+  .skip:focus { transform: none; }
+  header, main, footer { width: min(72rem, 100% - 2.5rem); margin-inline: auto; }
+  header { border-top: .42rem solid var(--accent); border-bottom: 1px solid var(--line); padding: .85rem 0 1.25rem; }
+  .citation { color: var(--muted); font-size: .94rem; }
+  h1, h2, h3 { font-family: var(--display-font); font-weight: 600; line-height: 1.16; text-wrap: pretty; }
+  h1 { font-size: clamp(1.85rem, 4vw, 3.2rem); max-width: 31ch; margin: .3em 0 .36em; letter-spacing: -.025em; }
+  h2 { font-size: clamp(1.65rem, 3.7vw, 2.8rem); margin: 0 0 .6em; }
+  h3 { font-size: clamp(1.27rem, 2.5vw, 1.63rem); margin: 0 0 .5em; }
+  h2, h3, article { scroll-margin-top: 1.15rem; }
+  p { margin: 0 0 .85rem; max-width: 70ch; }
+  header p:last-child, article p:last-child { margin-bottom: 0; }
+  header a + a { margin-inline-start: 1.1em; }
+  main { padding-block: clamp(1.35rem, 3vw, 2.35rem) 3rem; }
+  .intro { padding-inline-start: clamp(.8rem, 3vw, 1.6rem); border-inline-start: .27rem solid var(--accent); margin-bottom: 2.4rem; }
+  .intro h2 { font-size: clamp(1.55rem, 3vw, 2.35rem); max-width: 45ch; }
+  .answer { color: var(--accent); font-size: clamp(1.13rem, 2.1vw, 1.34rem); font-weight: 600; max-width: 60ch; }
+  .task, .locator { color: var(--muted); }
+  .locator { font-size: .91rem; }
+  button, select { font: inherit; color: var(--ink); min-height: 2.75rem; }
+  button { border: 1px solid var(--accent); background: var(--accent); color: var(--on-accent); padding: .37rem .8rem; cursor: pointer; }
+  button:focus-visible { outline-offset: 3px; }
+  button:hover { text-decoration: underline; }
+  button.secondary { background: transparent; color: var(--accent); }
+  select { display: block; width: 100%; background: var(--paper); border: 1px solid var(--muted); padding: .35rem; }
+  .read-layout { display: grid; grid-template-columns: minmax(10rem, 1fr) minmax(0, 3fr); gap: 2rem; align-items: start; }
+  .contents { border-top: 1px solid var(--line); padding-top: .95rem; }
+  .contents h2 { font: 700 1rem/1.5 var(--body-font); }
+  .contents ul, .finding ul { padding-inline-start: 1.35rem; }
+  .contents li { margin-block: .35rem; }
+  .overview { margin-bottom: 2rem; }
+  .table-wrap { overflow: auto; }
+  table { width: 100%; border-collapse: collapse; }
+  th, td { text-align: start; padding: .6rem; border-bottom: 1px solid var(--line); vertical-align: top; }
+  thead { border-bottom: 2px solid var(--accent); }
+  .table-wrap + .locator { margin-top: .65rem; }
+  .finding { border-top: 1px solid var(--line); padding-block: 1.25rem 1.6rem; min-width: 0; }
+  .finding-lede { font-weight: 650; }
+  .finding li + li { margin-top: .45rem; }
+  .limit { padding-inline-start: .75rem; border-inline-start: 2px solid var(--line); }
+  .method { margin-top: 1.7rem; border-top: 1px solid var(--line); padding-top: 1.2rem; }
+  details { margin-top: 1.6rem; border-top: 1px solid var(--line); padding-top: .65rem; }
+  summary { cursor: pointer; color: var(--accent); font-weight: 650; padding-block: .35rem; }
+  .explore-context { padding-top: .7rem; }
+  @media (max-width: 48rem) {
+    .read-layout { grid-template-columns: minmax(0, 1fr); }
+    .contents ul { display: flex; flex-wrap: wrap; list-style: none; padding: 0; gap: .55rem 1rem; }
+  }
+  @media (max-width: 32rem) {
+    header, main, footer { width: calc(100% - 1.55rem); }
+    th, td { padding: .4rem; }
+  }
+
+  .map-intro { max-width: 58ch; }
+  .map-layout { display: grid; grid-template-columns: minmax(0, 1.45fr) minmax(0, 1fr); gap: clamp(1rem, 2.6vw, 2rem); align-items: start; }
+  .topic-map { margin: 0; padding: clamp(.7rem, 1.6vw, 1.35rem); border: 1px solid var(--line); background: var(--surface); min-width: 0; }
+  .map-key { font-size: .9rem; color: var(--muted); margin-bottom: 1rem; }
+  .map-root { display: block; width: fit-content; max-width: 100%; margin: 0 auto; padding: .6rem .9rem; text-align: center; font-weight: 750; background: var(--accent); color: var(--on-accent); }
+  .map-branches { display: grid; grid-template-columns: repeat(var(--branches), minmax(0, 1fr)); margin: 0; padding: 1.4rem 0 0; position: relative; list-style: none; }
+  .map-branches::before { content: ''; position: absolute; top: 0; left: 50%; height: .7rem; border-inline-start: 2px solid var(--line); }
+  .map-branch { padding-inline: .34rem; position: relative; min-width: 0; }
+  .map-branch::before { content: ''; position: absolute; top: -.7rem; left: 0; right: 0; border-top: 2px solid var(--line); }
+  .map-branch:first-child::before { left: 50%; }
+  .map-branch:last-child::before { right: 50%; }
+  .map-branch::after { content: ''; position: absolute; top: -.7rem; left: 50%; height: .7rem; border-inline-start: 2px solid var(--line); }
+  .map-branch.active::after { border-color: var(--accent); }
+  .branch-title { display: grid; align-items: center; text-align: center; min-height: 3.55em; padding: .35rem .3rem; background: var(--surface-quiet); line-height: 1.22; font: 700 .92rem/1.22 var(--body-font); margin: 0; }
+  .map-branch.active .branch-title { box-shadow: inset 0 -3px 0 var(--accent); }
+  .map-nodes { list-style: none; padding: .48rem 0 0 .52rem; margin: 0 0 0 .28rem; border-inline-start: 2px solid var(--line); }
+  .map-nodes li { position: relative; }
+  .map-nodes li + li { margin-top: .38rem; }
+  .map-nodes li::before { content: ''; position: absolute; top: 1.2rem; inset-inline-start: -.54rem; width: .54rem; border-top: 2px solid var(--line); }
+  .map-node { display: block; width: 100%; text-align: start; color: var(--ink); background: var(--paper); border: 1px solid var(--line); font-size: .9rem; line-height: 1.28; padding: .48rem; }
+  .map-node[aria-pressed="true"] { color: var(--on-accent); background: var(--accent); border-color: var(--accent); font-weight: 700; }
+  .map-root[aria-pressed="true"] { box-shadow: 0 0 0 3px var(--paper), 0 0 0 5px var(--accent); }
+  .map-context { margin-top: 1rem; padding-top: .68rem; border-top: 1px solid var(--line); }
+  .map-context .map-node { width: fit-content; }
+  .map-actions { display: flex; flex-wrap: wrap; align-items: center; gap: .38rem .9rem; margin-top: .95rem; }
+  .map-actions button { background: transparent; border: 0; color: var(--accent); text-decoration: underline; padding-inline: .2rem; }
+  .map-actions button:hover { text-decoration-thickness: 2px; }
+  .map-actions a { display: inline-flex; align-items: center; min-height: 2.75rem; }
+  .map-inspector { min-width: 0; }
+  .map-inspector .finding { padding-block: .8rem 1.2rem; }
+  .map-status { font-variant-numeric: tabular-nums; color: var(--muted); font-size: .91rem; margin-bottom: .5rem; }
+  .map-toolbar { display: flex; flex-wrap: wrap; gap: .5rem .75rem; margin-bottom: .7rem; }
+  .pin-label { color: var(--muted); margin-bottom: .45rem; font-size: .85rem; font-weight: 700; }
+  @media (max-width: 57rem) {
+    .map-layout { grid-template-columns: minmax(0, 1fr); }
+  }
+  @media (max-width: 39rem) {
+    .map-root { margin-inline: 0; text-align: start; }
+    .map-branches { grid-template-columns: minmax(0, 1fr); margin-inline-start: .6rem; padding: .7rem 0 0 .6rem; border-inline-start: 2px solid var(--line); gap: .55rem; }
+    .map-branch { padding: 0; }
+    .map-branches::before, .map-branch::after { display: none; }
+    .map-branch:first-child::before, .map-branch:last-child::before, .map-branch::before { top: 1.15rem; left: -.6rem; right: auto; width: .6rem; }
+    .branch-title { display: block; text-align: start; min-height: 0; padding: .52rem; }
+  }
+  @media (forced-colors: active) {
+    .map-node[aria-pressed="true"], .map-root[aria-pressed="true"] { outline: 2px solid var(--system-highlight); outline-offset: 2px; }
+  }
+  .map-layout { grid-template-columns: minmax(0, 1.7fr) minmax(0, 1fr); }
+  .view-switch, .network-controls, .layout-switch, .zoom-controls {
+    display: flex; align-items: center; flex-wrap: wrap; gap: .35rem;
+  }
+  .view-switch { padding-bottom: .65rem; border-bottom: 1px solid var(--line); margin-bottom: .7rem; }
+  .network-controls { justify-content: space-between; margin-bottom: .45rem; }
+  .view-switch button, .network-controls button, .related-findings button, .index-link {
+    background: var(--paper); color: var(--accent); border: 1px solid var(--line);
+    padding: .3rem .55rem; min-height: 2.55rem; font-size: .9rem;
+  }
+  .layout-switch button[aria-pressed="true"] {
+    background: var(--accent); color: var(--on-accent); border-color: var(--accent);
+  }
+  .zoom-controls output { min-width: 3.4ch; text-align: center; font-size: .85rem; font-variant-numeric: tabular-nums; }
+  .network-key, #match-count { font-variant-numeric: tabular-nums; font-size: .86rem; color: var(--muted); }
+  #network-stage {
+    height: clamp(320px, 58vh, 530px); overflow: clip; position: relative;
+    touch-action: none; cursor: grab; border: 1px solid var(--line); background: var(--paper);
+    background-image: radial-gradient(circle at 1px 1px, var(--diagram-grid) 1px, transparent 0);
+    background-size: 17px 17px; isolation: isolate;
+  }
+  #network-stage.is-dragging, #network-stage.is-dragging button { cursor: grabbing; user-select: none; }
+  #network-preview {
+    position: absolute; inset: .45rem .45rem auto auto; z-index: 4;
+    max-width: min(22rem, calc(100% - .9rem)); padding: .36rem .55rem;
+    background: var(--paper); color: var(--ink); border: 1px solid var(--line);
+    font-size: .86rem; line-height: 1.35; pointer-events: none;
+  }
+  #network-world { position: absolute; width: 840px; height: 490px; transform-origin: 0 0; }
+  #network-lines { position: absolute; inset: 0; pointer-events: none; overflow: visible; }
+  #network-lines path { fill: none; stroke: var(--diagram-line); stroke-width: 1.6; }
+  #network-lines path.is-near { stroke: var(--accent); stroke-width: 2.6; }
+  #network-lines path.related-edge { stroke: var(--accent); stroke-width: 2.2; stroke-dasharray: 6 5; }
+  .network-node {
+    position: absolute; transform: translate(-50%, -50%);
+    margin: 0; display: grid; align-items: center; justify-items: center; text-align: center;
+    width: 132px; min-height: 47px; line-height: 1.18; font-size: 16px;
+    padding: 8px; background: var(--surface); color: var(--ink);
+    border: 1px solid var(--line); border-radius: 6px; overflow-wrap: break-word;
+  }
+  div.network-node { pointer-events: none; }
+  button.network-node { cursor: grab; }
+  .network-node.anchor { width: 174px; min-height: 48px; font-weight: 750; }
+  .network-node.hub { width: 152px; background: var(--surface-quiet); font-weight: 700; color: var(--accent); }
+  .network-node[aria-pressed="true"] { color: var(--on-accent); background: var(--accent); border-color: var(--accent); z-index: 2; }
+  .network-node.related { border: 2px dashed var(--accent); }
+  .network-node.pinned { outline: 3px double var(--accent); outline-offset: 3px; }
+  .network-node:focus-visible { outline: 3px solid var(--accent); outline-offset: 4px; z-index: 3; }
+  #index-panel label { display: block; font-weight: 650; margin-bottom: .35rem; }
+  #finding-search { width: 100%; min-height: 2.7rem; border: 1px solid var(--line); background: var(--paper); color: var(--ink); font: inherit; padding: .4rem .55rem; }
+  #match-count { margin-block: .55rem; }
+  .index-scroll { overflow-x: auto; }
+  .index-scroll td, .index-scroll th { vertical-align: top; font-size: .88rem; }
+  .index-excerpt { font-weight: 400; margin: .4rem 0 0; }
+  .index-link { text-align: left; font-weight: 700; }
+  .related-findings { border-top: 1px solid var(--line); padding-top: .65rem; }
+  .related-findings h4 { margin: 0 0 .4rem; }
+  #related-buttons { display: flex; flex-wrap: wrap; gap: .35rem; }
+  @media (max-width: 57rem) {
+    .map-layout { grid-template-columns: minmax(0, 1fr); }
+  }
+  @media (max-width: 39rem) {
+    #network-stage { height: clamp(290px, 51vh, 440px); }
+    .index-scroll table { min-width: 24rem; }
+  }
+  @media (forced-colors: active) {
+    #network-lines path { stroke: var(--system-text); }
+    .network-node[aria-pressed="true"] { outline: 3px solid var(--system-highlight); }
+  }  header, main { width: min(76rem, 100% - 3rem); }
+  header { border-top-width: 4px; padding-block: .8rem 1rem; }
+  h1 { font-size: clamp(1.8rem, 3.45vw, 3.1rem); max-width: 36ch; }
+  h1, h2 { text-wrap: balance; overflow-wrap: break-word; min-width: 0; }
+  .intro { margin-bottom: 1.8rem; }
+  .answer { line-height: 1.48; }
+  #start, .from-record { border-radius: 6px; }
+  a, button, input, summary { -webkit-tap-highlight-color: transparent; }
+  button:active { filter: brightness(.89); }
+  button:disabled { cursor: not-allowed; color: var(--muted); background: var(--surface-quiet); }
+  .map-layout { gap: clamp(1.25rem, 3vw, 2.4rem); }
+  .topic-map { padding: 0; border: 0; background: transparent; }
+  .view-switch {
+    gap: .25rem; align-items: end; padding: 0; border-bottom: 1px solid var(--line);
+    margin-bottom: .85rem;
+  }
+  .view-switch button { background: transparent; border: 0; border-bottom: 3px solid transparent; border-radius: 0; color: var(--muted); padding: .55rem .7rem; }
+  .view-switch button[aria-selected="true"] { background: transparent; color: var(--accent); border-color: var(--accent); font-weight: 750; }
+  .network-controls { row-gap: .65rem; }
+  .layout-switch, .zoom-controls { gap: .25rem; }
+  .layout-switch { padding: .2rem; background: var(--surface-quiet); border-radius: 7px; }
+  .network-controls button, .related-findings button, .index-link { border-radius: 5px; }
+  .network-controls button { min-height: 2.5rem; padding-inline: .6rem; }
+  .layout-switch button { border-color: transparent; background: transparent; }
+  .layout-switch button[aria-pressed="true"] { color: var(--accent); background: var(--surface); border-color: var(--line); font-weight: 700; }
+  .network-key { margin-bottom: .45rem; }
+  .map-legend { font-size: .82rem; display: flex; flex-wrap: wrap; gap: .15rem 1rem; margin: 0 0 .65rem; padding: 0; list-style: none; color: var(--muted); }
+  .map-legend li { display: flex; align-items: center; gap: .35rem; }
+  .map-legend li::before { content: ''; width: 1.4rem; border-top: 2px solid var(--diagram-line); }
+  .map-legend li + li::before { border-top: 2px dashed var(--accent); }
+  #network-stage {
+    border-radius: 8px; background-color: var(--surface);
+    background-image: radial-gradient(circle at 1px 1px, var(--diagram-grid) 1px, transparent 0);
+    background-size: 20px 20px;
+    height: clamp(320px, 53vh, 490px);
+  }
+  #network-lines path { stroke: var(--diagram-line); stroke-width: 1.35; }
+  #network-lines path.is-near { stroke: var(--accent); stroke-width: 2.65; }
+  #network-lines path.related-edge { stroke: var(--accent); stroke-width: 1.85; }
+  .network-node { border-color: var(--line); font-weight: 590; min-height: 48px; border-radius: 6px; }
+  .network-node.anchor { border: 2px solid var(--accent); color: var(--accent); }
+  .network-node.hub { border-color: transparent; color: var(--ink); }
+  .network-node[aria-pressed="true"] { color: var(--on-accent); }
+  .network-node:focus-visible { outline-color: var(--accent); }
+  .map-inspector { border-top: 3px solid var(--accent); padding-top: .85rem; }
+  .map-inspector .finding { padding-top: .95rem; }
+  .map-toolbar { gap: .45rem; }
+  .map-toolbar button { border-radius: 5px; font-size: .88rem; }
+  .map-status, #match-count { font-variant-numeric: tabular-nums; }
+  .pin-label { color: var(--accent); }
+  .index-link { border: 0; padding: .08rem 0; min-height: 1.75rem; background: transparent; text-decoration: underline; }
+  #finding-search { border-radius: 5px; }
+  #compare-dialog {
+    width: min(63rem, calc(100% - 2rem)); max-height: calc(100% - 2rem);
+    padding: clamp(.85rem, 2.5vw, 1.8rem); border: 1px solid var(--line); border-top: 4px solid var(--accent);
+    border-radius: 8px; color: var(--ink); background: var(--surface); overflow: auto;
+  }
+  #compare-dialog::backdrop { background: var(--scrim); }
+  .comparison-head { display: flex; align-items: start; justify-content: space-between; flex-wrap: wrap; gap: .4rem 1rem; }
+  .comparison-head h2 { font-size: clamp(1.45rem, 3vw, 2.15rem); margin-bottom: .3rem; }
+  #comparison-cards { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 1.5rem; }
+  #comparison-cards .finding { padding-top: .8rem; }
+  @media (max-width: 44rem) {
+    header, main { width: calc(100% - 1.55rem); }
+    #comparison-cards { grid-template-columns: minmax(0, 1fr); }
+    #compare-dialog { width: calc(100% - 1rem); }
+  }
+  @media (forced-colors: active) {
+    .view-switch button[aria-selected="true"] { border-color: var(--system-highlight); }
+    #network-lines path { stroke: var(--system-text); }
+  }
+  h3 { text-wrap: balance; }
+  .locator .pdf-action { display: inline-block; white-space: nowrap; margin-inline-start: .2rem; }
+  .index-scroll .locator { margin-bottom: 0; font-size: inherit; }
+</style>
+</head>
+<body>
+<a class="skip" id="skip-link" href="#read">Skip to main content</a>
+<header>
+  <h1>Between hope and cruel optimism? The dangers and possibilities of football in fostering hope for male refugees</h1>
+  <p class="citation">Alessio Norrito (2026), Leisure Studies, 45(2), 197 to 211. First published online 5 August 2024. DOI 10.1080/02614367.2024.2387027.</p>
+  <p><a href="../papers/inbox/Alessio/Between%20hope%20and%20cruel%20optimism%20%20The%20dangers%20and%20possibilities%20of%20football%20in%20fostering%20hope%20for%20male%20refugees.pdf#page=1">Open the source PDF</a> <a href="https://doi.org/10.1080/02614367.2024.2387027">Publisher record</a> <a href="../alessio.html">All papers by Alessio Norrito</a></p>
+</header>
+<main>
+  <div id="read" tabindex="-1">
+    <section class="intro" aria-labelledby="question">
+      <h2 id="question">When does football give people who have fled home something to hope for, and when can the professional dream put them at risk?</h2>
+      <p class="answer">The promise of a professional career gave some men a direction, even as the journey to Europe and barriers to training left them with fewer opportunities than the celebrated players they looked up to. Football also offered benefits they could experience in everyday life: movement after work, recognition in town and people they could turn to. Norrito argues that these experiences deserve a place alongside stories of professional success.</p>
+      <p class="task">Compare access to training in the two groups, then trace two ways football mattered to participants without a professional contract.</p>
+      <button id="start" type="button" hidden>Open the finding map</button>
+    </section>
+    <section class="overview" aria-labelledby="comparison-title">
+  <h2 id="comparison-title">How the two groups accessed football training in this study</h2>
+  <div class="table-wrap" tabindex="0" role="region" aria-labelledby="comparison-title">
+    <table aria-labelledby="comparison-title"><thead><tr><th scope="col">What to compare</th><th scope="col">Footballers featured by the Refugee Olympic Team</th><th scope="col">Men who had crossed the Mediterranean</th></tr></thead><tbody><tr><th scope="row">What the evidence covers</th><td>Seven selected public career biographies</td><td>22 interviews and one focus group with 29 men</td></tr><tr><th scope="row">Academy timing</th><td>Six entered before age 15. The seventh player’s enrolment age is unclear.</td><td>None had formal professional-academy experience before crossing. Twelve had been selected by professional or semi-professional academies in their late teens.</td></tr><tr><th scope="row">Changes and obstacles</th><td>Table 1 records one forced-migration interruption (player #5).</td><td>Participants described delays related to documentation and travel, and barriers involving support networks and facilities.</td></tr></tbody></table>
+  </div>
+  <p class="locator"><span>Methodology, Table 1 and ‘The footballers and the dreamers’, article pp. 201 to 204 (PDF pp. 6 to 9). The groups and evidence sources differ, so the entries cannot be used to calculate relative chances of turning professional.</span> <a class="pdf-action" href="../papers/inbox/Alessio/Between%20hope%20and%20cruel%20optimism%20%20The%20dangers%20and%20possibilities%20of%20football%20in%20fostering%20hope%20for%20male%20refugees.pdf#page=7" aria-label="Open PDF. Methodology, Table 1 and ‘The footballers and the dreamers’, article pp. 201 to 204 (PDF pp. 6 to 9). The groups and evidence sources differ, so the entries cannot be used to calculate relative chances of turning professional.">Open PDF</a></p>
+</section>
+    <div class="read-layout">
+      <nav class="contents" aria-labelledby="contents-title">
+        <h2 id="contents-title">Findings</h2>
+        <ul><li><a href="#academy-access">Academy access</a></li><li><a href="#barriers-to-playing">Barriers to playing</a></li><li><a href="#professional-dream">The professional dream</a></li><li><a href="#movement-and-routine">Movement and routine</a></li><li><a href="#local-recognition">Local recognition</a></li><li><a href="#people-to-turn-to">People to turn to</a></li><li><a href="#two-forms-of-hope">Two forms of hope</a></li><li><a href="#method">How the study worked</a></li></ul>
+      </nav>
+      <div>
+        <section aria-labelledby="findings-title">
+          <h2 id="findings-title">What the paper found</h2>
+          <div id="records"><article class="finding" id="academy-access" data-label="Academy access">
+  <h3 tabindex="-1">The players featured online generally entered academies younger</h3>
+  <p class="finding-lede">In the career histories Norrito reviewed, early access to organised training was common. The men interviewed after crossing the Mediterranean had faced a different route into football.</p>
+  <ul><li>Six of the seven public biographies in Table 1 record academy enrolment before age 15. The table gives no enrolment age for player #4.</li><li>The 29 interviewed or focus-group participants had no formal professional-academy experience before crossing. Twelve were playing competitively at the time of the study and had been selected by a professional or semi-professional academy in their late teens.</li></ul>
+  <p class="limit"><strong>Study boundary.</strong> The public biographies were selected from social media, and the groups differ in how they were selected, in migration experiences and in access to opportunities. The comparison gives no estimate of how likely either group was to turn professional.</p>
+  <p class="locator"><span>Results, Table 1, ‘Youth Training Experience’ column, and ‘The footballers and the dreamers’, article pp. 202 to 204 (PDF pp. 7 to 9).</span> <a class="pdf-action" href="../papers/inbox/Alessio/Between%20hope%20and%20cruel%20optimism%20%20The%20dangers%20and%20possibilities%20of%20football%20in%20fostering%20hope%20for%20male%20refugees.pdf#page=7" aria-label="Open PDF. Results, Table 1, ‘Youth Training Experience’ column, and ‘The footballers and the dreamers’, article pp. 202 to 204 (PDF pp. 7 to 9).">Open PDF</a></p>
+  <button class="from-record secondary" type="button" hidden>Find on map</button>
+</article>
+<article class="finding" id="barriers-to-playing" data-label="Barriers to playing">
+  <h3 tabindex="-1">Finding somewhere to play and getting career training were different challenges</h3>
+  <p class="finding-lede">Being able to play in a local programme gave participants a way back onto the pitch. Formal competitive training depended on other resources.</p>
+  <ul><li>Participants described obstacles including required paperwork, the physical demands and time taken by travel, lost support networks and a lack of nearby facilities.</li><li>At the time of participation in the research, 17 of 29 men played through local sport-for-development initiatives. These generally used football to support personal or social aims. Some tried to connect players with academies.</li><li>Table 1 records one forced-migration interruption for a featured player (#5), who subsequently entered an academy before age 15.</li></ul>
+  <p class="limit"><strong>Study boundary.</strong> The two participation counts describe the study group at that time. They do not track later career outcomes. The later group summary says the featured players reported no interruptions, while Table 1 explicitly records one for player #5.</p>
+  <p class="locator"><span>Results, Table 1, row #5, and ‘The footballers and the dreamers’, article pp. 202 to 203 (PDF pp. 7 to 8).</span> <a class="pdf-action" href="../papers/inbox/Alessio/Between%20hope%20and%20cruel%20optimism%20%20The%20dangers%20and%20possibilities%20of%20football%20in%20fostering%20hope%20for%20male%20refugees.pdf#page=8" aria-label="Open PDF. Results, Table 1, row #5, and ‘The footballers and the dreamers’, article pp. 202 to 203 (PDF pp. 7 to 8).">Open PDF</a></p>
+  <button class="from-record secondary" type="button" hidden>Find on map</button>
+</article>
+<article class="finding" id="professional-dream" data-label="The professional dream">
+  <h3 tabindex="-1">Role models made a career feel possible</h3>
+  <p class="finding-lede">Norrito uses Lauren Berlant’s idea of cruel optimism to ask how a promising goal can also get in the way of the well-being someone seeks.</p>
+  <ul><li>Kouako pointed to Samuel Eto’o and Didier Drogba when describing the attraction of professional football in Europe. This is Kouako’s account of the dream’s appeal.</li><li>Norrito reads Abed’s account as an example of a football ambition that formed part of a decision to reach Europe through a dangerous crossing.</li><li>Khaled described friends he saw as having succeeded elsewhere in Europe and said he lacked comparable chances in his own Sicilian town.</li></ul>
+  <p class="limit"><strong>Study boundary.</strong> The paper distinguishes football aspirations from the wider drivers of forced migration. These accounts illustrate how aspirations and risk can overlap. They cannot establish what any participant would have done without that dream.</p>
+  <p class="locator"><span>Theoretical framework, article p. 200 (PDF p. 5), and ‘On the cruel optimism’, article pp. 204 to 205 (PDF pp. 9 to 10). Note 2 explains that participant names are pseudonyms.</span> <a class="pdf-action" href="../papers/inbox/Alessio/Between%20hope%20and%20cruel%20optimism%20%20The%20dangers%20and%20possibilities%20of%20football%20in%20fostering%20hope%20for%20male%20refugees.pdf#page=9" aria-label="Open PDF. Theoretical framework, article p. 200 (PDF p. 5), and ‘On the cruel optimism’, article pp. 204 to 205 (PDF pp. 9 to 10). Note 2 explains that participant names are pseudonyms.">Open PDF</a></p>
+  <button class="from-record secondary" type="button" hidden>Find on map</button>
+</article>
+<article class="finding" id="movement-and-routine" data-label="Movement and routine">
+  <h3 tabindex="-1">Playing could make an ordinary day feel better</h3>
+  <p class="finding-lede">Football mattered to Momo as part of his daily life.</p>
+  <ul><li>Momo owned a shop and used football as a way to move after a long day of sitting at work.</li><li>Norrito interprets this as a source of present well-being and an opportunity to decide how to use and care for his body.</li></ul>
+  <p class="limit"><strong>Study boundary.</strong> Momo’s experience illustrates how movement mattered to him. The study does not measure changes in fitness or health.</p>
+  <p class="locator"><span>‘On hope’, article p. 206 (PDF p. 11), Momo example.</span> <a class="pdf-action" href="../papers/inbox/Alessio/Between%20hope%20and%20cruel%20optimism%20%20The%20dangers%20and%20possibilities%20of%20football%20in%20fostering%20hope%20for%20male%20refugees.pdf#page=11" aria-label="Open PDF. ‘On hope’, article p. 206 (PDF p. 11), Momo example.">Open PDF</a></p>
+  <button class="from-record secondary" type="button" hidden>Find on map</button>
+</article>
+<article class="finding" id="local-recognition" data-label="Local recognition">
+  <h3 tabindex="-1">Match-day recognition followed players into town</h3>
+  <p class="finding-lede">Men who played for the local team near their refugee camp described the pleasure of being known by name.</p>
+  <ul><li>Norrito reports that the local side drew about 100 spectators at home matches.</li><li>The men described children calling them by name in the streets. Norrito interprets this as an opportunity to be recognised for a skill and a role in the community.</li></ul>
+  <p class="limit"><strong>Study boundary.</strong> The players described their own experiences. The example does not show how every resident viewed refugees or whether discrimination changed across the town.</p>
+  <p class="locator"><span>‘On hope’, article p. 206 (PDF p. 11), local team example.</span> <a class="pdf-action" href="../papers/inbox/Alessio/Between%20hope%20and%20cruel%20optimism%20%20The%20dangers%20and%20possibilities%20of%20football%20in%20fostering%20hope%20for%20male%20refugees.pdf#page=11" aria-label="Open PDF. ‘On hope’, article p. 206 (PDF p. 11), local team example.">Open PDF</a></p>
+  <button class="from-record secondary" type="button" hidden>Find on map</button>
+</article>
+<article class="finding" id="people-to-turn-to" data-label="People to turn to">
+  <h3 tabindex="-1">Relationships could last beyond the pursuit of a career</h3>
+  <p class="finding-lede">Some men described people they met through football as sources of help, comfort and safety.</p>
+  <ul><li>Yao had not become a professional footballer. He still valued the time spent playing and spoke of people he could message when he needed help.</li><li>Participants also used family terms for close relationships, including people they had met around the pitch. The paper describes a ‘brother’ as someone a participant could speak with meaningfully every day.</li></ul>
+  <p class="limit"><strong>Study boundary.</strong> Yao’s account and the accounts of family-like bonds are separate examples. The role of football in making these ties comes from participants’ stories and the author’s interpretation.</p>
+  <p class="locator"><span>‘On hope’, Yao’s account on article p. 205 (PDF p. 10), and discussion of family-like bonds on article pp. 206 to 207 (PDF pp. 11 to 12).</span> <a class="pdf-action" href="../papers/inbox/Alessio/Between%20hope%20and%20cruel%20optimism%20%20The%20dangers%20and%20possibilities%20of%20football%20in%20fostering%20hope%20for%20male%20refugees.pdf#page=10" aria-label="Open PDF. ‘On hope’, Yao’s account on article p. 205 (PDF p. 10), and discussion of family-like bonds on article pp. 206 to 207 (PDF pp. 11 to 12).">Open PDF</a></p>
+  <button class="from-record secondary" type="button" hidden>Find on map</button>
+</article>
+<article class="finding" id="two-forms-of-hope" data-label="Two forms of hope">
+  <h3 tabindex="-1">A future ambition can coexist with something to value now</h3>
+  <p class="finding-lede">Norrito calls the hope of earning a living through a football career ‘vertical hope’. He calls the value people find in movement, recognition and relationships in the present ‘horizontal hope’.</p>
+  <ul><li>The author argues that professional ambition can give people a direction when the future is uncertain, even where professional opportunities are scarce and the costs of pursuing them are high.</li><li>He proposes that sport organisations share accounts of everyday football alongside celebrity stories and describe the risks of pursuing a professional career.</li></ul>
+  <p class="limit"><strong>Study boundary.</strong> The two forms of hope are the author’s interpretation of the evidence and can coexist. The proposed changes to how organisations tell these stories were not tested in this study.</p>
+  <p class="locator"><span>‘On hope’ and ‘Conclusion’, article pp. 207 to 208 (PDF pp. 12 to 13).</span> <a class="pdf-action" href="../papers/inbox/Alessio/Between%20hope%20and%20cruel%20optimism%20%20The%20dangers%20and%20possibilities%20of%20football%20in%20fostering%20hope%20for%20male%20refugees.pdf#page=12" aria-label="Open PDF. ‘On hope’ and ‘Conclusion’, article pp. 207 to 208 (PDF pp. 12 to 13).">Open PDF</a></p>
+  <button class="from-record secondary" type="button" hidden>Find on map</button>
+</article></div>
+        </section>
+        <section class="method" aria-labelledby="method">
+          <h2 id="method">How the study worked</h2>
+          <p>Alessio Norrito drew on 22 interviews and one focus group involving 29 men from Northern and Western Africa who had crossed the Mediterranean. He compared their accounts with public biographies of seven footballers featured on Refugee Olympic Team social media, checking career histories against Transfermarkt and news coverage. Participants helped shape the research question, and Norrito looked for recurring patterns in their accounts. See Methodology, article pp. 201 to 202 (PDF pp. 6 to 7).</p>
+          <p><strong>How far the findings reach.</strong> The comparison puts selected public biographies next to interviews with a different group of people. The paper focuses its interpretation on men, although the seven-player biography table includes a woman. The accounts describe experiences in these groups. They cannot establish the odds of a professional career, the effect of football on migration decisions, or the average effect of playing on well-being.</p>
+          <p class="locator"><span>Methodology, article pp. 201 to 202 (PDF pp. 6 to 7)</span> <a class="pdf-action" href="../papers/inbox/Alessio/Between%20hope%20and%20cruel%20optimism%20%20The%20dangers%20and%20possibilities%20of%20football%20in%20fostering%20hope%20for%20male%20refugees.pdf#page=6" aria-label="Open PDF. Methodology, article pp. 201 to 202 (PDF pp. 6 to 7)">Open PDF</a></p>
+        </section>
+      </div>
+    </div>
+  </div>
+  <section id="explore" aria-labelledby="explore-title" hidden>
+    <h2 id="explore-title" tabindex="-1">Map the two forms of hope</h2>
+    <p class="map-intro">Select a finding to see the evidence and its PDF source. Pin it or Shift-click another finding to compare.</p>
+    <div class="map-layout">
+      <nav class="topic-map" aria-label="Finding map" id="topic-map" data-first="two-forms-of-hope">
+                <div class="view-switch" role="tablist" aria-label="Explore view">
+          <button type="button" id="view-network" data-view="network" role="tab" aria-controls="network-panel" aria-selected="true" tabindex="0">Network</button>
+          <button type="button" id="view-outline" data-view="outline" role="tab" aria-controls="outline-panel" aria-selected="false" tabindex="-1">Outline</button>
+          <button type="button" id="view-index" data-view="index" role="tab" aria-controls="index-panel" aria-selected="false" tabindex="-1">Evidence index</button>
+        </div>
+        <section id="network-panel" role="tabpanel" aria-labelledby="view-network">
+          <div class="network-controls">
+            <div class="layout-switch" role="group" aria-label="Network layout">
+              <button type="button" data-layout="constellation" aria-pressed="true">Radial</button>
+              <button type="button" data-layout="grouped" aria-pressed="false">Grouped</button>
+            </div>
+            <div class="zoom-controls" role="group" aria-label="Network zoom">
+              <button type="button" id="zoom-out" aria-label="Zoom out">−</button>
+              <output id="zoom-level" aria-live="off">100%</output>
+              <button type="button" id="zoom-in" aria-label="Zoom in">+</button>
+              <button type="button" id="fit-network">Fit map</button>
+              <button type="button" id="reset-network">Reset layout</button>
+            </div>
+          </div>
+          <p class="network-key" id="network-key">Drag a finding to move it, or drag the background to pan.</p>
+          <ul class="map-legend" aria-label="Map legend"><li>Branch</li><li>Related finding</li></ul>
+          <div id="network-stage" aria-label="Finding network" aria-describedby="network-key">
+            <div id="network-preview" aria-hidden="true" hidden></div>
+            <div id="network-world">
+              <svg id="network-lines" width="840" height="490" viewBox="0 0 840 490" aria-hidden="true"></svg>
+            </div>
+          </div>
+        </section>
+        <section id="index-panel" role="tabpanel" aria-labelledby="view-index" hidden>
+          <label for="finding-search">Search findings and evidence</label>
+          <input id="finding-search" type="search" autocomplete="off">
+          <p id="match-count" role="status"></p>
+          <div class="index-scroll">
+            <table aria-label="Evidence index">
+              <thead><tr><th scope="col">Finding</th><th scope="col">Branch</th><th scope="col">Source</th></tr></thead>
+              <tbody id="finding-index"></tbody>
+            </table>
+          </div>
+        </section>
+        <div id="outline-panel" role="tabpanel" aria-labelledby="view-outline" hidden>
+<p class="map-key">Branches group related topics from the paper.</p>
+        <button class="map-root" data-finding="two-forms-of-hope" type="button" aria-pressed="false">Hope through football</button>
+        <ul class="map-branches" style="--branches: 2">
+          <li class="map-branch"><h3 class="branch-title">A career to work towards</h3><ul class="map-nodes"><li><button class="map-node" data-finding="academy-access" type="button" aria-pressed="false">Academy access</button></li><li><button class="map-node" data-finding="barriers-to-playing" type="button" aria-pressed="false">Barriers to playing</button></li><li><button class="map-node" data-finding="professional-dream" type="button" aria-pressed="false">The professional dream</button></li></ul></li><li class="map-branch"><h3 class="branch-title">What football offers now</h3><ul class="map-nodes"><li><button class="map-node" data-finding="movement-and-routine" type="button" aria-pressed="false">Movement and routine</button></li><li><button class="map-node" data-finding="local-recognition" type="button" aria-pressed="false">Local recognition</button></li><li><button class="map-node" data-finding="people-to-turn-to" type="button" aria-pressed="false">People to turn to</button></li></ul></li>
+        </ul>
+        
+        </div>
+        <div class="map-actions">
+          <a href="#evidence-heading" id="read-evidence">Read selected evidence</a>
+          <button type="button" id="back">Return to Read</button>
+        </div>
+      </nav>
+      <section class="map-inspector" aria-labelledby="evidence-heading">
+        <h3 id="evidence-heading" tabindex="-1">Evidence</h3>
+        <p class="map-status" id="status" role="status"></p>
+        <div class="map-toolbar">
+          <button type="button" class="secondary" id="pin-current">Pin this finding</button>
+          <button type="button" id="open-comparison" hidden>Compare side by side</button>
+          <button type="button" class="secondary" id="clear-pin" hidden>Clear pinned finding</button>
+        </div>
+        <div id="results"></div>
+        <div id="related-findings" class="related-findings" hidden>
+          <h4>Related findings</h4>
+          <div id="related-buttons"></div>
+        </div>
+
+      </section>
+    </div>
+    <details>
+      <summary>Study methods and context</summary>
+      <div class="explore-context">
+        <p>Alessio Norrito drew on 22 interviews and one focus group involving 29 men from Northern and Western Africa who had crossed the Mediterranean. He compared their accounts with public biographies of seven footballers featured on Refugee Olympic Team social media, checking career histories against Transfermarkt and news coverage. Participants helped shape the research question, and Norrito looked for recurring patterns in their accounts. See Methodology, article pp. 201 to 202 (PDF pp. 6 to 7).</p>
+        <p><strong>How far the findings reach.</strong> The comparison puts selected public biographies next to interviews with a different group of people. The paper focuses its interpretation on men, although the seven-player biography table includes a woman. The accounts describe experiences in these groups. They cannot establish the odds of a professional career, the effect of football on migration decisions, or the average effect of playing on well-being.</p>
+        <p class="locator"><span>Methodology, article pp. 201 to 202 (PDF pp. 6 to 7)</span> <a class="pdf-action" href="../papers/inbox/Alessio/Between%20hope%20and%20cruel%20optimism%20%20The%20dangers%20and%20possibilities%20of%20football%20in%20fostering%20hope%20for%20male%20refugees.pdf#page=6" aria-label="Open PDF. Methodology, article pp. 201 to 202 (PDF pp. 6 to 7)">Open PDF</a></p>
+        <div id="explore-table"></div>
+      </div>
+    </details>
+  </section>
+  <dialog id="compare-dialog" aria-labelledby="compare-title">
+    <div class="comparison-head">
+      <h2 id="compare-title">Compare findings</h2>
+      <button type="button" id="close-comparison" class="secondary" autofocus>Close comparison</button>
+    </div>
+    <div id="comparison-cards"></div>
+  </dialog>
+</main>
+<script>
+(() => {
+  const get = id => document.getElementById(id);
+  const read = get('read');
+  const skip = get('skip-link');
+  const explore = get('explore');
+  const title = get('explore-title');
+  const start = get('start');
+  const records = [...get('records').children];
+  const byId = new Map(records.map(record => [record.id, record]));
+  const map = get('topic-map');
+  const outlineNodes = [...map.querySelectorAll('#outline-panel button[data-finding]')];
+  const branches = [...map.querySelectorAll('.map-branch')];
+  const stage = get('network-stage');
+  const world = get('network-world');
+  const preview = get('network-preview');
+  const lines = get('network-lines');
+  const status = get('status');
+  const results = get('results');
+  const pin = get('pin-current');
+  const clear = get('clear-pin');
+  const overview = read.querySelector('.overview');
+  const relationPairs = [["academy-access", "barriers-to-playing"], ["barriers-to-playing", "professional-dream"], ["professional-dream", "movement-and-routine"], ["local-recognition", "people-to-turn-to"]];
+  const viewButtons = [...map.querySelectorAll('[data-view]')];
+  const layoutButtons = [...map.querySelectorAll('[data-layout]')];
+  const graph = new Map();
+  const evidenceRows = [];
+  const groupNames = new Map();
+  const edges = [];
+  const width = 840;
+  const height = 490;
+  const narrow = matchMedia('(max-width: 39rem)');
+  let active = map.dataset.first;
+  let pinned = '';
+  let hovered = '';
+  let layout = 'constellation';
+  let view = narrow.matches ? 'outline' : 'network';
+  let scale = 1;
+  let pan = { x: 0, y: 0 };
+  let needsFit = true;
+  let drag = null;
+  let suppressedClick = null;
+
+  function makeNode(id, label, type = '', interactive = true) {
+    const element = document.createElement(interactive ? 'button' : 'div');
+    element.className = 'network-node ' + type;
+    element.textContent = label;
+    if (interactive) {
+      element.type = 'button';
+      element.dataset.graphFinding = id;
+      element.setAttribute('aria-pressed', 'false');
+      element.addEventListener('click', event => {
+        if (event.detail && suppressedClick === element) return;
+        selectFinding(id, event.shiftKey);
+      });
+      element.addEventListener('pointerenter', event => {
+        if (event.pointerType === 'mouse' && !drag) {
+          hovered = id;
+          preview.textContent = byId.get(id).querySelector('h3').textContent;
+          preview.hidden = false;
+          paintNetwork();
+        }
+      });
+      element.addEventListener('pointerleave', () => {
+        if (hovered === id) {
+          hovered = '';
+          preview.hidden = true;
+          paintNetwork();
+        }
+      });
+      element.addEventListener('focus', () => {
+        if (element.matches(':focus-visible')) centerIfClipped(id);
+      });
+    }
+    world.append(element);
+    graph.set(id, { element, x: 0, y: 0 });
+  }
+
+  function makeEdge(from, to, related = false) {
+    const path = document.createElementNS('http://www.w3.org/2000/svg', 'path');
+    lines.append(path);
+    edges.push({ from, to, related, path });
+  }
+
+  const root = map.querySelector('.map-root');
+  const rootId = root.dataset.finding || 'root';
+  makeNode(rootId, root.textContent, 'anchor', !!root.dataset.finding);
+  if (root.dataset.finding) groupNames.set(rootId, 'Overview');
+  const branchNodes = branches.map((branch, index) => {
+    const id = 'branch-' + index;
+    const label = branch.querySelector('.branch-title').textContent;
+    makeNode(id, label, 'hub', false);
+    makeEdge(rootId, id);
+    const children = [...branch.querySelectorAll('[data-finding]')].map(button => {
+      const finding = button.dataset.finding;
+      makeNode(finding, button.textContent);
+      makeEdge(id, finding);
+      groupNames.set(finding, label);
+      return finding;
+    });
+    return { id, children };
+  });
+  const context = map.querySelector('.map-context [data-finding]');
+  if (context) {
+    makeNode(context.dataset.finding, context.textContent);
+    makeEdge(rootId, context.dataset.finding);
+    groupNames.set(context.dataset.finding, 'Study context');
+  }
+  for (const [from, to] of relationPairs) makeEdge(from, to, true);
+
+  function position(id, x, y) {
+    Object.assign(graph.get(id), { x, y });
+  }
+
+  function arrange() {
+    const grouped = layout === 'grouped';
+    position(rootId, 420, grouped ? 55 : 188);
+    if (context) position(context.dataset.finding, 420, grouped ? 445 : 51);
+    branchNodes.forEach(({ id, children }, index) => {
+      if (grouped) {
+        const x = width * (index + .5) / branchNodes.length;
+        position(id, x, 135);
+        children.forEach((child, step) => position(child, x, 215 + step * 71));
+        return;
+      }
+      const lower = branchNodes.length === 3 && index === 1;
+      const left = index === 0;
+      const x = left ? 239 : 601;
+      position(id, lower ? 420 : x, lower ? 326 : 247);
+      children.forEach((child, step) => {
+        const offset = step - (children.length - 1) / 2;
+        position(child, lower ? 420 + offset * 160 : (left ? 87 : 753), lower ? 424 : 235 + offset * 120);
+      });
+    });
+    paintNetwork();
+  }
+
+  function neighborIds(id) {
+    return relationPairs.flatMap(([a, b]) => id === a ? [b] : id === b ? [a] : []);
+  }
+
+  function paintNetwork() {
+    const focus = hovered || active;
+    const nearby = new Set(neighborIds(focus));
+    const branch = branchNodes.find(({ children }) => children.includes(focus));
+    for (const [id, node] of graph) {
+      node.element.style.left = node.x + 'px';
+      node.element.style.top = node.y + 'px';
+      node.element.classList.toggle('related', nearby.has(id));
+      node.element.classList.toggle('pinned', pinned === id);
+    }
+    for (const { from, to, related, path } of edges) {
+      const near = from === focus || to === focus;
+      path.classList.toggle('related-edge', related);
+      path.classList.toggle('is-near', near || (from === rootId && to === branch?.id));
+      path.style.display = related && !near ? 'none' : '';
+      const a = graph.get(from);
+      const b = graph.get(to);
+      const bend = related ? 24 : 0;
+      path.setAttribute('d', 'M ' + a.x + ' ' + a.y + ' Q ' + ((a.x + b.x) / 2 + bend) + ' ' +
+        ((a.y + b.y) / 2 - bend) + ' ' + b.x + ' ' + b.y);
+    }
+  }
+
+  function paintViewport() {
+    world.style.transform = 'translate(' + pan.x + 'px, ' + pan.y + 'px) scale(' + scale + ')';
+    get('zoom-level').value = Math.round(scale * 100) + '%';
+  }
+
+  function fit() {
+    if (!stage.clientWidth) return;
+    const all = [...graph.values()];
+    const left = Math.min(0, ...all.map(node => node.x - 82));
+    const right = Math.max(width, ...all.map(node => node.x + 82));
+    const top = Math.min(0, ...all.map(node => node.y - 34));
+    const bottom = Math.max(height, ...all.map(node => node.y + 34));
+    scale = Math.min((stage.clientWidth - 18) / (right - left), (stage.clientHeight - 18) / (bottom - top), 1.15);
+    pan = { x: (stage.clientWidth - (right + left) * scale) / 2, y: (stage.clientHeight - (bottom + top) * scale) / 2 };
+    needsFit = false;
+    paintViewport();
+  }
+
+  function centerIfClipped(id) {
+    const node = graph.get(id);
+    const x = pan.x + node.x * scale;
+    const y = pan.y + node.y * scale;
+    const edge = 95 * scale;
+    if (x < edge || x > stage.clientWidth - edge || y < edge / 2 || y > stage.clientHeight - edge / 2) {
+      pan = { x: stage.clientWidth / 2 - node.x * scale, y: stage.clientHeight / 2 - node.y * scale };
+      paintViewport();
+    }
+  }
+
+  function zoom(factor, x = stage.clientWidth / 2, y = stage.clientHeight / 2) {
+    const next = Math.max(.23, Math.min(2.1, scale * factor));
+    pan = { x: x - (x - pan.x) * next / scale, y: y - (y - pan.y) * next / scale };
+    scale = next;
+    paintViewport();
+  }
+
+  function updateView() {
+    for (const button of viewButtons) {
+      const selected = button.dataset.view === view;
+      button.setAttribute('aria-selected', String(selected));
+      button.tabIndex = selected ? 0 : -1;
+      get(button.getAttribute('aria-controls')).hidden = !selected;
+    }
+    if (view === 'network' && needsFit) fit();
+  }
+
+  function appendFinding(id, prefix) {
+    const article = byId.get(id).cloneNode(true);
+    article.removeAttribute('id');
+    article.querySelector('.from-record').remove();
+    if (prefix) {
+      const label = document.createElement('p');
+      label.className = 'pin-label';
+      label.textContent = prefix;
+      article.prepend(label);
+    }
+    results.append(article);
+  }
+
+  function update() {
+    for (const node of outlineNodes) {
+      node.setAttribute('aria-pressed', String(node.dataset.finding === active));
+    }
+    for (const { element } of graph.values()) {
+      if (element.dataset.graphFinding) element.setAttribute('aria-pressed', String(element.dataset.graphFinding === active));
+    }
+    for (const branch of branches) {
+      branch.classList.toggle('active', !!branch.querySelector('[aria-pressed="true"]'));
+    }
+    results.replaceChildren();
+    const compare = pinned && pinned !== active;
+    appendFinding(active, compare ? 'Selected finding' : '');
+    if (compare) appendFinding(pinned, 'Pinned finding');
+    const label = byId.get(active).dataset.label;
+    status.textContent = compare ? label + ' compared with ' + byId.get(pinned).dataset.label + '.'
+      : pinned ? label + ' pinned. Choose another finding to compare.' : label + ' selected.';
+    pin.textContent = pinned === active ? 'Unpin this finding' : 'Pin this finding';
+    clear.hidden = !compare;
+    get('open-comparison').hidden = !compare;
+    const related = neighborIds(active);
+    get('related-findings').hidden = !related.length;
+    get('related-buttons').replaceChildren(...related.map(id => {
+      const button = document.createElement('button');
+      button.type = 'button';
+      button.textContent = byId.get(id).dataset.label;
+      button.addEventListener('click', () => {
+        selectFinding(id);
+        get('evidence-heading').focus();
+      });
+      return button;
+    }));
+    paintNetwork();
+  }
+
+  function selectFinding(id, compare = false) {
+    if (compare && id !== active) pinned = active;
+    active = id;
+    update();
+  }
+
+  function createIndex() {
+    for (const record of records) {
+      const row = get('finding-index').insertRow();
+      const head = document.createElement('th');
+      head.scope = 'row';
+      const button = document.createElement('button');
+      button.className = 'index-link';
+      button.type = 'button';
+      button.textContent = record.dataset.label;
+      button.addEventListener('click', () => {
+        selectFinding(record.id);
+        view = 'network';
+        updateView();
+        graph.get(record.id).element.focus();
+        centerIfClipped(record.id);
+      });
+      const excerpt = record.querySelector('.finding-lede').cloneNode(true);
+      excerpt.className = 'index-excerpt';
+      head.append(button, excerpt);
+      row.append(head);
+      const group = groupNames.get(record.id);
+      row.insertCell().textContent = group;
+      row.insertCell().append(record.querySelector('.locator').cloneNode(true));
+      evidenceRows.push({ row, text: (record.dataset.label + ' ' + group + ' ' + record.textContent).toLowerCase() });
+    }
+    filterIndex();
+  }
+
+  function filterIndex() {
+    const terms = get('finding-search').value.trim().toLowerCase().split(/\s+/).filter(Boolean);
+    let matches = 0;
+    for (const { row, text } of evidenceRows) {
+      const match = terms.every(term => text.includes(term));
+      row.hidden = !match;
+      if (match) matches += 1;
+    }
+    get('match-count').textContent = matches ? matches + (matches === 1 ? ' finding' : ' findings') : 'No findings match your search.';
+  }
+
+  function open(id) {
+    if (overview && !get('explore-comparison')) {
+      const copy = overview.cloneNode(true);
+      copy.querySelector('h2').id = 'explore-comparison';
+      for (const item of [copy, ...copy.querySelectorAll('[aria-labelledby]')]) {
+        item.setAttribute('aria-labelledby', 'explore-comparison');
+      }
+      get('explore-table').append(copy);
+    }
+    selectFinding(id);
+    read.hidden = true;
+    explore.hidden = false;
+    skip.href = '#explore-title';
+    updateView();
+    if (view === 'network') centerIfClipped(id);
+    title.focus({ preventScroll: true });
+    title.scrollIntoView({ block: 'start' });
+  }
+
+  stage.addEventListener('pointerdown', event => {
+    if (!event.isPrimary || event.button !== 0) return;
+    suppressedClick = null;
+    const target = event.target.closest('button[data-graph-finding]');
+    const id = target?.dataset.graphFinding;
+    const origin = id ? graph.get(id) : pan;
+    drag = { id, target, pointer: event.pointerId, x: event.clientX, y: event.clientY, ox: origin.x, oy: origin.y, moved: false };
+    (target || stage).setPointerCapture(event.pointerId);
+  });
+  stage.addEventListener('pointermove', event => {
+    if (!drag || drag.pointer !== event.pointerId) return;
+    const dx = event.clientX - drag.x;
+    const dy = event.clientY - drag.y;
+    if (!drag.moved && Math.hypot(dx, dy) <= 5) return;
+    drag.moved = true;
+    hovered = '';
+    preview.hidden = true;
+    stage.classList.add('is-dragging');
+    if (drag.id) {
+      position(drag.id, drag.ox + dx / scale, drag.oy + dy / scale);
+      paintNetwork();
+    } else {
+      pan = { x: drag.ox + dx, y: drag.oy + dy };
+      paintViewport();
+    }
+  });
+  function finishDrag(event) {
+    if (!drag || drag.pointer !== event.pointerId) return;
+    suppressedClick = drag.moved || event.type === 'pointercancel' ? drag.target : null;
+    drag = null;
+    stage.classList.remove('is-dragging');
+  }
+  stage.addEventListener('pointerup', finishDrag);
+  stage.addEventListener('pointercancel', finishDrag);
+  stage.addEventListener('lostpointercapture', finishDrag);
+
+  for (const button of viewButtons) {
+    button.addEventListener('click', () => {
+      view = button.dataset.view;
+      hovered = '';
+      preview.hidden = true;
+      updateView();
+      paintNetwork();
+    });
+  }
+
+  for (const [index, button] of viewButtons.entries()) {
+    button.addEventListener('keydown', event => {
+      const offsets = { ArrowRight: index + 1, ArrowLeft: index - 1, Home: 0, End: viewButtons.length - 1 };
+      if (!Object.hasOwn(offsets, event.key)) return;
+      event.preventDefault();
+      const next = viewButtons[(offsets[event.key] + viewButtons.length) % viewButtons.length];
+      next.click();
+      next.focus();
+    });
+  }
+  get('open-comparison').addEventListener('click', () => {
+    const cards = [...results.querySelectorAll('article')].map(article => article.cloneNode(true));
+    get('comparison-cards').replaceChildren(...cards);
+    get('compare-dialog').showModal();
+  });
+  get('close-comparison').addEventListener('click', () => get('compare-dialog').close());
+  for (const button of layoutButtons) {
+    button.addEventListener('click', () => {
+      layout = button.dataset.layout;
+      for (const option of layoutButtons) option.setAttribute('aria-pressed', String(option === button));
+      arrange();
+      fit();
+    });
+  }
+  for (const node of outlineNodes) {
+    node.addEventListener('click', event => selectFinding(node.dataset.finding, event.shiftKey));
+  }
+  get('zoom-in').addEventListener('click', () => zoom(1.25));
+  get('zoom-out').addEventListener('click', () => zoom(.8));
+  get('fit-network').addEventListener('click', fit);
+  get('reset-network').addEventListener('click', () => { arrange(); fit(); });
+  get('finding-search').addEventListener('input', filterIndex);
+  window.addEventListener('resize', () => { needsFit = true; if (view === 'network') fit(); });
+  pin.addEventListener('click', () => {
+    pinned = pinned === active ? '' : active;
+    update();
+  });
+  clear.addEventListener('click', () => {
+    pinned = '';
+    update();
+    pin.focus();
+  });
+  get('read-evidence').addEventListener('click', event => {
+    event.preventDefault();
+    get('evidence-heading').focus();
+  });
+  get('back').addEventListener('click', () => {
+    explore.hidden = true;
+    read.hidden = false;
+    skip.href = '#read';
+    byId.get(active).querySelector('h3').focus();
+  });
+  start.addEventListener('click', () => open(map.dataset.first));
+  for (const record of records) {
+    const action = record.querySelector('.from-record');
+    action.addEventListener('click', () => open(record.id));
+    action.hidden = false;
+  }
+  arrange();
+  createIndex();
+  start.hidden = false;
+})();
+
+</script>
+</body>
+</html>

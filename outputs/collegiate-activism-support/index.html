@@ -1,0 +1,783 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Who among collegiate athletes participates in activism, which issues they treat as social justice causes, and whose support they feel.">
+<title>Collegiate Athletes Engaging in Activism: Perceptions of Social Justice Causes and Support from Significant Social Agents</title>
+<style>
+  :root {
+    color-scheme: light;
+    --paper: #f7f5ee;
+    --surface: #fffdf6;
+    --surface-quiet: #eeebe1;
+    --ink: #202925;
+    --muted: #4b5650;
+    --line: #a0aa9e;
+    --accent: #285649;
+    --on-accent: #fffaf0;
+    --series-2: #1d5b79;
+    --series-3: #8c4a12;
+    --diagram-grid: #e1e3d9;
+    --scrim: rgb(32 41 37 / .48);
+    --system-text: CanvasText;
+    --system-highlight: Highlight;
+    --display-font: Georgia, serif;
+    --body-font: system-ui, sans-serif;
+  }
+  html, body { overflow-x: clip; }
+  * { box-sizing: border-box; }
+  [hidden] { display: none !important; }
+  body { margin: 0; background: var(--paper); color: var(--ink); font: 1rem/1.62 var(--body-font); overflow-wrap: anywhere; }
+  a { color: var(--accent); text-underline-offset: .19em; }
+  a:hover { text-decoration-thickness: .13em; }
+  :focus-visible, [tabindex="-1"]:focus { outline: 3px solid var(--accent); outline-offset: 4px; }
+  .skip { position: absolute; inset: .6rem auto auto .6rem; transform: translateY(-200%); background: var(--paper); padding: .5rem 1rem; z-index: 10; }
+  .skip:focus { transform: none; }
+  header, main, footer { width: min(76rem, 100% - 2.5rem); margin-inline: auto; }
+  header { border-top: 4px solid var(--accent); border-bottom: 1px solid var(--line); padding: .85rem 0 1.15rem; }
+  .citation { color: var(--muted); font-size: .94rem; }
+  h1, h2, h3, h4 { font-family: var(--display-font); font-weight: 600; line-height: 1.16; text-wrap: pretty; }
+  h1 { font-size: clamp(1.8rem, 3.45vw, 3.05rem); max-width: 36ch; margin: .3em 0 .36em; letter-spacing: -.025em; }
+  h2 { font-size: clamp(1.55rem, 3.2vw, 2.35rem); margin: 0 0 .55em; }
+  h3 { font-size: clamp(1.24rem, 2.3vw, 1.56rem); margin: 0 0 .5em; text-wrap: balance; }
+  h2, h3, article { scroll-margin-top: 1.15rem; }
+  p { margin: 0 0 .85rem; max-width: 70ch; }
+  header p:last-child, article p:last-child { margin-bottom: 0; }
+  header a + a { margin-inline-start: 1.1em; }
+  main { padding-block: clamp(1.35rem, 3vw, 2.35rem) 3rem; }
+  .intro { padding-inline-start: clamp(.8rem, 3vw, 1.6rem); border-inline-start: .27rem solid var(--accent); margin-bottom: 2rem; }
+  .intro h2 { max-width: 45ch; }
+  .answer { color: var(--accent); font-size: clamp(1.1rem, 2.05vw, 1.3rem); font-weight: 600; max-width: 62ch; line-height: 1.48; }
+  .task, .locator { color: var(--muted); }
+  .locator { font-size: .91rem; }
+  .locator .pdf-action { display: inline-block; white-space: nowrap; margin-inline-start: .25rem; }
+  button, select { font: inherit; color: var(--ink); min-height: 2.75rem; }
+  button { border: 1px solid var(--accent); background: var(--accent); color: var(--on-accent); padding: .37rem .8rem; cursor: pointer; border-radius: 6px; transition: background-color .15s ease, color .15s ease, border-color .15s ease; }
+  button:focus-visible { outline-offset: 3px; }
+  button:hover { text-decoration: underline; }
+  button:active { filter: brightness(.9); }
+  button.secondary { background: transparent; color: var(--accent); }
+  .read-layout { display: grid; grid-template-columns: minmax(11rem, 1fr) minmax(0, 3fr); gap: 2rem; align-items: start; }
+  .contents { border-top: 1px solid var(--line); padding-top: .95rem; }
+  .contents h2 { font: 700 1rem/1.5 var(--body-font); }
+  .contents ul, .finding ul { padding-inline-start: 1.35rem; }
+  .contents li { margin-block: .35rem; }
+  .overview { margin-bottom: 2.2rem; }
+  .table-wrap { overflow: auto; }
+  table { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums; overflow-wrap: normal; word-break: normal; }
+  th, td { text-align: start; padding: .55rem .6rem; border-bottom: 1px solid var(--line); vertical-align: top; }
+  th[scope="row"] { min-width: 7.5rem; }
+  .table-wrap table { min-width: 34rem; }
+  .index-scroll table { min-width: 28rem; }
+  thead { border-bottom: 2px solid var(--accent); }
+  .table-wrap + .locator { margin-top: .65rem; }
+  .finding { border-top: 1px solid var(--line); padding-block: 1.25rem 1.6rem; min-width: 0; }
+  .finding-lede { font-weight: 650; }
+  .finding li + li { margin-top: .45rem; }
+  .limit { padding-inline-start: .75rem; border-inline-start: 2px solid var(--line); }
+  .method { margin-top: 1.7rem; border-top: 1px solid var(--line); padding-top: 1.2rem; }
+  details { margin-top: 1.6rem; border-top: 1px solid var(--line); padding-top: .65rem; }
+  summary { cursor: pointer; color: var(--accent); font-weight: 650; padding-block: .35rem; }
+  .explore-context { padding-top: .7rem; }
+
+  .map-intro { max-width: 62ch; }
+  .map-layout { display: grid; grid-template-columns: minmax(0, 1.65fr) minmax(0, 1fr); gap: clamp(1.2rem, 2.8vw, 2.2rem); align-items: start; }
+  .workbench { min-width: 0; }
+  .view-switch { display: flex; flex-wrap: wrap; align-items: end; gap: .25rem; border-bottom: 1px solid var(--line); margin-bottom: .85rem; }
+  .view-switch button { background: transparent; border: 0; border-bottom: 3px solid transparent; border-radius: 0; color: var(--muted); padding: .55rem .75rem; }
+  .view-switch button[aria-selected="true"] { color: var(--accent); border-color: var(--accent); font-weight: 750; }
+  .control-bar { display: flex; flex-wrap: wrap; gap: .5rem 1rem; align-items: center; justify-content: space-between; margin-bottom: .75rem; }
+  .seg-group { display: flex; flex-wrap: wrap; gap: .25rem; padding: .2rem; background: var(--surface-quiet); border-radius: 7px; }
+  .seg-group button { background: transparent; border-color: transparent; color: var(--ink); min-height: 2.5rem; padding: .3rem .65rem; font-size: .9rem; border-radius: 5px; }
+  .seg-group button[aria-pressed="true"] { background: var(--surface); color: var(--accent); border-color: var(--line); font-weight: 700; }
+  .chart-card { border: 1px solid var(--line); border-radius: 8px; background: var(--surface); padding: .9rem; }
+  .chart-legend { display: flex; flex-wrap: wrap; gap: .4rem 1.1rem; list-style: none; padding: 0; margin: 0 0 .65rem; font-size: .86rem; color: var(--muted); }
+  .chart-legend li { display: inline-flex; align-items: center; gap: .4rem; }
+  .swatch { width: 12px; height: 12px; display: inline-block; flex: 0 0 auto; }
+  .swatch.gs { background: var(--accent); border-radius: 50%; }
+  .swatch.is { background: var(--series-2); border-radius: 2px; }
+  .swatch.aa { background: var(--series-3); transform: rotate(45deg); width: 10px; height: 10px; }
+  .chart-svg { width: 100%; height: auto; display: block; }
+  .agent-pills { display: flex; flex-wrap: wrap; gap: .4rem; margin-top: .85rem; }
+  .agent-pills button { background: var(--paper); color: var(--ink); border-color: var(--line); font-size: .88rem; min-height: 2.5rem; padding: .3rem .65rem; }
+  .agent-pills button[aria-pressed="true"] { background: var(--accent); color: var(--on-accent); border-color: var(--accent); font-weight: 700; }
+  .chart-note { font-size: .88rem; color: var(--muted); margin: .65rem 0 0; }
+  .map-actions { display: flex; flex-wrap: wrap; align-items: center; gap: .4rem .9rem; margin-top: .95rem; }
+  .map-actions button { background: transparent; border: 0; color: var(--accent); text-decoration: underline; padding-inline: .2rem; }
+  .map-actions a { display: inline-flex; align-items: center; min-height: 2.75rem; }
+  .map-inspector { border-top: 3px solid var(--accent); padding-top: .85rem; min-width: 0; }
+  .map-inspector .finding { padding-block: .85rem 1.2rem; }
+  .map-status, #match-count { font-variant-numeric: tabular-nums; color: var(--muted); font-size: .91rem; margin-bottom: .5rem; }
+  .map-toolbar { display: flex; flex-wrap: wrap; gap: .45rem .7rem; margin-bottom: .7rem; }
+  .map-toolbar button { font-size: .88rem; min-height: 2.55rem; }
+  .pin-label { color: var(--accent); margin-bottom: .45rem; font-size: .85rem; font-weight: 700; }
+  #index-panel label { display: block; font-weight: 650; margin-bottom: .35rem; }
+  #finding-search { width: 100%; min-height: 2.75rem; border: 1px solid var(--line); border-radius: 5px; background: var(--paper); color: var(--ink); font: inherit; padding: .4rem .55rem; }
+  .index-scroll { overflow-x: auto; }
+  .index-scroll td, .index-scroll th { vertical-align: top; font-size: .9rem; }
+  .index-excerpt { font-weight: 400; margin: .35rem 0 0; }
+  .index-link { border: 0; padding: .08rem 0; min-height: 1.75rem; background: transparent; color: var(--accent); text-decoration: underline; text-align: left; font-weight: 700; }
+  #compare-dialog { width: min(63rem, calc(100% - 2rem)); max-height: calc(100% - 2rem); padding: clamp(.85rem, 2.5vw, 1.8rem); border: 1px solid var(--line); border-top: 4px solid var(--accent); border-radius: 8px; color: var(--ink); background: var(--surface); overflow: auto; }
+  #compare-dialog::backdrop { background: var(--scrim); }
+  .comparison-head { display: flex; align-items: start; justify-content: space-between; flex-wrap: wrap; gap: .4rem 1rem; }
+  #comparison-cards { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 1.5rem; }
+  #comparison-cards .finding { padding-top: .8rem; }
+
+  @media (max-width: 57rem) {
+    .map-layout { grid-template-columns: minmax(0, 1fr); }
+  }
+  @media (max-width: 48rem) {
+    .read-layout { grid-template-columns: minmax(0, 1fr); }
+    .contents ul { display: flex; flex-wrap: wrap; list-style: none; padding: 0; gap: .55rem 1rem; }
+    #comparison-cards { grid-template-columns: minmax(0, 1fr); }
+  }
+  @media (max-width: 32rem) {
+    header, main, footer { width: calc(100% - 1.55rem); }
+    th, td { padding: .4rem; }
+    #compare-dialog { width: calc(100% - 1rem); }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    button { transition: none; }
+  }
+  @media (forced-colors: active) {
+    .view-switch button[aria-selected="true"] { border-color: var(--system-highlight); }
+    .seg-group button[aria-pressed="true"], .agent-pills button[aria-pressed="true"] { outline: 2px solid var(--system-highlight); outline-offset: 2px; }
+  }
+</style>
+</head>
+<body>
+<a class="skip" id="skip-link" href="#read">Skip to main content</a>
+<header>
+  <h1>Collegiate Athletes Engaging in Activism: Perceptions of Social Justice Causes and Support from Significant Social Agents</h1>
+  <p class="citation">Eric Martin, Yannick Kluch, Andrew Mac Intosh, and Shelanda Kujala (2022), Sport Social Work Journal 1, 163 to 182.</p>
+  <p><a href="../../papers/inbox/Yannick/Collegiete%20atheltes.pdf#page=1">Open the source PDF</a> <a href="http://sswj.org">Journal site</a> <a href="../../yannick.html">All papers by Yannick Kluch</a></p>
+</header>
+<main>
+  <div id="read" tabindex="-1">
+    <section class="intro" aria-labelledby="question">
+      <h2 id="question">Who among collegiate athletes joins social justice activism, which issues do they count, and whose support do they feel?</h2>
+      <p class="answer">In a survey of more than 4,400 NCAA athletes across 42 schools, large majorities viewed racism (94.4%) and sexism (93.2%) as social justice causes, while fewer than one in five appeared in the Table 1 activist group (18.5%). Athletes felt the strongest support from parents, friends, and teammates, and perceived markedly less help-seeking (instrumental) support from coaches, athletic staff, professors, and administrators.</p>
+      <p class="task">Compare support from people close to athletes with support from university staff, check how activists and non-activists differ, and note two limits in how the paper reports its numbers.</p>
+      <button id="start" type="button" hidden>Explore the support and cause data</button>
+    </section>
+
+    <section class="overview" aria-labelledby="support-table-title">
+      <h2 id="support-table-title">Perceived support across seven social agents (1 to 6 scale, n = 4,476)</h2>
+      <div class="table-wrap" tabindex="0" role="region" aria-labelledby="support-table-title">
+        <table aria-labelledby="support-table-title">
+          <thead>
+            <tr>
+              <th scope="col">Social agent</th>
+              <th scope="col">General support (SD)</th>
+              <th scope="col">Instrumental support (SD)</th>
+              <th scope="col">Activism approval (SD)</th>
+              <th scope="col">Activist vs. Non-activist approval</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">Parents</th><td>5.65 (0.86)</td><td>5.52 (0.97)</td><td>5.28 (1.08)</td><td>5.48 vs. 5.23 (p = .001)</td></tr>
+            <tr><th scope="row">Friends</th><td>5.46 (0.85)</td><td>5.47 (0.85)</td><td>5.20 (0.99)</td><td>5.48 vs. 5.13 (p = .001)</td></tr>
+            <tr><th scope="row">Teammates</th><td>5.26 (0.96)</td><td>4.99 (1.18)</td><td>5.08 (1.05)</td><td>5.17 vs. 5.06 (p = .001)</td></tr>
+            <tr><th scope="row">Coaches</th><td>5.12 (1.06)</td><td>4.27 (1.46)</td><td>4.93 (1.18)</td><td>4.97 vs. 4.92 (p = .02)</td></tr>
+            <tr><th scope="row">Athletic department employees</th><td>4.90 (1.11)</td><td>3.66 (1.45)</td><td>4.87 (1.20)</td><td>4.86 vs. 4.87 (p = .12, NSD)</td></tr>
+            <tr><th scope="row">Professors</th><td>4.63 (1.06)</td><td>3.29 (1.53)</td><td>4.73 (1.24)</td><td>4.84 vs. 4.71 (p = .39, NSD)</td></tr>
+            <tr><th scope="row">University administration</th><td>4.46 (1.20)</td><td>3.02 (1.57)</td><td>4.68 (1.33)</td><td>4.61 vs. 4.69 (p = .42, NSD)</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="locator"><span>Table 3, printed p. 182 (PDF p. 20). Scale: 1 (extremely unsupportive/unlikely) to 6 (extremely supportive/likely). NSD = no significant difference in the interaction test.</span> <a class="pdf-action" href="../../papers/inbox/Yannick/Collegiete%20atheltes.pdf#page=20" aria-label="Open PDF at Table 3, printed p. 182 (PDF p. 20)">Open PDF</a></p>
+    </section>
+
+    <div class="read-layout">
+      <nav class="contents" aria-labelledby="contents-title">
+        <h2 id="contents-title">Findings</h2>
+        <ul>
+          <li><a href="#demographics">Who engaged in activism</a></li>
+          <li><a href="#causes">Social justice causes</a></li>
+          <li><a href="#support-agents">Close ties vs. campus staff</a></li>
+          <li><a href="#activist-interaction">Activist vs. non-activist support</a></li>
+          <li><a href="#discrepancies">Count and label discrepancies</a></li>
+          <li><a href="#method">How the study worked</a></li>
+        </ul>
+      </nav>
+      <div>
+        <section aria-labelledby="findings-title">
+          <h2 id="findings-title">What the paper found</h2>
+          <div id="records">
+            <article class="finding" id="demographics" data-label="Who engaged in activism">
+              <h3 tabindex="-1">Black, multiracial, male, and younger-class athletes reported higher activism rates</h3>
+              <p class="finding-lede">In Table 1, 828 of 4,476 respondents (18.5%) were classified as having prior social justice activism experience, with statistically significant differences across gender, class year, race/ethnicity, socioeconomic status, and parent education.</p>
+              <ul>
+                <li><strong>Gender (chi-square = 46.74, p &lt; .001):</strong> Men reported past activism at 21.8% (565 of 2,588) compared with 13.9% of women (260 of 1,884). One participant identified as gender-queer and was omitted from the binary test.</li>
+                <li><strong>Race and ethnicity (chi-square = 48.85, p &lt; .001):</strong> Black athletes (25.6%, 99 of 387) and athletes identifying as More than one Race (28.1%, 83 of 295) participated at higher rates than expected, whereas White athletes (16.5%, 561 of 3,398) participated at a lower rate than expected.</li>
+                <li><strong>Year in school (chi-square = 9.71, p &lt; .05):</strong> Rates stepped down from first-year students (20.0%, 342 of 1,714) and sophomores (19.3%, 192 of 995) to juniors (17.9%, 168 of 939) and seniors (14.9%, 115 of 772).</li>
+                <li><strong>Class and parent education:</strong> Overall chi-square tests for self-identified socioeconomic status (p &lt; .05) and parent college degree status (p &lt; .01) were significant, though no single group cell crossed the authors' +/-1.96 standardized residual threshold.</li>
+              </ul>
+              <p class="limit"><strong>Study boundary.</strong> Data come from 42 athletics departments that opted into social-justice programming from a partner organization, so participation rates may not represent all U.S. collegiate athletes. Activism was measured by self-report ("prior to campus" or "since coming to campus"), and small groups such as graduate students (n = 21) were excluded from chi-square comparisons.</p>
+              <p class="locator"><span>Results and Table 1, printed pp. 171 to 172 (PDF pp. 9 to 10).</span> <a class="pdf-action" href="../../papers/inbox/Yannick/Collegiete%20atheltes.pdf#page=10" aria-label="Open PDF at Table 1, printed p. 172 (PDF p. 10)">Open PDF</a></p>
+              <button class="from-record secondary" type="button" hidden>Inspect in Explore</button>
+            </article>
+
+            <article class="finding" id="causes" data-label="Social justice causes">
+              <h3 tabindex="-1">More than 85% viewed six of seven issues as social justice causes, with health trailing</h3>
+              <p class="finding-lede">Majorities across the whole sample classified all seven listed issues as social justice causes, and prior activists endorsed every issue at higher rates than non-activists.</p>
+              <ul>
+                <li><strong>Highest consensus:</strong> Racism (94.4% total: 97.2% activists vs. 93.8% non-activists) and sexism (93.2% total: 95.8% vs. 92.6%).</li>
+                <li><strong>Middle cluster:</strong> Mental health (87.6% total: 93.5% vs. 86.3%), LGBTQ+ (printed as "LGTBQ" in Table 2: 86.2% total, 93.0% vs. 84.6%), disability (85.7% total: 93.1% vs. 84.0%), and poverty (85.2% total: 92.6% vs. 83.5%).</li>
+                <li><strong>Lowest endorsement:</strong> General health (69.5% total: 75.8% activists vs. 68.1% non-activists). All seven group differences were statistically significant at p &lt; .001.</li>
+              </ul>
+              <p class="limit"><strong>Study boundary.</strong> The 1 to 4 rating scale ("definitely not" to "definitely yes") was collapsed into a yes/no split, hiding whether activists held stronger conviction within the "yes" group. Table 2 also mislabels its test-statistic column "F value" even though its table note specifies chi-square (1, n = 4,476).</p>
+              <p class="locator"><span>Measures and Table 2, printed pp. 169 and 173 (PDF pp. 7 and 11).</span> <a class="pdf-action" href="../../papers/inbox/Yannick/Collegiete%20atheltes.pdf#page=11" aria-label="Open PDF at Table 2, printed p. 173 (PDF p. 11)">Open PDF</a></p>
+              <button class="from-record secondary" type="button" hidden>Inspect in Explore</button>
+            </article>
+
+            <article class="finding" id="support-agents" data-label="Close ties vs. campus staff">
+              <h3 tabindex="-1">Athletes felt closest support from parents and peers, while help-seeking from campus staff lagged</h3>
+              <p class="finding-lede">Support ratings stayed above the scale midpoint of 3.5 for nearly every group, yet instrumental support (going to someone when you have a problem) dropped well below general support and activism approval for campus staff.</p>
+              <ul>
+                <li><strong>Close social network:</strong> Parents (5.65 general, 5.52 instrumental, 5.28 activism approval), friends (5.46, 5.47, 5.20), and teammates (5.26, 4.99, 5.08) scored highest across all three measures.</li>
+                <li><strong>Sport staff:</strong> Coaches scored 5.12 general support and 4.93 activism approval, but 4.27 on instrumental support. Athletic department employees dropped to 3.66 on instrumental support despite 4.90 general support and 4.87 activism approval.</li>
+                <li><strong>Academic and campus leadership:</strong> Professors (4.63 general, 3.29 instrumental, 4.73 approval) and university administrators (4.46 general, 3.02 instrumental, 4.68 approval) received the lowest instrumental ratings.</li>
+              </ul>
+              <p class="limit"><strong>Study boundary.</strong> The Results prose on PDF p. 11 states that athletes generally perceived highest general support, followed by instrumental support, and lowest approval for activism. Table 3 shows that pattern only for parents (and closely for friends); for teammates, coaches, athletic staff, professors, and administrators, instrumental support scored lower than activism approval.</p>
+              <p class="locator"><span>Results and Table 3, printed pp. 173 and 182 (PDF pp. 11 and 20).</span> <a class="pdf-action" href="../../papers/inbox/Yannick/Collegiete%20atheltes.pdf#page=20" aria-label="Open PDF at Table 3, printed p. 182 (PDF p. 20)">Open PDF</a></p>
+              <button class="from-record secondary" type="button" hidden>Inspect in Explore</button>
+            </article>
+
+            <article class="finding" id="activist-interaction" data-label="Activist vs. non-activist support">
+              <h3 tabindex="-1">Activists felt greater activism approval from parents, friends, and teammates than non-activists</h3>
+              <p class="finding-lede">Both activists and non-activists reported similar general and instrumental support, but activists rated parents, friends, and teammates higher on approval for engaging in activism.</p>
+              <ul>
+                <li><strong>Strongest divergence:</strong> Friends' activism approval (5.48 activists vs. 5.13 non-activists, interaction F(2, 8948) = 46.71, p = .001) and parents' activism approval (5.48 vs. 5.23, F = 48.87, p = .001).</li>
+                <li><strong>Teammates and coaches:</strong> Teammates showed a smaller approval gap (5.17 vs. 5.06, F = 17.82, p = .001), while coaches showed a small interaction (F = 5.08, p = .02) combining slightly higher activism approval (4.97 vs. 4.92) with slightly lower general and instrumental scores from activists.</li>
+                <li><strong>Campus staff parity:</strong> No significant group-by-support interaction appeared for athletic department employees (p = .12), professors (p = .39), or university administration (p = .42).</li>
+              </ul>
+              <p class="limit"><strong>Study boundary.</strong> Because the survey was collected at a single pre-programming baseline, it cannot establish whether perceived approval motivated activism or whether prior activism changed how athletes perceived or talked with parents and friends.</p>
+              <p class="locator"><span>Table 3 and Discussion, printed pp. 175 to 176 and 182 (PDF pp. 13 to 14 and 20).</span> <a class="pdf-action" href="../../papers/inbox/Yannick/Collegiete%20atheltes.pdf#page=13" aria-label="Open PDF at Discussion on social support, printed p. 175 (PDF p. 13)">Open PDF</a></p>
+              <button class="from-record secondary" type="button" hidden>Inspect in Explore</button>
+            </article>
+
+            <article class="finding" id="discrepancies" data-label="Count and label discrepancies">
+              <h3 tabindex="-1">Three reporting discrepancies appear between the prose and tables</h3>
+              <p class="finding-lede">Checking the PDF arithmetic and table headers side by side surfaces three discrepancies that readers should keep separate rather than silently merging.</p>
+              <ul>
+                <li><strong>Total sample count (4,473 vs. 4,476):</strong> The abstract (PDF p. 1) and Participants section (PDF p. 8) report 4,473 respondents, while Tables 1, 2, and 3 and the summed timing breakdown on PDF p. 8 (3,206 + 385 + 442 + 443) equal 4,476.</li>
+                <li><strong>Activist total (828 vs. 1,270):</strong> Tables 1 and 3 classify 828 participants (18.5%) as activists, whereas adding the high school (385), college (442), and both (443) counts on PDF p. 8 gives 1,270 (28.4%).</li>
+                <li><strong>Table labels and prose order:</strong> Table 2 (PDF p. 11) labels its chi-square column "F value," and Results prose (PDF p. 11) describes instrumental support as higher than activism approval overall, which Table 3 (PDF p. 20) contradicts for five of the seven agents.</li>
+              </ul>
+              <p class="limit"><strong>Study boundary.</strong> Without access to the raw dataset or an author erratum, we report each figure exactly as printed with its table or page location instead of choosing one total over the other.</p>
+              <p class="locator"><span>Abstract, Participants, Results, and Tables 1 to 3, PDF pp. 1, 8, 10, 11, and 20.</span> <a class="pdf-action" href="../../papers/inbox/Yannick/Collegiete%20atheltes.pdf#page=8" aria-label="Open PDF at Participants, printed p. 170 (PDF p. 8)">Open PDF</a></p>
+              <button class="from-record secondary" type="button" hidden>Inspect in Explore</button>
+            </article>
+          </div>
+        </section>
+
+        <section class="method" aria-labelledby="method">
+          <h2 id="method">How the study worked</h2>
+          <p>The researchers conducted a secondary analysis of pre-programming online survey data collected by a partner organization across 42 NCAA schools (Divisions I, II, and III). Athletes rated seven social issues on a 1 to 4 scale and rated seven social agents on 1 to 6 scales for general support, instrumental support (likelihood of seeking help for a problem), and approval of social justice activism. Group differences were tested with chi-square analyses (Tables 1 and 2) and repeated-measures ANOVAs (Table 3).</p>
+          <p><strong>How far the findings reach.</strong> Participating campuses had already agreed to partner on race and social-justice programming, so perceived support may be higher than at campuses without such initiatives. All measures were self-reported and cross-sectional, capturing baseline associations rather than causal effects over time.</p>
+          <p class="locator"><span>Methods and Limitations, printed pp. 168 to 171 and 176 to 177 (PDF pp. 6 to 9 and 14 to 15).</span> <a class="pdf-action" href="../../papers/inbox/Yannick/Collegiete%20atheltes.pdf#page=6" aria-label="Open PDF at Methods, printed p. 168 (PDF p. 6)">Open PDF</a></p>
+        </section>
+      </div>
+    </div>
+  </div>
+
+  <section id="explore" aria-labelledby="explore-title" hidden>
+    <h2 id="explore-title" tabindex="-1">Compare perceived support, causes, and sample subgroups</h2>
+    <p class="map-intro">Choose a social agent, social justice cause, or checked finding to inspect exact values, caveats, and source pages. Pin any finding to compare side by side.</p>
+    <div class="map-layout">
+      <div class="workbench" id="workbench">
+        <div class="view-switch" role="tablist" aria-label="Explore view">
+          <button type="button" id="tab-support" data-view="support" role="tab" aria-controls="panel-support" aria-selected="true" tabindex="0">Support by agent</button>
+          <button type="button" id="tab-causes" data-view="causes" role="tab" aria-controls="panel-causes" aria-selected="false" tabindex="-1">Causes and demographics</button>
+          <button type="button" id="tab-index" data-view="index" role="tab" aria-controls="panel-index" aria-selected="false" tabindex="-1">Evidence index</button>
+        </div>
+
+        <section id="panel-support" role="tabpanel" aria-labelledby="tab-support">
+          <div class="control-bar">
+            <div class="seg-group" role="group" aria-label="Respondent group">
+              <button type="button" data-support-group="total" aria-pressed="true">Total (n = 4,476)</button>
+              <button type="button" data-support-group="compare" aria-pressed="false">Activist vs. Non-activist</button>
+            </div>
+            <div class="seg-group" role="group" aria-label="Support dimension">
+              <button type="button" data-support-dim="all" aria-pressed="true">All 3 dimensions</button>
+              <button type="button" data-support-dim="gs" aria-pressed="false">General</button>
+              <button type="button" data-support-dim="is" aria-pressed="false">Instrumental</button>
+              <button type="button" data-support-dim="aa" aria-pressed="false">Activism approval</button>
+            </div>
+          </div>
+          <div class="chart-card">
+            <ul class="chart-legend" id="support-legend" aria-label="Support chart legend">
+              <li><span class="swatch gs" aria-hidden="true"></span>General support (circle)</li>
+              <li><span class="swatch is" aria-hidden="true"></span>Instrumental support (square)</li>
+              <li><span class="swatch aa" aria-hidden="true"></span>Activism approval (diamond)</li>
+            </ul>
+            <svg id="support-svg" class="chart-svg" viewBox="0 0 680 330" role="img" aria-labelledby="support-svg-title" aria-describedby="support-svg-desc">
+              <title id="support-svg-title">Perceived support ratings on a 1 to 6 scale across seven social agents</title>
+              <desc id="support-svg-desc">Dot plot on a 1 to 6 Likert scale comparing close ties and campus staff from Table 3.</desc>
+            </svg>
+            <div class="agent-pills" role="group" aria-label="Select social agent for details" id="agent-pills"></div>
+            <p class="chart-note" id="support-chart-note"></p>
+          </div>
+        </section>
+
+        <section id="panel-causes" role="tabpanel" aria-labelledby="tab-causes" hidden>
+          <div class="control-bar">
+            <div class="seg-group" role="group" aria-label="Dataset view">
+              <button type="button" data-subview="causes" aria-pressed="true">7 social justice causes (Table 2)</button>
+              <button type="button" data-subview="demographics" aria-pressed="false">Activism rates by group (Table 1)</button>
+            </div>
+          </div>
+          <div class="chart-card">
+            <ul class="chart-legend" id="causes-legend" aria-label="Percentage chart legend"></ul>
+            <svg id="causes-svg" class="chart-svg" viewBox="0 0 680 360" role="img" aria-labelledby="causes-svg-title" aria-describedby="causes-svg-desc">
+              <title id="causes-svg-title">Percentage endorsement or activism rate on a 0 to 100% scale</title>
+              <desc id="causes-svg-desc">Zero-anchored horizontal bar comparison from Tables 1 and 2.</desc>
+            </svg>
+            <div class="agent-pills" role="group" aria-label="Select item for details" id="causes-pills"></div>
+            <p class="chart-note" id="causes-chart-note"></p>
+          </div>
+        </section>
+
+        <section id="panel-index" role="tabpanel" aria-labelledby="tab-index" hidden>
+          <label for="finding-search">Search findings, numbers, and caveats</label>
+          <input id="finding-search" type="search" autocomplete="off">
+          <p id="match-count" role="status"></p>
+          <div class="index-scroll">
+            <table aria-label="Evidence index">
+              <thead><tr><th scope="col">Finding</th><th scope="col">Topic</th><th scope="col">Source</th></tr></thead>
+              <tbody id="finding-index"></tbody>
+            </table>
+          </div>
+        </section>
+
+        <div class="map-actions">
+          <a href="#evidence-heading" id="read-evidence">Jump to selected evidence</a>
+          <button type="button" id="back">Return to Read</button>
+        </div>
+      </div>
+
+      <section class="map-inspector" aria-labelledby="evidence-heading">
+        <h3 id="evidence-heading" tabindex="-1">Selected evidence</h3>
+        <p class="map-status" id="status" role="status"></p>
+        <div class="map-toolbar">
+          <button type="button" class="secondary" id="pin-current">Pin this finding</button>
+          <button type="button" id="open-comparison" hidden>Compare side by side</button>
+          <button type="button" class="secondary" id="clear-pin" hidden>Clear pinned finding</button>
+        </div>
+        <div id="detail-callout" class="chart-card" style="margin-bottom:.85rem;" hidden></div>
+        <div id="results"></div>
+      </section>
+    </div>
+
+    <details>
+      <summary>Study methods and discrepancy checks</summary>
+      <div class="explore-context">
+        <p>Secondary analysis of baseline online surveys from 42 NCAA schools opting into partner programming. Table 1 (PDF p. 10) reports n = 4,476 (828 activists, 3,648 non-activists), whereas abstract and Participants prose (PDF pp. 1, 8) report n = 4,473 and the PDF p. 8 past-activism timing counts sum to 1,270 activists.</p>
+        <p class="locator"><span>Methods and Tables 1 to 3, PDF pp. 6 to 11 and 20.</span> <a class="pdf-action" href="../../papers/inbox/Yannick/Collegiete%20atheltes.pdf#page=10" aria-label="Open PDF at Table 1, PDF p. 10">Open PDF</a></p>
+      </div>
+    </details>
+  </section>
+
+  <dialog id="compare-dialog" aria-labelledby="compare-title">
+    <div class="comparison-head">
+      <h2 id="compare-title">Compare findings</h2>
+      <button type="button" id="close-comparison" class="secondary" autofocus>Close comparison</button>
+    </div>
+    <div id="comparison-cards"></div>
+  </dialog>
+</main>
+<script>
+(() => {
+  const get = id => document.getElementById(id);
+  const read = get('read');
+  const explore = get('explore');
+  const skip = get('skip-link');
+  const start = get('start');
+  const records = [...get('records').children];
+  const byId = new Map(records.map(r => [r.id, r]));
+  const tabButtons = [...document.querySelectorAll('[data-view]')];
+  const groupButtons = [...document.querySelectorAll('[data-support-group]')];
+  const dimButtons = [...document.querySelectorAll('[data-support-dim]')];
+  const subviewButtons = [...document.querySelectorAll('[data-subview]')];
+  const status = get('status');
+  const results = get('results');
+  const callout = get('detail-callout');
+  const pin = get('pin-current');
+  const clear = get('clear-pin');
+
+  const agents = [
+    { id: 'parents', name: 'Parents', total: { gs: 5.65, is: 5.52, aa: 5.28 }, act: { gs: 5.60, is: 5.43, aa: 5.48 }, non: { gs: 5.67, is: 5.54, aa: 5.23 }, mainF: '94.35, p = .001', intF: '48.87, p = .001', rec: 'activist-interaction', note: 'Highest overall support; activists rated parents higher on activism approval (5.48 vs. 5.23).' },
+    { id: 'friends', name: 'Friends', total: { gs: 5.46, is: 5.47, aa: 5.20 }, act: { gs: 5.48, is: 5.50, aa: 5.48 }, non: { gs: 5.45, is: 5.46, aa: 5.13 }, mainF: '53.72, p = .001', intF: '46.71, p = .001', rec: 'activist-interaction', note: 'Largest activist vs. non-activist gap in activism approval (+0.35 on the 1 to 6 scale).' },
+    { id: 'teammates', name: 'Teammates', total: { gs: 5.26, is: 4.99, aa: 5.08 }, act: { gs: 5.18, is: 4.90, aa: 5.17 }, non: { gs: 5.27, is: 5.01, aa: 5.06 }, mainF: '87.87, p = .001', intF: '17.82, p = .001', rec: 'support-agents', note: 'Activism approval (5.08) exceeded instrumental help-seeking (4.99), contrary to the prose summary.' },
+    { id: 'coaches', name: 'Coaches', total: { gs: 5.12, is: 4.27, aa: 4.93 }, act: { gs: 5.05, is: 4.20, aa: 4.97 }, non: { gs: 5.13, is: 4.29, aa: 4.92 }, mainF: '690.72, p = .001', intF: '5.08, p = .02', rec: 'support-agents', note: 'Instrumental support (4.27) trails general support (5.12) by 0.85 points.' },
+    { id: 'athstaff', name: 'Athletic dept staff', total: { gs: 4.90, is: 3.66, aa: 4.87 }, act: { gs: 4.81, is: 3.59, aa: 4.86 }, non: { gs: 4.92, is: 3.67, aa: 4.87 }, mainF: '1457.17, p = .001', intF: '2.13, p = .12 (NSD)', rec: 'support-agents', note: 'General support (4.90) and activism approval (4.87) are nearly equal, while instrumental support drops to 3.66.' },
+    { id: 'professors', name: 'Professors', total: { gs: 4.63, is: 3.29, aa: 4.73 }, act: { gs: 4.68, is: 3.36, aa: 4.84 }, non: { gs: 4.62, is: 3.28, aa: 4.71 }, mainF: '1724.23, p = .001', intF: '0.96, p = .39 (NSD)', rec: 'support-agents', note: 'Activism approval (4.73) slightly exceeds general support (4.63); instrumental support drops to 3.29.' },
+    { id: 'admin', name: 'University admin', total: { gs: 4.46, is: 3.02, aa: 4.68 }, act: { gs: 4.35, is: 2.96, aa: 4.61 }, non: { gs: 4.49, is: 3.03, aa: 4.69 }, mainF: '1914.44, p = .001', intF: '0.87, p = .42 (NSD)', rec: 'support-agents', note: 'Lowest instrumental support (3.02), below the 3.5 midpoint, while activism approval is 4.68.' }
+  ];
+
+  const causesData = [
+    { id: 'racism', label: 'Racism', a: 94.4, b: 97.2, c: 93.8, stat: '15.37 (p < .001)', rec: 'causes', note: 'Highest endorsement overall (94.4%).' },
+    { id: 'sexism', label: 'Sexism', a: 93.2, b: 95.8, c: 92.6, stat: '10.56 (p < .001)', rec: 'causes', note: 'Second highest overall (93.2%).' },
+    { id: 'mental', label: 'Mental Health', a: 87.6, b: 93.5, c: 86.3, stat: '32.12 (p < .001)', rec: 'causes', note: 'Endorsed by 87.6% overall (+7.2 percentage point activist gap).' },
+    { id: 'lgbtq', label: 'LGBTQ+ (printed LGTBQ)', a: 86.2, b: 93.0, c: 84.6, stat: '39.71 (p < .001)', rec: 'causes', note: 'Printed as "LGTBQ" in Table 2; 86.2% total.' },
+    { id: 'disability', label: 'Disability', a: 85.7, b: 93.1, c: 84.0, stat: '45.79 (p < .001)', rec: 'causes', note: 'Largest test statistic in Table 2 (45.79, p < .001).' },
+    { id: 'poverty', label: 'Poverty', a: 85.2, b: 92.6, c: 83.5, stat: '44.84 (p < .001)', rec: 'causes', note: 'Endorsed by 85.2% overall (+9.1 percentage point activist gap).' },
+    { id: 'health', label: 'Health', a: 69.5, b: 75.8, c: 68.1, stat: '19.27 (p < .001)', rec: 'causes', note: 'Lowest endorsement (69.5%), still supported by a clear majority.' }
+  ];
+
+  const demoData = [
+    { id: 'male', label: 'Male (n=2,588)', a: 21.8, stat: '565 / 2,588', rec: 'demographics', note: 'Higher than expected activist rate (gender chi-square = 46.74, p < .001).' },
+    { id: 'female', label: 'Female (n=1,884)', a: 13.9, stat: '260 / 1,884', rec: 'demographics', note: 'Lower than expected activist rate in Table 1.' },
+    { id: 'black', label: 'Black (n=387)', a: 25.6, stat: '99 / 387', rec: 'demographics', note: 'Higher than expected rate (race chi-square = 48.85, p < .001).' },
+    { id: 'multi', label: 'More than one Race (n=295)', a: 28.1, stat: '83 / 295', rec: 'demographics', note: 'Higher than expected rate among larger racial groups.' },
+    { id: 'white', label: 'White (n=3,398)', a: 16.5, stat: '561 / 3,398', rec: 'demographics', note: '75.9% of sample; lower than expected activism rate.' },
+    { id: 'firstyr', label: 'First-year (n=1,714)', a: 20.0, stat: '342 / 1,714', rec: 'demographics', note: 'Year in school chi-square = 9.71, p < .05.' },
+    { id: 'senior', label: 'Senior (n=772)', a: 14.9, stat: '115 / 772', rec: 'demographics', note: 'Significantly lower than expected activism rate.' }
+  ];
+
+  let view = 'support';
+  let supportGroup = 'total';
+  let supportDim = 'all';
+  let subview = 'causes';
+  let selectedAgent = 'parents';
+  let selectedSubItem = 'racism';
+  let active = 'support-agents';
+  let pinned = '';
+  const evidenceRows = [];
+  const topicLabels = {
+    demographics: 'Sample & identity',
+    causes: 'Causes',
+    'support-agents': 'Support scale',
+    'activist-interaction': 'Group comparison',
+    discrepancies: 'Data check'
+  };
+
+  function elSvg(tag, attrs, text) {
+    const node = document.createElementNS('http://www.w3.org/2000/svg', tag);
+    for (const [k, v] of Object.entries(attrs)) node.setAttribute(k, String(v));
+    if (text !== undefined) node.textContent = text;
+    return node;
+  }
+
+  function renderSupportChart() {
+    const svg = get('support-svg');
+    const title = get('support-svg-title');
+    const desc = get('support-svg-desc');
+    const keep = [title, desc];
+    svg.replaceChildren(...keep);
+
+    const x0 = 158, x1 = 510, yStart = 34, rowH = 38;
+    const xScale = v => x0 + ((v - 1) / 5) * (x1 - x0);
+
+    for (let tick = 1; tick <= 6; tick++) {
+      const x = xScale(tick);
+      svg.append(elSvg('line', { x1: x, y1: 18, x2: x, y2: yStart + agents.length * rowH - 12, stroke: tick === 1 ? '#202925' : '#e1e3d9', 'stroke-width': tick === 1 ? 1.4 : 1 }));
+      svg.append(elSvg('text', { x, y: yStart + agents.length * rowH + 6, 'text-anchor': 'middle', fill: '#4b5650', 'font-size': 12 }, tick + '.0'));
+    }
+    svg.append(elSvg('text', { x: (x0 + x1) / 2, y: 322, 'text-anchor': 'middle', fill: '#4b5650', 'font-size': 12 }, 'Mean perceived support rating (1 = lowest to 6 = highest, Table 3)'));
+
+    const legend = get('support-legend');
+    if (supportGroup === 'total') {
+      legend.innerHTML = '<li><span class="swatch gs" aria-hidden="true"></span>General support (circle)</li><li><span class="swatch is" aria-hidden="true"></span>Instrumental support (square)</li><li><span class="swatch aa" aria-hidden="true"></span>Activism approval (diamond)</li>';
+    } else {
+      const dimName = supportDim === 'gs' ? 'General support' : supportDim === 'is' ? 'Instrumental support' : 'Activism approval';
+      legend.innerHTML = '<li><span class="swatch gs" aria-hidden="true"></span>Activists (n = 828, circle): ' + dimName + '</li><li><span class="swatch is" aria-hidden="true"></span>Non-activists (n = 3,648, square)</li>';
+    }
+
+    agents.forEach((ag, idx) => {
+      const y = yStart + idx * rowH + 14;
+      const isSel = ag.id === selectedAgent;
+      if (isSel) {
+        svg.append(elSvg('rect', { x: 4, y: y - 16, width: 672, height: 32, rx: 4, fill: '#eeebe1' }));
+      }
+      svg.append(elSvg('text', { x: x0 - 10, y: y + 4, 'text-anchor': 'end', fill: isSel ? '#285649' : '#202925', 'font-weight': isSel ? '700' : '500', 'font-size': 13 }, ag.name));
+
+      if (supportGroup === 'total') {
+        const dims = supportDim === 'all' ? ['gs', 'is', 'aa'] : [supportDim];
+        const vals = dims.map(d => ag.total[d]);
+        const minX = xScale(Math.min(...vals)), maxX = xScale(Math.max(...vals));
+        if (dims.length > 1) {
+          svg.append(elSvg('line', { x1: minX, y1: y, x2: maxX, y2: y, stroke: '#7e8e81', 'stroke-width': 2 }));
+        }
+        dims.forEach(d => {
+          const cx = xScale(ag.total[d]);
+          if (d === 'gs') svg.append(elSvg('circle', { cx, cy: y, r: 6, fill: '#285649', stroke: '#fffdf6', 'stroke-width': 1.5 }));
+          if (d === 'is') svg.append(elSvg('rect', { x: cx - 5.5, y: y - 5.5, width: 11, height: 11, fill: '#1d5b79', stroke: '#fffdf6', 'stroke-width': 1.5 }));
+          if (d === 'aa') svg.append(elSvg('polygon', { points: `${cx},${y - 7} ${cx + 7},${y} ${cx},${y + 7} ${cx - 7},${y}`, fill: '#8c4a12', stroke: '#fffdf6', 'stroke-width': 1.5 }));
+        });
+        const readout = dims.map(d => ag.total[d].toFixed(2)).join(' / ');
+        svg.append(elSvg('text', { x: x1 + 14, y: y + 4, 'text-anchor': 'start', fill: '#202925', 'font-size': 11.5, 'font-weight': isSel ? '700' : '500' }, readout));
+      } else {
+        const d = supportDim === 'all' ? 'aa' : supportDim;
+        const xA = xScale(ag.act[d]), xN = xScale(ag.non[d]);
+        svg.append(elSvg('line', { x1: Math.min(xA, xN), y1: y, x2: Math.max(xA, xN), y2: y, stroke: '#7e8e81', 'stroke-width': 2 }));
+        svg.append(elSvg('rect', { x: xN - 5.5, y: y - 5.5, width: 11, height: 11, fill: '#1d5b79', stroke: '#fffdf6', 'stroke-width': 1.5 }));
+        svg.append(elSvg('circle', { cx: xA, cy: y, r: 6, fill: '#285649', stroke: '#fffdf6', 'stroke-width': 1.5 }));
+        svg.append(elSvg('text', { x: x1 + 14, y: y + 4, 'text-anchor': 'start', fill: '#202925', 'font-size': 11.5, 'font-weight': isSel ? '700' : '500' }, `${ag.act[d].toFixed(2)} vs. ${ag.non[d].toFixed(2)}`));
+      }
+    });
+
+    const pills = get('agent-pills');
+    if (!pills.children.length) {
+      agents.forEach(ag => {
+        const b = document.createElement('button');
+        b.type = 'button';
+        b.dataset.agentId = ag.id;
+        b.textContent = ag.name;
+        b.addEventListener('click', () => {
+          selectedAgent = ag.id;
+          active = ag.rec;
+          renderSupportChart();
+          updateInspector(ag);
+        });
+        pills.append(b);
+      });
+    }
+    [...pills.children].forEach(b => b.setAttribute('aria-pressed', String(b.dataset.agentId === selectedAgent)));
+    const cur = agents.find(a => a.id === selectedAgent);
+    get('support-chart-note').textContent = `${cur.name}: General ${cur.total.gs.toFixed(2)}, Instrumental ${cur.total.is.toFixed(2)}, Activism approval ${cur.total.aa.toFixed(2)} (Interaction F(2, 8948) = ${cur.intF}).`;
+  }
+
+  function renderCausesChart() {
+    const svg = get('causes-svg');
+    const title = get('causes-svg-title');
+    const desc = get('causes-svg-desc');
+    svg.replaceChildren(title, desc);
+    const items = subview === 'causes' ? causesData : demoData;
+    const x0 = 185, x1 = 505, yStart = 28, rowH = 42;
+    const xScale = pct => x0 + (pct / 100) * (x1 - x0);
+
+    for (let t = 0; t <= 100; t += 25) {
+      const x = xScale(t);
+      svg.append(elSvg('line', { x1: x, y1: 16, x2: x, y2: yStart + items.length * rowH - 8, stroke: t === 0 ? '#202925' : '#e1e3d9', 'stroke-width': t === 0 ? 1.4 : 1 }));
+      svg.append(elSvg('text', { x, y: yStart + items.length * rowH + 10, 'text-anchor': 'middle', fill: '#4b5650', 'font-size': 12 }, t + '%'));
+    }
+
+    get('causes-legend').innerHTML = subview === 'causes'
+      ? '<li><span class="swatch gs" aria-hidden="true"></span>Activists (top bar)</li><li><span class="swatch is" aria-hidden="true"></span>Non-activists (bottom bar)</li>'
+      : '<li><span class="swatch gs" aria-hidden="true"></span>Share of subgroup classified as activist in Table 1 (0 to 100% scale)</li>';
+
+    items.forEach((it, idx) => {
+      const y = yStart + idx * rowH + 14;
+      const isSel = it.id === selectedSubItem;
+      if (isSel) svg.append(elSvg('rect', { x: 4, y: y - 16, width: 672, height: 34, rx: 4, fill: '#eeebe1' }));
+      svg.append(elSvg('text', { x: x0 - 10, y: y + 4, 'text-anchor': 'end', fill: isSel ? '#285649' : '#202925', 'font-weight': isSel ? '700' : '500', 'font-size': 12.5 }, it.label));
+      if (subview === 'causes') {
+        const wB = xScale(it.b) - x0;
+        const wC = xScale(it.c) - x0;
+        svg.append(elSvg('rect', { x: x0, y: y - 10, width: wB, height: 10, rx: 2, fill: '#285649' }));
+        svg.append(elSvg('rect', { x: x0, y: y + 2, width: wC, height: 10, rx: 2, fill: '#1d5b79' }));
+        svg.append(elSvg('text', { x: x1 + 12, y: y + 4, fill: '#202925', 'font-size': 11.5, 'font-weight': isSel ? '700' : '500' }, it.b + '% vs. ' + it.c + '%'));
+      } else {
+        const wA = xScale(it.a) - x0;
+        svg.append(elSvg('rect', { x: x0, y: y - 6, width: wA, height: 14, rx: 2, fill: '#285649' }));
+        svg.append(elSvg('text', { x: x1 + 12, y: y + 4, fill: '#202925', 'font-size': 11.5, 'font-weight': isSel ? '700' : '500' }, it.a + '% (' + it.stat + ')'));
+      }
+    });
+
+    const pills = get('causes-pills');
+    pills.replaceChildren(...items.map(it => {
+      const b = document.createElement('button');
+      b.type = 'button';
+      b.dataset.subItem = it.id;
+      b.setAttribute('aria-pressed', String(it.id === selectedSubItem));
+      b.textContent = it.label;
+      b.addEventListener('click', () => {
+        selectedSubItem = it.id;
+        active = it.rec;
+        renderCausesChart();
+        updateInspector(null, it);
+      });
+      return b;
+    }));
+    const cur = items.find(i => i.id === selectedSubItem) || items[0];
+    get('causes-chart-note').textContent = subview === 'causes'
+      ? `${cur.label}: ${cur.a}% total (${cur.b}% activists vs. ${cur.c}% non-activists, reported stat ${cur.stat}).`
+      : `${cur.label}: ${cur.a}% classified as activist (${cur.stat}).`;
+  }
+
+  function appendFinding(id, prefix) {
+    const article = byId.get(id).cloneNode(true);
+    article.removeAttribute('id');
+    const btn = article.querySelector('.from-record');
+    if (btn) btn.remove();
+    if (prefix) {
+      const p = document.createElement('p');
+      p.className = 'pin-label';
+      p.textContent = prefix;
+      article.prepend(p);
+    }
+    results.append(article);
+  }
+
+  function updateInspector(agentObj = null, subObj = null) {
+    if (agentObj) {
+      callout.hidden = false;
+      callout.innerHTML = `<p style="margin:0 0 .35rem;"><strong>${agentObj.name} (Table 3, PDF p. 20)</strong></p><p style="margin:0 0 .35rem;font-size:.93rem;">Total: GS ${agentObj.total.gs.toFixed(2)}, IS ${agentObj.total.is.toFixed(2)}, AA ${agentObj.total.aa.toFixed(2)}. Activists: AA ${agentObj.act.aa.toFixed(2)} vs. Non-activists: AA ${agentObj.non.aa.toFixed(2)}.</p><p style="margin:0;font-size:.9rem;color:var(--muted);">${agentObj.note}</p>`;
+    } else if (subObj) {
+      callout.hidden = false;
+      callout.innerHTML = `<p style="margin:0 0 .35rem;"><strong>${subObj.label}</strong></p><p style="margin:0;font-size:.9rem;color:var(--muted);">${subObj.note}</p>`;
+    } else {
+      callout.hidden = true;
+    }
+
+    results.replaceChildren();
+    const compare = pinned && pinned !== active;
+    appendFinding(active, compare ? 'Selected finding' : '');
+    if (compare) appendFinding(pinned, 'Pinned finding');
+    const label = byId.get(active).dataset.label;
+    status.textContent = compare
+      ? `${label} compared with ${byId.get(pinned).dataset.label}.`
+      : pinned ? `${label} pinned. Select another item to compare.` : `${label} selected.`;
+    pin.textContent = pinned === active ? 'Unpin this finding' : 'Pin this finding';
+    clear.hidden = !compare;
+    get('open-comparison').hidden = !compare;
+  }
+
+  function setView(nextView) {
+    view = nextView;
+    for (const b of tabButtons) {
+      const sel = b.dataset.view === view;
+      b.setAttribute('aria-selected', String(sel));
+      b.tabIndex = sel ? 0 : -1;
+      get(b.getAttribute('aria-controls')).hidden = !sel;
+    }
+    if (view === 'support') renderSupportChart();
+    if (view === 'causes') {
+      const items = subview === 'causes' ? causesData : demoData;
+      if (!items.some(i => i.id === selectedSubItem)) selectedSubItem = items[0].id;
+      renderCausesChart();
+    }
+  }
+
+  function createIndex() {
+    for (const record of records) {
+      const row = get('finding-index').insertRow();
+      const head = document.createElement('th');
+      head.scope = 'row';
+      const btn = document.createElement('button');
+      btn.type = 'button';
+      btn.className = 'index-link';
+      btn.textContent = record.dataset.label;
+      btn.addEventListener('click', () => {
+        active = record.id;
+        updateInspector();
+        get('evidence-heading').focus();
+      });
+      const excerpt = record.querySelector('.finding-lede').cloneNode(true);
+      excerpt.className = 'index-excerpt';
+      head.append(btn, excerpt);
+      row.append(head);
+      const topic = topicLabels[record.id] || 'Finding';
+      row.insertCell().textContent = topic;
+      row.insertCell().append(record.querySelector('.locator').cloneNode(true));
+      evidenceRows.push({ row, text: (record.dataset.label + ' ' + topic + ' ' + record.textContent).toLowerCase() });
+    }
+    filterIndex();
+  }
+
+  function filterIndex() {
+    const terms = get('finding-search').value.trim().toLowerCase().split(/\s+/).filter(Boolean);
+    let matches = 0;
+    for (const { row, text } of evidenceRows) {
+      const ok = terms.every(t => text.includes(t));
+      row.hidden = !ok;
+      if (ok) matches += 1;
+    }
+    get('match-count').textContent = matches ? `${matches} ${matches === 1 ? 'finding' : 'findings'}` : 'No findings match your search.';
+  }
+
+  function openExplore(id) {
+    active = id;
+    if (id === 'causes' || id === 'demographics') {
+      subview = id;
+      selectedSubItem = id === 'causes' ? 'racism' : 'male';
+      for (const b of subviewButtons) b.setAttribute('aria-pressed', String(b.dataset.subview === subview));
+      setView('causes');
+    } else {
+      setView('support');
+    }
+    read.hidden = true;
+    explore.hidden = false;
+    skip.setAttribute('href', '#explore-title');
+    updateInspector();
+    get('explore-title').focus({ preventScroll: true });
+    get('explore-title').scrollIntoView({ block: 'start' });
+  }
+
+  for (const [i, b] of tabButtons.entries()) {
+    b.addEventListener('click', () => setView(b.dataset.view));
+    b.addEventListener('keydown', e => {
+      const map = { ArrowRight: i + 1, ArrowLeft: i - 1, Home: 0, End: tabButtons.length - 1 };
+      if (!Object.hasOwn(map, e.key)) return;
+      e.preventDefault();
+      const target = tabButtons[(map[e.key] + tabButtons.length) % tabButtons.length];
+      target.click();
+      target.focus();
+    });
+  }
+
+  for (const b of groupButtons) {
+    b.addEventListener('click', () => {
+      supportGroup = b.dataset.supportGroup;
+      for (const x of groupButtons) x.setAttribute('aria-pressed', String(x === b));
+      if (supportGroup === 'compare' && supportDim === 'all') {
+        supportDim = 'aa';
+        for (const d of dimButtons) d.setAttribute('aria-pressed', String(d.dataset.supportDim === 'aa'));
+      }
+      renderSupportChart();
+    });
+  }
+
+  for (const b of dimButtons) {
+    b.addEventListener('click', () => {
+      supportDim = b.dataset.supportDim;
+      for (const x of dimButtons) x.setAttribute('aria-pressed', String(x === b));
+      if (supportDim === 'all' && supportGroup === 'compare') {
+        supportGroup = 'total';
+        for (const g of groupButtons) g.setAttribute('aria-pressed', String(g.dataset.supportGroup === 'total'));
+      }
+      renderSupportChart();
+    });
+  }
+
+  for (const b of subviewButtons) {
+    b.addEventListener('click', () => {
+      subview = b.dataset.subview;
+      selectedSubItem = subview === 'causes' ? 'racism' : 'male';
+      for (const x of subviewButtons) x.setAttribute('aria-pressed', String(x === b));
+      renderCausesChart();
+    });
+  }
+
+  get('finding-search').addEventListener('input', filterIndex);
+  pin.addEventListener('click', () => { pinned = pinned === active ? '' : active; updateInspector(); });
+  clear.addEventListener('click', () => { pinned = ''; updateInspector(); pin.focus(); });
+  get('open-comparison').addEventListener('click', () => {
+    const cards = [...results.querySelectorAll('article')].map(a => a.cloneNode(true));
+    get('comparison-cards').replaceChildren(...cards);
+    get('compare-dialog').showModal();
+  });
+  get('close-comparison').addEventListener('click', () => get('compare-dialog').close());
+  get('read-evidence').addEventListener('click', e => { e.preventDefault(); get('evidence-heading').focus(); });
+  get('back').addEventListener('click', () => {
+    explore.hidden = true;
+    read.hidden = false;
+    skip.setAttribute('href', '#read');
+    byId.get(active).querySelector('h3').focus();
+  });
+  start.addEventListener('click', () => openExplore('support-agents'));
+  for (const record of records) {
+    const btn = record.querySelector('.from-record');
+    btn.addEventListener('click', () => openExplore(record.id));
+    btn.hidden = false;
+  }
+  createIndex();
+  renderSupportChart();
+  start.hidden = false;
+})();
+</script>
+</body>
+</html>

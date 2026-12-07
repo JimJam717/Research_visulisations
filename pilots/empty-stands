@@ -1,0 +1,39 @@
+# Pilot 1 · Can a fan tell what changed in an empty stadium?
+
+[Open the standalone explainer](index.html) · [Read the repository skill](../../.github/skills/explain-research/SKILL.md)
+
+## What we tested
+
+A fresh agent received the draft skill, the primary paper, the audience and a request to make a small standalone explainer. It chose the question, outcomes and presentation independently. The reviewer checked the result against the paper. The Norrito footballer interviews and existing article served as design background. This was one forward test on a different paper. [Wunderlich, Weigelt, Rein and Memmert (2021), PLOS ONE](https://doi.org/10.1371/journal.pone.0248590)
+
+**Reader task.** Compare the home team's lead with fans and in empty stands. Decide whether the evidence for a change is equally clear for shots and league points.
+
+**Design choice.** The reader selects an outcome. The page changes the comparison, units, number of matches, interpretation and evidence link together. Showing one measure at a time keeps shots and points on their own scales. Within each outcome, two bars start at zero and share a scale. Text gives the same conditions and values. An expandable passage provides the full estimates. With scripts disabled, both comparisons appear in reading order.
+
+## Evidence audit
+
+These are model estimates of the home team's total minus the visiting team's total **per match**. Both comparisons use the 2019/20 season and account for differences between leagues. The published values agree with the pilot's disclosures. [Table 2, page 6, rows “With spectators,” “Without spectator” and “Spectator”](https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0248590&type=printable#page=6)
+
+| Outcome | Matches | With fans | Empty stands | With fans minus empty stands |
+| --- | ---: | ---: | ---: | ---: |
+| Extra home shots | 3,372 | 2.3834 | 1.0422 | 1.3412 shots, p < .001 |
+| Extra home points | 3,752 | 0.3881 | 0.3248 | 0.0633 points, p = .498 |
+
+The home lead in shots roughly halved. The estimated points lead remained positive under both conditions. The evidence for a change in that points lead was inconclusive. The two model samples differ because the researchers excluded Serie A shot records with a different counting convention. Empty stadiums also coincided with the pandemic, which limits what can be attributed to crowd absence. [Data selection, page 4](https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0248590&type=printable#page=4) · [Points test, page 7](https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0248590&type=printable#page=7) · [Limitations, page 11](https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0248590&type=printable#page=11)
+
+The Results prose refers to Table 1 for the single-season model. The table caption, columns and rows identify Table 2 as the source. The agent caught the discrepancy using the draft's existing source checks, so this pilot produced no change to the skill. [Published table](https://doi.org/10.1371/journal.pone.0248590.t002)
+
+## What ran
+
+| Check | Observed result |
+| --- | --- |
+| Skill structure | The skill-creator validator, `quick_validate.py`, passed under Python 3.11. The skill directory matches its frontmatter name and uses a repository-relative location. |
+| Evidence and graphics | Checked the two denominators, four estimates, both differences, the displayed rounding and both statistical tests against the paper. Browser assertions confirmed that bar-length ratios match the model values within each outcome. |
+| Keyboard | In Chromium 148 at 1280 and 320 CSS pixels, Tab and Enter activated the skip link, arrow keys switched outcomes in both directions, and Enter and Space opened and closed both evidence disclosures. Selection retained focus and updated the status text. |
+| Nonvisual reading | Inspected the browser's accessibility tree for heading order, named controls, checked state, figure labels, units, exact values in the expanded disclosures and source links. |
+| Rendering | Inspected desktop, narrow and forced-colors screenshots. Checked horizontal reflow at 320 CSS pixels and at 375 pixels with the root font set to 200%. Text contrast for the header, body, links, notes and axis labels in the checked palette ranged from 7.94:1 to 14.80:1. |
+| Offline use | Loaded the local HTML with the browser network offline. Both interactive views worked. A separate JavaScript-disabled session exposed both findings and their native disclosure controls. Following the external paper links requires a connection. |
+
+**Limits.** This checks one paper and one browser engine. No reader usability sessions, physical mobile-device tests or live screen-reader sessions were run. An accessibility-tree inspection verifies exposed information but does not measure spoken navigation or comprehension.
+
+**For the next iteration.** Ask a reader which measure gives clearer evidence of a change and what the study can tell them about the crowd's role. Record where they found their answer or where they got stuck. That feedback can guide the next paper and any revision to the skill.

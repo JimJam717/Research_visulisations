@@ -1,0 +1,727 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="How student-athletes' attitudes, social norms, and perceived control predict social justice activism intentions across race and gender.">
+<title>To Act or Not to Act?: Student-Athlete Perceptions of Social Justice Activism</title>
+<style>
+  :root {
+    color-scheme: light;
+    --paper: #f7f5ee;
+    --surface: #fffdf6;
+    --surface-quiet: #eeebe1;
+    --ink: #202925;
+    --muted: #4b5650;
+    --line: #a0aa9e;
+    --accent: #285649;
+    --on-accent: #fffaf0;
+    --series-2: #1d5b79;
+    --series-neg: #8c2f1b;
+    --scrim: rgb(32 41 37 / .48);
+    --system-text: CanvasText;
+    --system-highlight: Highlight;
+    --display-font: Georgia, serif;
+    --body-font: system-ui, sans-serif;
+  }
+  html, body { overflow-x: clip; }
+  * { box-sizing: border-box; }
+  [hidden] { display: none !important; }
+  body { margin: 0; background: var(--paper); color: var(--ink); font: 1rem/1.62 var(--body-font); overflow-wrap: anywhere; }
+  a { color: var(--accent); text-underline-offset: .19em; }
+  a:hover { text-decoration-thickness: .13em; }
+  :focus-visible, [tabindex="-1"]:focus { outline: 3px solid var(--accent); outline-offset: 4px; }
+  .skip { position: absolute; inset: .6rem auto auto .6rem; transform: translateY(-200%); background: var(--paper); padding: .5rem 1rem; z-index: 10; }
+  .skip:focus { transform: none; }
+  header, main, footer { width: min(76rem, 100% - 2.5rem); margin-inline: auto; }
+  header { border-top: 4px solid var(--accent); border-bottom: 1px solid var(--line); padding: .85rem 0 1.15rem; }
+  .citation { color: var(--muted); font-size: .94rem; }
+  h1, h2, h3, h4 { font-family: var(--display-font); font-weight: 600; line-height: 1.16; text-wrap: pretty; }
+  h1 { font-size: clamp(1.8rem, 3.45vw, 3.05rem); max-width: 36ch; margin: .3em 0 .36em; letter-spacing: -.025em; }
+  h2 { font-size: clamp(1.55rem, 3.2vw, 2.35rem); margin: 0 0 .55em; }
+  h3 { font-size: clamp(1.24rem, 2.3vw, 1.56rem); margin: 0 0 .5em; text-wrap: balance; }
+  h2, h3, article { scroll-margin-top: 1.15rem; }
+  p { margin: 0 0 .85rem; max-width: 70ch; }
+  header p:last-child, article p:last-child { margin-bottom: 0; }
+  header a + a { margin-inline-start: 1.1em; }
+  main { padding-block: clamp(1.35rem, 3vw, 2.35rem) 3rem; }
+  .intro { padding-inline-start: clamp(.8rem, 3vw, 1.6rem); border-inline-start: .27rem solid var(--accent); margin-bottom: 2rem; }
+  .intro h2 { max-width: 45ch; }
+  .answer { color: var(--accent); font-size: clamp(1.1rem, 2.05vw, 1.3rem); font-weight: 600; max-width: 62ch; line-height: 1.48; }
+  .task, .locator { color: var(--muted); }
+  .locator { font-size: .91rem; }
+  .locator .pdf-action { display: inline-block; white-space: nowrap; margin-inline-start: .25rem; }
+  button { font: inherit; color: var(--on-accent); min-height: 2.75rem; border: 1px solid var(--accent); background: var(--accent); padding: .37rem .8rem; cursor: pointer; border-radius: 6px; transition: background-color .15s ease, color .15s ease, border-color .15s ease; }
+  button:focus-visible { outline-offset: 3px; }
+  button:hover { text-decoration: underline; }
+  button:active { filter: brightness(.9); }
+  button.secondary { background: transparent; color: var(--accent); }
+  .read-layout { display: grid; grid-template-columns: minmax(11rem, 1fr) minmax(0, 3fr); gap: 2rem; align-items: start; }
+  .contents { border-top: 1px solid var(--line); padding-top: .95rem; }
+  .contents h2 { font: 700 1rem/1.5 var(--body-font); }
+  .contents ul, .finding ul { padding-inline-start: 1.35rem; }
+  .contents li { margin-block: .35rem; }
+  .overview { margin-bottom: 2.2rem; }
+  .table-wrap { overflow: auto; }
+  table { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums; overflow-wrap: normal; word-break: normal; }
+  th, td { text-align: start; padding: .55rem .6rem; border-bottom: 1px solid var(--line); vertical-align: top; }
+  th[scope="row"] { min-width: 7.5rem; }
+  .table-wrap table { min-width: 34rem; }
+  .index-scroll table { min-width: 28rem; }
+  thead { border-bottom: 2px solid var(--accent); }
+  .table-wrap + .locator { margin-top: .65rem; }
+  .finding { border-top: 1px solid var(--line); padding-block: 1.25rem 1.6rem; min-width: 0; }
+  .finding-lede { font-weight: 650; }
+  .finding li + li { margin-top: .45rem; }
+  .limit { padding-inline-start: .75rem; border-inline-start: 2px solid var(--line); }
+  .method { margin-top: 1.7rem; border-top: 1px solid var(--line); padding-top: 1.2rem; }
+  details { margin-top: 1.6rem; border-top: 1px solid var(--line); padding-top: .65rem; }
+  summary { cursor: pointer; color: var(--accent); font-weight: 650; padding-block: .35rem; }
+  .explore-context { padding-top: .7rem; }
+
+  .map-intro { max-width: 62ch; }
+  .map-layout { display: grid; grid-template-columns: minmax(0, 1.65fr) minmax(0, 1fr); gap: clamp(1.2rem, 2.8vw, 2.2rem); align-items: start; }
+  .workbench { min-width: 0; }
+  .view-switch { display: flex; flex-wrap: wrap; align-items: end; gap: .25rem; border-bottom: 1px solid var(--line); margin-bottom: .85rem; }
+  .view-switch button { background: transparent; border: 0; border-bottom: 3px solid transparent; border-radius: 0; color: var(--muted); padding: .55rem .75rem; }
+  .view-switch button[aria-selected="true"] { color: var(--accent); border-color: var(--accent); font-weight: 750; }
+  .control-bar { display: flex; flex-wrap: wrap; gap: .5rem 1rem; align-items: center; justify-content: space-between; margin-bottom: .75rem; }
+  .seg-group { display: flex; flex-wrap: wrap; gap: .25rem; padding: .2rem; background: var(--surface-quiet); border-radius: 7px; }
+  .seg-group button { background: transparent; border-color: transparent; color: var(--ink); min-height: 2.5rem; padding: .3rem .65rem; font-size: .9rem; border-radius: 5px; }
+  .seg-group button[aria-pressed="true"] { background: var(--surface); color: var(--accent); border-color: var(--line); font-weight: 700; }
+  .chart-card { border: 1px solid var(--line); border-radius: 8px; background: var(--surface); padding: .9rem; }
+  .chart-legend { display: flex; flex-wrap: wrap; gap: .4rem 1.1rem; list-style: none; padding: 0; margin: 0 0 .65rem; font-size: .86rem; color: var(--muted); }
+  .chart-legend li { display: inline-flex; align-items: center; gap: .4rem; }
+  .swatch { width: 12px; height: 12px; display: inline-block; flex: 0 0 auto; }
+  .swatch.pos { background: var(--accent); border-radius: 50%; }
+  .swatch.neg { background: var(--series-neg); border-radius: 2px; }
+  .swatch.alt { background: var(--series-2); transform: rotate(45deg); width: 10px; height: 10px; }
+  .chart-svg { width: 100%; height: auto; display: block; }
+  .pill-strip { display: flex; flex-wrap: wrap; gap: .4rem; margin-top: .85rem; }
+  .pill-strip button { background: var(--paper); color: var(--ink); border-color: var(--line); font-size: .88rem; min-height: 2.5rem; padding: .3rem .65rem; }
+  .pill-strip button[aria-pressed="true"] { background: var(--accent); color: var(--on-accent); border-color: var(--accent); font-weight: 700; }
+  .chart-note { font-size: .88rem; color: var(--muted); margin: .65rem 0 0; }
+  .map-actions { display: flex; flex-wrap: wrap; align-items: center; gap: .4rem .9rem; margin-top: .95rem; }
+  .map-actions button { background: transparent; border: 0; color: var(--accent); text-decoration: underline; padding-inline: .2rem; }
+  .map-actions a { display: inline-flex; align-items: center; min-height: 2.75rem; }
+  .map-inspector { border-top: 3px solid var(--accent); padding-top: .85rem; min-width: 0; }
+  .map-inspector .finding { padding-block: .85rem 1.2rem; }
+  .map-status, #match-count { font-variant-numeric: tabular-nums; color: var(--muted); font-size: .91rem; margin-bottom: .5rem; }
+  .map-toolbar { display: flex; flex-wrap: wrap; gap: .45rem .7rem; margin-bottom: .7rem; }
+  .map-toolbar button { font-size: .88rem; min-height: 2.55rem; }
+  .pin-label { color: var(--accent); margin-bottom: .45rem; font-size: .85rem; font-weight: 700; }
+  #index-panel label { display: block; font-weight: 650; margin-bottom: .35rem; }
+  #finding-search { width: 100%; min-height: 2.75rem; border: 1px solid var(--line); border-radius: 5px; background: var(--paper); color: var(--ink); font: inherit; padding: .4rem .55rem; }
+  .index-scroll { overflow-x: auto; }
+  .index-scroll td, .index-scroll th { vertical-align: top; font-size: .9rem; }
+  .index-excerpt { font-weight: 400; margin: .35rem 0 0; }
+  .index-link { border: 0; padding: .08rem 0; min-height: 1.75rem; background: transparent; color: var(--accent); text-decoration: underline; text-align: left; font-weight: 700; }
+  #compare-dialog { width: min(63rem, calc(100% - 2rem)); max-height: calc(100% - 2rem); padding: clamp(.85rem, 2.5vw, 1.8rem); border: 1px solid var(--line); border-top: 4px solid var(--accent); border-radius: 8px; color: var(--ink); background: var(--surface); overflow: auto; }
+  #compare-dialog::backdrop { background: var(--scrim); }
+  .comparison-head { display: flex; align-items: start; justify-content: space-between; flex-wrap: wrap; gap: .4rem 1rem; }
+  #comparison-cards { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 1.5rem; }
+  #comparison-cards .finding { padding-top: .8rem; }
+
+  @media (max-width: 57rem) { .map-layout { grid-template-columns: minmax(0, 1fr); } }
+  @media (max-width: 48rem) {
+    .read-layout { grid-template-columns: minmax(0, 1fr); }
+    .contents ul { display: flex; flex-wrap: wrap; list-style: none; padding: 0; gap: .55rem 1rem; }
+    #comparison-cards { grid-template-columns: minmax(0, 1fr); }
+  }
+  @media (max-width: 32rem) {
+    header, main, footer { width: calc(100% - 1.55rem); }
+    th, td { padding: .4rem; }
+    #compare-dialog { width: calc(100% - 1rem); }
+  }
+  @media (prefers-reduced-motion: reduce) { button { transition: none; } }
+  @media (forced-colors: active) {
+    .view-switch button[aria-selected="true"] { border-color: var(--system-highlight); }
+    .seg-group button[aria-pressed="true"], .pill-strip button[aria-pressed="true"] { outline: 2px solid var(--system-highlight); outline-offset: 2px; }
+  }
+</style>
+</head>
+<body>
+<a class="skip" id="skip-link" href="#read">Skip to main content</a>
+<header>
+  <h1>To Act or Not to Act?: Student-Athlete Perceptions of Social Justice Activism</h1>
+  <p class="citation">Andrew Mac Intosh, Eric M. Martin, and Yannick Kluch (2020), Psychology of Sport and Exercise 51, 101766. Boise State ScholarWorks accepted manuscript.</p>
+  <p><a href="../../papers/inbox/Yannick/To%20Act%20or%20Not%20to%20Act__%20Student-Athlete%20Perceptions%20of%20Social%20Just.pdf#page=1">Open the source PDF</a> <a href="https://doi.org/10.1016/j.psychsport.2020.101766">Publisher record</a> <a href="../../yannick.html">All papers by Yannick Kluch</a></p>
+</header>
+<main>
+  <div id="read" tabindex="-1">
+    <section class="intro" aria-labelledby="question">
+      <h2 id="question">What predicts whether student-athletes intend to act for social justice, and how do those drivers vary by race and gender?</h2>
+      <p class="answer">Across 2,092 NCAA student-athletes, demographics alone explained 5% of the difference in intentions to engage in social justice work, whereas adding attitudes, perceived social norms, and perceived personal control explained 65%. Yet those drivers did not work the same way for every group: attitudes mattered most for White athletes and female athletes, perceived behavioral control mattered more for athletes of color, and social norms carried extra weight for male athletes.</p>
+      <p class="task">Compare the three regression steps, check how groups differed, and note both the intention-action gap and a column-header discrepancy in Table 1.</p>
+      <button id="start" type="button" hidden>Explore the regression and group models</button>
+    </section>
+
+    <section class="overview" aria-labelledby="reg-table-title">
+      <h2 id="reg-table-title">Three regression steps predicting behavioral intention (Table 3)</h2>
+      <div class="table-wrap" tabindex="0" role="region" aria-labelledby="reg-table-title">
+        <table aria-labelledby="reg-table-title">
+          <thead>
+            <tr>
+              <th scope="col">Model step</th>
+              <th scope="col">Variance explained (R squared)</th>
+              <th scope="col">Key predictors (B, t)</th>
+              <th scope="col">What changed</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">Model 1: Demographics only</th>
+              <td>0.05 (5%), F(2, 1987) = 50.86, p &lt; .001</td>
+              <td>White (-0.07**, t = -3.35); Male (-0.21**, t = -9.68)</td>
+              <td>White and male athletes reported slightly lower intentions than athletes of color and female athletes, but demographics alone explained little variance.</td>
+            </tr>
+            <tr>
+              <th scope="row">Model 2: + Theory of Planned Behavior</th>
+              <td>0.65 (65%), change = +0.60**</td>
+              <td>Attitudes (0.33**, t = 16.44); Subjective Norms (0.32**, t = 18.57); PBC (0.28**, t = 13.86); Male (-0.03*, t = -2.26); White (-0.02, n.s.)</td>
+              <td>Adding personal beliefs explained 60 extra percentage points of variance; race ceased to be a direct predictor once beliefs were included.</td>
+            </tr>
+            <tr>
+              <th scope="row">Model 3: + Race and gender interactions</th>
+              <td>0.66 (66%), change = +0.01**</td>
+              <td>Race x Attitudes (0.34**, t = 2.36); Race x PBC (-0.55**, t = -3.91); Gender x Attitudes (-0.79**, t = -5.90); Gender x Norms (0.57**, t = 6.40)</td>
+              <td>Attitudes weighed more for White and female athletes; perceived control weighed more for athletes of color; norms weighed more for male athletes.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="locator"><span>Table 3 and Results, manuscript pp. 6 and 13 (PDF pp. 7 and 14). * p &lt; .01, ** p &lt; .001. Note: Table 3's printed footnote states "Reference group for race is White; Reference group for gender is male," whereas the negative Model 1 slopes (-.07, -.21) and Results prose show White and Male athletes are coded as the focal groups (scoring lower than athletes of color and female athletes).</span> <a class="pdf-action" href="../../papers/inbox/Yannick/To%20Act%20or%20Not%20to%20Act__%20Student-Athlete%20Perceptions%20of%20Social%20Just.pdf#page=14" aria-label="Open PDF at Table 3, manuscript p. 13 (PDF p. 14)">Open PDF</a></p>
+    </section>
+
+    <div class="read-layout">
+      <nav class="contents" aria-labelledby="contents-title">
+        <h2 id="contents-title">Findings</h2>
+        <ul>
+          <li><a href="#overall-scores">Overall beliefs and intentions</a></li>
+          <li><a href="#tpb-regression">Beliefs over demographics</a></li>
+          <li><a href="#moderation">Different drivers by race and gender</a></li>
+          <li><a href="#intention-gap">Why high intent may stall in college</a></li>
+          <li><a href="#discrepancies">Table 1 and Table 3 discrepancies</a></li>
+          <li><a href="#method">How the study worked</a></li>
+        </ul>
+      </nav>
+      <div>
+        <section aria-labelledby="findings-title">
+          <h2 id="findings-title">What the paper found</h2>
+          <div id="records">
+            <article class="finding" id="overall-scores" data-label="Overall beliefs and intentions">
+              <h3 tabindex="-1">Student-athletes scored well above neutral on every social justice scale</h3>
+              <p class="finding-lede">Across 2,092 respondents from 21 NCAA schools, mean ratings on the 1 to 6 Social Justice Scale stayed well above the 3.5 midpoint across all four subscales.</p>
+              <ul>
+                <li><strong>Attitudes:</strong> M = 5.27 (SD = 0.77, alpha = .97), the highest subscale overall.</li>
+                <li><strong>Perceived behavioral control (PBC):</strong> M = 5.05 (SD = 0.79, alpha = .91), confidence in one's ability to promote fairness if one chooses.</li>
+                <li><strong>Behavioral intentions:</strong> M = 4.84 (SD = 0.93, alpha = .92), stated plan to engage in future social justice activities.</li>
+                <li><strong>Subjective norms:</strong> M = 4.66 (SD = 0.92, alpha = .91), the lowest of the four scores, reflecting whether athletes thought people around them valued social-justice dialogue.</li>
+              </ul>
+              <p class="limit"><strong>Study boundary.</strong> Respondents came from 21 athletics departments that chose to partner with an outside organization on race and social-justice programming, and 73.4% identified as White. The scale asked about social justice generally rather than specific, potentially costly acts like public protest.</p>
+              <p class="locator"><span>Measures, Results, and Tables 1 to 2, MS pp. 4 to 5 and 12 (PDF pp. 5 to 6 and 13).</span> <a class="pdf-action" href="../../papers/inbox/Yannick/To%20Act%20or%20Not%20to%20Act__%20Student-Athlete%20Perceptions%20of%20Social%20Just.pdf#page=13" aria-label="Open PDF at Tables 1 and 2, manuscript p. 12 (PDF p. 13)">Open PDF</a></p>
+              <button class="from-record secondary" type="button" hidden>Inspect in Explore</button>
+            </article>
+
+            <article class="finding" id="tpb-regression" data-label="Beliefs over demographics">
+              <h3 tabindex="-1">Attitudes, norms, and control jumped explained variance from 5% to 65%</h3>
+              <p class="finding-lede">In hierarchical regression, adding the three Theory of Planned Behavior predictors accounted for 60 additional percentage points of variance in behavioral intentions beyond race and gender alone.</p>
+              <ul>
+                <li><strong>Strong intercorrelations (Table 2):</strong> Intentions correlated strongly with subjective norms (r = .72), attitudes (r = .71), and perceived behavioral control (r = .67), all p &lt; .01.</li>
+                <li><strong>Model 2 weights:</strong> Attitudes (B = 0.33, t = 16.44), subjective norms (B = 0.32, t = 18.57), and perceived behavioral control (B = 0.28, t = 13.86) each positively predicted behavioral intentions at p &lt; .001.</li>
+                <li><strong>Direct race effect faded:</strong> White vs. athletes of color dropped from significant in Model 1 (B = -0.07, p &lt; .001) to non-significant in Model 2 (B = -0.02, t = -1.55) once attitudes, norms, and control entered the equation.</li>
+              </ul>
+              <p class="limit"><strong>Study boundary.</strong> Cross-sectional regressions cannot prove that changing attitudes or norms will raise intentions, and collinearity diagnostics (VIF 1.65 to 2.35) remind readers that the three beliefs overlap substantially.</p>
+              <p class="locator"><span>Results and Table 3, MS pp. 6 and 13 (PDF pp. 7 and 14).</span> <a class="pdf-action" href="../../papers/inbox/Yannick/To%20Act%20or%20Not%20to%20Act__%20Student-Athlete%20Perceptions%20of%20Social%20Just.pdf#page=7" aria-label="Open PDF at Results regression text, manuscript p. 6 (PDF p. 7)">Open PDF</a></p>
+              <button class="from-record secondary" type="button" hidden>Inspect in Explore</button>
+            </article>
+
+            <article class="finding" id="moderation" data-label="Different drivers by race and gender">
+              <h3 tabindex="-1">Attitudes mattered more for White and female athletes; control and norms mattered more for athletes of color and men</h3>
+              <p class="finding-lede">Adding interaction terms in Model 3 revealed that the three psychological predictors carried different weights depending on an athlete's race and gender.</p>
+              <ul>
+                <li><strong>Gender differences:</strong> Female athletes (n = 1,152) scored higher than male athletes (n = 938 in Table 1) on all four scales (MANOVA F(4, 1981) = 50.29, p &lt; .001, eta squared = .09). In Model 3, attitudes mattered less for male athletes (Gender x Attitudes B = -0.79, p &lt; .001) while subjective norms mattered more for male athletes (Gender x Norms B = 0.57, p &lt; .001).</li>
+                <li><strong>Race differences:</strong> In prose, athletes of color (Black n = 211, More Than One Race n = 141, Hispanic n = 99; combined n = 450) held higher attitudes, control, and intentions than White athletes (n = 1,537), with no difference on subjective norms (p = .52). In Model 3, attitudes predicted intentions more strongly for White athletes (Race x Attitudes B = 0.34, p &lt; .001), whereas perceived behavioral control was stronger for athletes of color (Race x PBC B = -0.55, p &lt; .001).</li>
+              </ul>
+              <p class="limit"><strong>Study boundary.</strong> Asian (n = 69), Other (n = 17), Pacific Islander (n = 10), Native American (n = 8), and non-binary/gender-queer athletes (n = 2) were too small for subgroup MANOVA/regression comparisons and were excluded from those tests. Race and ethnicity were combined into one question.</p>
+              <p class="locator"><span>Results and Discussion, MS pp. 5 to 8 (PDF pp. 6 to 9), and Table 3 (PDF p. 14).</span> <a class="pdf-action" href="../../papers/inbox/Yannick/To%20Act%20or%20Not%20to%20Act__%20Student-Athlete%20Perceptions%20of%20Social%20Just.pdf#page=8" aria-label="Open PDF at Discussion on race and gender moderation, manuscript p. 7 (PDF p. 8)">Open PDF</a></p>
+              <button class="from-record secondary" type="button" hidden>Inspect in Explore</button>
+            </article>
+
+            <article class="finding" id="intention-gap" data-label="Why high intent may stall in college">
+              <h3 tabindex="-1">High intentions do not automatically turn into campus activism</h3>
+              <p class="finding-lede">Although average behavioral intentions reached 4.84 out of 6, the authors emphasize that visible collegiate athlete activism remains comparatively rare.</p>
+              <ul>
+                <li><strong>Perceived institutional risk:</strong> Because coaches and athletics departments hold substantial power over playing time and team standing, athletes may weigh backlash and program-image pressure before acting.</li>
+                <li><strong>General vs. specific framing:</strong> The survey measured general readiness to promote social justice rather than specific tactics (protest, financial contributions, community outreach) that carry very different costs.</li>
+              </ul>
+              <p class="limit"><strong>Study boundary.</strong> The dataset contains no direct measure of actual past or subsequent activist behavior; the discussion of backlash and coach resistance draws on prior literature rather than empirical measurements inside this survey.</p>
+              <p class="locator"><span>Discussion and Limitations, MS pp. 6 to 8 (PDF pp. 7 to 9).</span> <a class="pdf-action" href="../../papers/inbox/Yannick/To%20Act%20or%20Not%20to%20Act__%20Student-Athlete%20Perceptions%20of%20Social%20Just.pdf#page=9" aria-label="Open PDF at Limitations, manuscript p. 8 (PDF p. 9)">Open PDF</a></p>
+              <button class="from-record secondary" type="button" hidden>Inspect in Explore</button>
+            </article>
+
+            <article class="finding" id="discrepancies" data-label="Table 1 and Table 3 discrepancies">
+              <h3 tabindex="-1">Table 1's race column headers conflict with the prose, weighted totals, and Model 1</h3>
+              <p class="finding-lede">Checking the accepted manuscript's tables against its weighted averages and prose uncovers a likely column-header swap in Table 1 plus minor reporting anomalies in Table 3 and sample percentages.</p>
+              <ul>
+                <li><strong>Table 1 race columns (PDF p. 13):</strong> Printed Table 1 lists higher means under White Athletes (n = 1,537: attitudes 5.37, PBC 5.16, intentions 4.95) than under Hispanic, Black, and Mixed Race Athletes (n = 450: 5.25, 5.03, 4.81). Yet the weighted average of those printed numbers gives 5.34 for attitudes, whereas the printed Total Sample mean is 5.27. Reversing the two columns yields (1537 x 5.25 + 450 x 5.37) / 1987 = 5.277, matching both the Total column (5.27, 5.05, 4.84), the Results prose (PDF pp. 6, 8), and Table 3 Model 1 (White B = -0.07).</li>
+                <li><strong>Table 3 interaction printing (PDF p. 14):</strong> Race x Subjective Norms prints B = -0.30 alongside positive t = 3.46 and no significance asterisk, even though Results prose (PDF p. 7) states all three race interactions were significant.</li>
+                <li><strong>Sample breakdown typos (PDF p. 5):</strong> Division III (n = 539 of 2,092) is printed as 28.3% instead of 25.8% (making divisions sum to 102.5%), and male respondents are 937 in prose vs. 938 in Table 1.</li>
+              </ul>
+              <p class="limit"><strong>Study boundary.</strong> We report the printed figures as shown in the ScholarWorks accepted manuscript and flag the weighted-mean contradiction; confirming whether the publisher's typeset proof fixed Table 1 requires inspecting the Elsevier version of record.</p>
+              <p class="locator"><span>Participants, Results, Table 1, and Table 3, MS pp. 4 to 6 and 12 to 13 (PDF pp. 5 to 7 and 13 to 14).</span> <a class="pdf-action" href="../../papers/inbox/Yannick/To%20Act%20or%20Not%20to%20Act__%20Student-Athlete%20Perceptions%20of%20Social%20Just.pdf#page=13" aria-label="Open PDF at Table 1, manuscript p. 12 (PDF p. 13)">Open PDF</a></p>
+              <button class="from-record secondary" type="button" hidden>Inspect in Explore</button>
+            </article>
+          </div>
+        </section>
+
+        <section class="method" aria-labelledby="method">
+          <h2 id="method">How the study worked</h2>
+          <p>The authors analyzed pre-programming survey responses from 2,092 NCAA student-athletes across 21 institutions (Divisions I, II, and III) using the 24-item Social Justice Scale grounded in Ajzen's Theory of Planned Behavior. After verifying that Black, Hispanic, and multiracial athletes did not differ significantly on the four scales (preliminary MANOVA p = .67), they ran a 2 x 2 MANOVA (gender by race) and a three-step hierarchical linear regression predicting behavioral intentions.</p>
+          <p><strong>How far the findings reach.</strong> The study captures cross-sectional intentions inside athletics departments already open to social-justice programming, relies mostly on White respondents (73.4%), and measures general intentions rather than observed action.</p>
+          <p class="locator"><span>Methods, MS pp. 4 to 5 (PDF pp. 5 to 6).</span> <a class="pdf-action" href="../../papers/inbox/Yannick/To%20Act%20or%20Not%20to%20Act__%20Student-Athlete%20Perceptions%20of%20Social%20Just.pdf#page=5" aria-label="Open PDF at Methods, manuscript p. 4 (PDF p. 5)">Open PDF</a></p>
+        </section>
+      </div>
+    </div>
+  </div>
+
+  <section id="explore" aria-labelledby="explore-title" hidden>
+    <h2 id="explore-title" tabindex="-1">Inspect regression predictors and subgroup scales</h2>
+    <p class="map-intro">Switch between the three regression steps, subgroup score profiles, and the full evidence index. Pin any finding to compare side by side.</p>
+    <div class="map-layout">
+      <div class="workbench" id="workbench">
+        <div class="view-switch" role="tablist" aria-label="Explore view">
+          <button type="button" id="tab-reg" data-view="reg" role="tab" aria-controls="panel-reg" aria-selected="true" tabindex="0">Regression models</button>
+          <button type="button" id="tab-sub" data-view="sub" role="tab" aria-controls="panel-sub" aria-selected="false" tabindex="-1">Subgroup profiles</button>
+          <button type="button" id="tab-index" data-view="index" role="tab" aria-controls="panel-index" aria-selected="false" tabindex="-1">Evidence index</button>
+        </div>
+
+        <section id="panel-reg" role="tabpanel" aria-labelledby="tab-reg">
+          <div class="control-bar">
+            <div class="seg-group" role="group" aria-label="Regression model step">
+              <button type="button" data-model="m1" aria-pressed="false">Model 1 (R² = .05)</button>
+              <button type="button" data-model="m2" aria-pressed="false">Model 2 (R² = .65)</button>
+              <button type="button" data-model="m3" aria-pressed="true">Model 3 (R² = .66)</button>
+            </div>
+          </div>
+          <div class="chart-card">
+            <ul class="chart-legend" aria-label="Coefficient direction legend">
+              <li><span class="swatch pos" aria-hidden="true"></span>Positive B weight (circle)</li>
+              <li><span class="swatch neg" aria-hidden="true"></span>Negative B weight (square)</li>
+            </ul>
+            <svg id="reg-svg" class="chart-svg" viewBox="0 0 680 472" role="img" aria-labelledby="reg-svg-title" aria-describedby="reg-svg-desc">
+              <title id="reg-svg-title">Regression B coefficients predicting behavioral intention</title>
+              <desc id="reg-svg-desc">Zero-centered horizontal comparison of unstandardized/reported B weights from Table 3.</desc>
+            </svg>
+            <div class="pill-strip" role="group" aria-label="Inspect model finding" id="reg-pills"></div>
+            <p class="chart-note" id="reg-chart-note"></p>
+          </div>
+        </section>
+
+        <section id="panel-sub" role="tabpanel" aria-labelledby="tab-sub" hidden>
+          <div class="control-bar">
+            <div class="seg-group" role="group" aria-label="Subgroup comparison">
+              <button type="button" data-sub="gender" aria-pressed="true">Female vs. Male (Table 1)</button>
+              <button type="button" data-sub="race" aria-pressed="false">Race columns (Table 1 flag)</button>
+            </div>
+          </div>
+          <div class="chart-card">
+            <ul class="chart-legend" id="sub-legend" aria-label="Subgroup chart legend"></ul>
+            <svg id="sub-svg" class="chart-svg" viewBox="0 0 640 250" role="img" aria-labelledby="sub-svg-title" aria-describedby="sub-svg-desc">
+              <title id="sub-svg-title">Subgroup means on the 1 to 6 Social Justice Scale</title>
+              <desc id="sub-svg-desc">Dot plot on the 1 to 6 scale comparing groups from Table 1.</desc>
+            </svg>
+            <div class="pill-strip" role="group" aria-label="Select subscale" id="sub-pills"></div>
+            <p class="chart-note" id="sub-chart-note"></p>
+          </div>
+        </section>
+
+        <section id="panel-index" role="tabpanel" aria-labelledby="tab-index" hidden>
+          <label for="finding-search">Search findings, statistics, and discrepancies</label>
+          <input id="finding-search" type="search" autocomplete="off">
+          <p id="match-count" role="status"></p>
+          <div class="index-scroll">
+            <table aria-label="Evidence index">
+              <thead><tr><th scope="col">Finding</th><th scope="col">Topic</th><th scope="col">Source</th></tr></thead>
+              <tbody id="finding-index"></tbody>
+            </table>
+          </div>
+        </section>
+
+        <div class="map-actions">
+          <a href="#evidence-heading" id="read-evidence">Jump to selected evidence</a>
+          <button type="button" id="back">Return to Read</button>
+        </div>
+      </div>
+
+      <section class="map-inspector" aria-labelledby="evidence-heading">
+        <h3 id="evidence-heading" tabindex="-1">Selected evidence</h3>
+        <p class="map-status" id="status" role="status"></p>
+        <div class="map-toolbar">
+          <button type="button" class="secondary" id="pin-current">Pin this finding</button>
+          <button type="button" id="open-comparison" hidden>Compare side by side</button>
+          <button type="button" class="secondary" id="clear-pin" hidden>Clear pinned finding</button>
+        </div>
+        <div id="detail-callout" class="chart-card" style="margin-bottom:.85rem;" hidden></div>
+        <div id="results"></div>
+      </section>
+    </div>
+
+    <details>
+      <summary>Study methods and manuscript pagination</summary>
+      <div class="explore-context">
+        <p>Secondary analysis of 2,092 NCAA student-athletes across 21 institutions. ScholarWorks adds one cover page, so manuscript page N equals PDF page N + 1.</p>
+        <p class="locator"><span>Methods and Tables 1 to 3, MS pp. 4 to 6 and 12 to 13 (PDF pp. 5 to 7 and 13 to 14).</span> <a class="pdf-action" href="../../papers/inbox/Yannick/To%20Act%20or%20Not%20to%20Act__%20Student-Athlete%20Perceptions%20of%20Social%20Just.pdf#page=5" aria-label="Open PDF at Methods, PDF p. 5">Open PDF</a></p>
+      </div>
+    </details>
+  </section>
+
+  <dialog id="compare-dialog" aria-labelledby="compare-title">
+    <div class="comparison-head">
+      <h2 id="compare-title">Compare findings</h2>
+      <button type="button" id="close-comparison" class="secondary" autofocus>Close comparison</button>
+    </div>
+    <div id="comparison-cards"></div>
+  </dialog>
+</main>
+<script>
+(() => {
+  const get = id => document.getElementById(id);
+  const read = get('read');
+  const explore = get('explore');
+  const skip = get('skip-link');
+  const start = get('start');
+  const records = [...get('records').children];
+  const byId = new Map(records.map(r => [r.id, r]));
+  const tabButtons = [...document.querySelectorAll('[data-view]')];
+  const modelButtons = [...document.querySelectorAll('[data-model]')];
+  const subButtons = [...document.querySelectorAll('[data-sub]')];
+  const status = get('status');
+  const results = get('results');
+  const callout = get('detail-callout');
+  const pin = get('pin-current');
+  const clear = get('clear-pin');
+
+  const models = {
+    m1: {
+      title: 'Model 1: Demographics only (R² = .05, F(2, 1987) = 50.86, p < .001)',
+      rows: [
+        { id: 'white', label: 'White', b: -0.07, t: '-3.35**', rec: 'tpb-regression', note: 'White athletes scored slightly lower in intentions than athletes of color before beliefs entered the model (focal group in prose/B despite Table 3 footnote).' },
+        { id: 'male', label: 'Male', b: -0.21, t: '-9.68**', rec: 'tpb-regression', note: 'Male athletes scored lower in intentions than female athletes when only demographics were entered (focal group in prose/B despite Table 3 footnote).' }
+      ]
+    },
+    m2: {
+      title: 'Model 2: + TPB beliefs (R² = .65, change = +0.60**, F(5, 1982) = 732.41)',
+      rows: [
+        { id: 'att', label: 'SJS Attitudes', b: 0.33, t: '16.44**', rec: 'tpb-regression', note: 'Strong positive predictor once all three TPB variables enter.' },
+        { id: 'norms', label: 'SJS Subjective Norms', b: 0.32, t: '18.57**', rec: 'tpb-regression', note: 'Largest t-value in Model 2 (t = 18.57, p < .001).' },
+        { id: 'pbc', label: 'SJS Behavioral Control', b: 0.28, t: '13.86**', rec: 'tpb-regression', note: 'Perceived ability to influence fairness strongly adds to intention.' },
+        { id: 'male', label: 'Male', b: -0.03, t: '-2.26*', rec: 'tpb-regression', note: 'Gender gap shrinks sharply once attitudes, norms, and control are controlled.' },
+        { id: 'white', label: 'White (n.s.)', b: -0.02, t: '-1.55', rec: 'tpb-regression', note: 'Direct race gap becomes non-significant once TPB beliefs are added.' }
+      ]
+    },
+    m3: {
+      title: 'Model 3: + Interactions (R² = .66, change = +0.01**, F(11, 1976) = 354.46)',
+      rows: [
+        { id: 'g-att', label: 'Gender x Attitudes', b: -0.79, t: '-5.90**', rec: 'moderation', note: 'Attitudes mattered less for male athletes than for female athletes.' },
+        { id: 'g-norm', label: 'Gender x Norms', b: 0.57, t: '6.40**', rec: 'moderation', note: 'Subjective norms were a much stronger driver for male athletes.' },
+        { id: 'r-pbc', label: 'Race x Control', b: -0.55, t: '-3.91**', rec: 'moderation', note: 'Perceived behavioral control predicted intentions more strongly for athletes of color.' },
+        { id: 'r-att', label: 'Race x Attitudes', b: 0.34, t: '2.36**', rec: 'moderation', note: 'Attitudes predicted intentions more strongly for White athletes.' },
+        { id: 'r-norm', label: 'Race x Norms (flagged)', b: -0.30, t: '3.46', rec: 'discrepancies', note: 'Table 3 prints B = -0.30 with positive t = 3.46 and no asterisk; prose calls all three race interactions significant.' },
+        { id: 'pbc', label: 'SJS Behavioral Control', b: 0.44, t: '9.17**', rec: 'moderation', note: 'Main-effect slope for SJS – Perceived Beh Control when interaction terms are at baseline (note Table 3 footnote and Results prose conflict on 0/1 group coding).' },
+        { id: 'att', label: 'SJS Attitudes', b: 0.34, t: '6.97**', rec: 'moderation', note: 'Main-effect slope for SJS – Attitudes when interaction terms are at baseline (note Table 3 footnote and Results prose conflict on 0/1 group coding).' },
+        { id: 'norm', label: 'SJS Subjective Norms', b: 0.14, t: '4.13*', rec: 'moderation', note: 'Main-effect slope for SJS – Subjective Norms in Model 3 (p < .01) when interaction terms are at baseline.' },
+        { id: 'male', label: 'Male', b: 0.25, t: '2.35*', rec: 'moderation', note: 'Main coefficient shifts sign once interaction terms are present (p < .01).' },
+        { id: 'white', label: 'White (n.s.)', b: -0.09, t: '-0.91', rec: 'moderation', note: 'Main-effect coefficient for White in Model 3 (non-significant).' },
+        { id: 'g-pbc', label: 'Gender x Control (n.s.)', b: -0.03, t: '-0.19', rec: 'moderation', note: 'Gender × Perceived Beh Control interaction in Model 3 (non-significant).' }
+      ]
+    }
+  };
+
+  const subscales = [
+    { id: 'att', label: 'Attitudes', total: 5.27, female: 5.50, male: 5.00, pWhite: 5.37, pColor: 5.25, rec: 'overall-scores', note: 'Highest overall score (5.27). Note printed Table 1 race columns reverse the prose direction.' },
+    { id: 'pbc', label: 'Behavioral control', total: 5.05, female: 5.17, male: 4.90, pWhite: 5.16, pColor: 5.03, rec: 'overall-scores', note: 'Belief in capability to influence fairness (5.05 total; 5.17 female vs. 4.90 male).' },
+    { id: 'int', label: 'Intentions', total: 4.84, female: 5.01, male: 4.63, pWhite: 4.95, pColor: 4.81, rec: 'intention-gap', note: 'Stated future intent (4.84 total). High intent contrasts with rare campus protest.' },
+    { id: 'norm', label: 'Subjective norms', total: 4.66, female: 4.73, male: 4.57, pWhite: 4.68, pColor: 4.66, rec: 'moderation', note: 'Lowest of the 4 scales (4.66). Race difference was non-significant (p = .52).' }
+  ];
+
+  let view = 'reg';
+  let currentModel = 'm3';
+  let currentSub = 'gender';
+  let selectedTerm = 'g-att';
+  let selectedScale = 'att';
+  let active = 'tpb-regression';
+  let pinned = '';
+  const evidenceRows = [];
+  const topicLabels = {
+    'overall-scores': 'Baseline scores',
+    'tpb-regression': 'TPB prediction',
+    moderation: 'Race and gender',
+    'intention-gap': 'Action limits',
+    discrepancies: 'Table check'
+  };
+
+  function elSvg(tag, attrs, text) {
+    const node = document.createElementNS('http://www.w3.org/2000/svg', tag);
+    for (const [k, v] of Object.entries(attrs)) node.setAttribute(k, String(v));
+    if (text !== undefined) node.textContent = text;
+    return node;
+  }
+
+  function renderRegChart() {
+    const m = models[currentModel];
+    const svg = get('reg-svg');
+    svg.replaceChildren(get('reg-svg-title'), get('reg-svg-desc'));
+    const xMin = -0.9, xMax = 0.7, xLeft = 180, xRight = 510, yStart = 28, rowH = 38;
+    const svgHeight = yStart + m.rows.length * rowH + 26;
+    svg.setAttribute('viewBox', `0 0 680 ${svgHeight}`);
+    const xScale = v => xLeft + ((v - xMin) / (xMax - xMin)) * (xRight - xLeft);
+    const xZero = xScale(0);
+
+    [-0.8, -0.4, 0, 0.4, 0.6].forEach(t => {
+      const x = xScale(t);
+      svg.append(elSvg('line', { x1: x, y1: 16, x2: x, y2: yStart + m.rows.length * rowH - 6, stroke: t === 0 ? '#202925' : '#e1e3d9', 'stroke-width': t === 0 ? 1.5 : 1 }));
+      svg.append(elSvg('text', { x, y: yStart + m.rows.length * rowH + 10, 'text-anchor': 'middle', fill: '#4b5650', 'font-size': 11.5 }, t.toFixed(1)));
+    });
+
+    m.rows.forEach((r, idx) => {
+      const y = yStart + idx * rowH + 14;
+      const isSel = r.id === selectedTerm;
+      if (isSel) svg.append(elSvg('rect', { x: 4, y: y - 16, width: 672, height: 32, rx: 4, fill: '#eeebe1' }));
+      svg.append(elSvg('text', { x: xLeft - 10, y: y + 4, 'text-anchor': 'end', fill: isSel ? '#285649' : '#202925', 'font-weight': isSel ? '700' : '500', 'font-size': 12.5 }, r.label));
+      const xVal = xScale(r.b);
+      const color = r.b >= 0 ? '#285649' : '#8c2f1b';
+      svg.append(elSvg('line', { x1: xZero, y1: y, x2: xVal, y2: y, stroke: color, 'stroke-width': 3 }));
+      if (r.b >= 0) {
+        svg.append(elSvg('circle', { cx: xVal, cy: y, r: 5.5, fill: color, stroke: '#fffdf6', 'stroke-width': 1.4 }));
+      } else {
+        svg.append(elSvg('rect', { x: xVal - 5, y: y - 5, width: 10, height: 10, fill: color, stroke: '#fffdf6', 'stroke-width': 1.4 }));
+      }
+      const sign = r.b > 0 ? '+' : '';
+      svg.append(elSvg('text', { x: xRight + 16, y: y + 4, 'text-anchor': 'start', fill: '#202925', 'font-size': 11.5, 'font-weight': isSel ? '700' : '600' }, `${sign}${r.b.toFixed(2)} (t=${r.t})`));
+    });
+
+    const pills = get('reg-pills');
+    pills.replaceChildren(...m.rows.map(r => {
+      const b = document.createElement('button');
+      b.type = 'button';
+      b.setAttribute('aria-pressed', String(r.id === selectedTerm));
+      b.textContent = r.label;
+      b.addEventListener('click', () => {
+        selectedTerm = r.id;
+        active = r.rec;
+        renderRegChart();
+        updateInspector(r.label, `B = ${r.b.toFixed(2)}, t = ${r.t}. ${r.note}`);
+      });
+      return b;
+    }));
+    get('reg-chart-note').textContent = m.title;
+  }
+
+  function renderSubChart() {
+    const svg = get('sub-svg');
+    svg.replaceChildren(get('sub-svg-title'), get('sub-svg-desc'));
+    const xLeft = 175, xRight = 605, yStart = 28, rowH = 44;
+    const xScale = v => xLeft + ((v - 1) / 5) * (xRight - xLeft);
+
+    for (let t = 1; t <= 6; t++) {
+      const x = xScale(t);
+      svg.append(elSvg('line', { x1: x, y1: 14, x2: x, y2: yStart + subscales.length * rowH - 8, stroke: t === 1 ? '#202925' : '#e1e3d9', 'stroke-width': t === 1 ? 1.4 : 1 }));
+      svg.append(elSvg('text', { x, y: yStart + subscales.length * rowH + 10, 'text-anchor': 'middle', fill: '#4b5650', 'font-size': 12 }, t + '.0'));
+    }
+
+    get('sub-legend').innerHTML = currentSub === 'gender'
+      ? '<li><span class="swatch pos" aria-hidden="true"></span>Female athletes (n = 1,152, circle)</li><li><span class="swatch alt" aria-hidden="true"></span>Male athletes (n = 938, diamond)</li>'
+      : '<li><span class="swatch pos" aria-hidden="true"></span>Printed under White column (n = 1,537, circle)</li><li><span class="swatch alt" aria-hidden="true"></span>Printed under Athletes of color column (n = 450, diamond; see discrepancy flag)</li>';
+
+    subscales.forEach((s, idx) => {
+      const y = yStart + idx * rowH + 16;
+      const isSel = s.id === selectedScale;
+      if (isSel) svg.append(elSvg('rect', { x: 4, y: y - 16, width: 632, height: 34, rx: 4, fill: '#eeebe1' }));
+      svg.append(elSvg('text', { x: xLeft - 10, y: y + 4, 'text-anchor': 'end', fill: isSel ? '#285649' : '#202925', 'font-weight': isSel ? '700' : '500', 'font-size': 13 }, s.label));
+      const v1 = currentSub === 'gender' ? s.female : s.pWhite;
+      const v2 = currentSub === 'gender' ? s.male : s.pColor;
+      const x1 = xScale(v1), x2 = xScale(v2);
+      svg.append(elSvg('line', { x1: Math.min(x1, x2), y1: y, x2: Math.max(x1, x2), y2: y, stroke: '#7e8e81', 'stroke-width': 2 }));
+      svg.append(elSvg('polygon', { points: `${x2},${y - 7} ${x2 + 7},${y} ${x2},${y + 7} ${x2 - 7},${y}`, fill: '#1d5b79', stroke: '#fffdf6', 'stroke-width': 1.4 }));
+      svg.append(elSvg('circle', { cx: x1, cy: y, r: 6, fill: '#285649', stroke: '#fffdf6', 'stroke-width': 1.4 }));
+      svg.append(elSvg('text', { x: Math.max(x1, x2) + 11, y: y + 4, fill: '#202925', 'font-size': 11.5, 'font-weight': '600' }, `${v1.toFixed(2)} vs. ${v2.toFixed(2)}`));
+    });
+
+    const pills = get('sub-pills');
+    pills.replaceChildren(...subscales.map(s => {
+      const b = document.createElement('button');
+      b.type = 'button';
+      b.setAttribute('aria-pressed', String(s.id === selectedScale));
+      b.textContent = s.label;
+      b.addEventListener('click', () => {
+        selectedScale = s.id;
+        active = currentSub === 'race' ? 'discrepancies' : s.rec;
+        renderSubChart();
+        updateInspector(s.label, s.note);
+      });
+      return b;
+    }));
+    get('sub-chart-note').textContent = currentSub === 'gender'
+      ? 'Female athletes scored higher than male athletes on all four subscales (p < .01).'
+      : 'Printed Table 1 numbers shown verbatim; weighted means and Results prose indicate the two columns were reversed in the manuscript.';
+  }
+
+  function appendFinding(id, prefix) {
+    const article = byId.get(id).cloneNode(true);
+    article.removeAttribute('id');
+    const btn = article.querySelector('.from-record');
+    if (btn) btn.remove();
+    if (prefix) {
+      const p = document.createElement('p');
+      p.className = 'pin-label';
+      p.textContent = prefix;
+      article.prepend(p);
+    }
+    results.append(article);
+  }
+
+  function updateInspector(headText = '', noteText = '') {
+    if (headText) {
+      callout.hidden = false;
+      callout.innerHTML = `<p style="margin:0 0 .35rem;"><strong>${headText}</strong></p><p style="margin:0;font-size:.91rem;color:var(--muted);">${noteText}</p>`;
+    } else {
+      callout.hidden = true;
+    }
+    results.replaceChildren();
+    const compare = pinned && pinned !== active;
+    appendFinding(active, compare ? 'Selected finding' : '');
+    if (compare) appendFinding(pinned, 'Pinned finding');
+    const label = byId.get(active).dataset.label;
+    status.textContent = compare
+      ? `${label} compared with ${byId.get(pinned).dataset.label}.`
+      : pinned ? `${label} pinned. Select another item to compare.` : `${label} selected.`;
+    pin.textContent = pinned === active ? 'Unpin this finding' : 'Pin this finding';
+    clear.hidden = !compare;
+    get('open-comparison').hidden = !compare;
+  }
+
+  function setView(nextView) {
+    view = nextView;
+    for (const b of tabButtons) {
+      const sel = b.dataset.view === view;
+      b.setAttribute('aria-selected', String(sel));
+      b.tabIndex = sel ? 0 : -1;
+      get(b.getAttribute('aria-controls')).hidden = !sel;
+    }
+    if (view === 'reg') renderRegChart();
+    if (view === 'sub') renderSubChart();
+  }
+
+  function createIndex() {
+    for (const record of records) {
+      const row = get('finding-index').insertRow();
+      const head = document.createElement('th');
+      head.scope = 'row';
+      const btn = document.createElement('button');
+      btn.type = 'button';
+      btn.className = 'index-link';
+      btn.textContent = record.dataset.label;
+      btn.addEventListener('click', () => {
+        active = record.id;
+        updateInspector();
+        get('evidence-heading').focus();
+      });
+      const excerpt = record.querySelector('.finding-lede').cloneNode(true);
+      excerpt.className = 'index-excerpt';
+      head.append(btn, excerpt);
+      row.append(head);
+      const topic = topicLabels[record.id] || 'Finding';
+      row.insertCell().textContent = topic;
+      row.insertCell().append(record.querySelector('.locator').cloneNode(true));
+      evidenceRows.push({ row, text: (record.dataset.label + ' ' + topic + ' ' + record.textContent).toLowerCase() });
+    }
+    filterIndex();
+  }
+
+  function filterIndex() {
+    const terms = get('finding-search').value.trim().toLowerCase().split(/\s+/).filter(Boolean);
+    let matches = 0;
+    for (const { row, text } of evidenceRows) {
+      const ok = terms.every(t => text.includes(t));
+      row.hidden = !ok;
+      if (ok) matches += 1;
+    }
+    get('match-count').textContent = matches ? `${matches} ${matches === 1 ? 'finding' : 'findings'}` : 'No findings match your search.';
+  }
+
+  function openExplore(id) {
+    active = id;
+    if (id === 'overall-scores' || id === 'discrepancies') {
+      currentSub = id === 'discrepancies' ? 'race' : 'gender';
+      for (const b of subButtons) b.setAttribute('aria-pressed', String(b.dataset.sub === currentSub));
+      setView('sub');
+    } else {
+      setView('reg');
+    }
+    read.hidden = true;
+    explore.hidden = false;
+    skip.setAttribute('href', '#explore-title');
+    updateInspector();
+    get('explore-title').focus({ preventScroll: true });
+    get('explore-title').scrollIntoView({ block: 'start' });
+  }
+
+  for (const [i, b] of tabButtons.entries()) {
+    b.addEventListener('click', () => setView(b.dataset.view));
+    b.addEventListener('keydown', e => {
+      const map = { ArrowRight: i + 1, ArrowLeft: i - 1, Home: 0, End: tabButtons.length - 1 };
+      if (!Object.hasOwn(map, e.key)) return;
+      e.preventDefault();
+      const target = tabButtons[(map[e.key] + tabButtons.length) % tabButtons.length];
+      target.click();
+      target.focus();
+    });
+  }
+
+  for (const b of modelButtons) {
+    b.addEventListener('click', () => {
+      currentModel = b.dataset.model;
+      selectedTerm = models[currentModel].rows[0].id;
+      for (const x of modelButtons) x.setAttribute('aria-pressed', String(x === b));
+      renderRegChart();
+    });
+  }
+
+  for (const b of subButtons) {
+    b.addEventListener('click', () => {
+      currentSub = b.dataset.sub;
+      for (const x of subButtons) x.setAttribute('aria-pressed', String(x === b));
+      renderSubChart();
+    });
+  }
+
+  get('finding-search').addEventListener('input', filterIndex);
+  pin.addEventListener('click', () => { pinned = pinned === active ? '' : active; updateInspector(); });
+  clear.addEventListener('click', () => { pinned = ''; updateInspector(); pin.focus(); });
+  get('open-comparison').addEventListener('click', () => {
+    const cards = [...results.querySelectorAll('article')].map(a => a.cloneNode(true));
+    get('comparison-cards').replaceChildren(...cards);
+    get('compare-dialog').showModal();
+  });
+  get('close-comparison').addEventListener('click', () => get('compare-dialog').close());
+  get('read-evidence').addEventListener('click', e => { e.preventDefault(); get('evidence-heading').focus(); });
+  get('back').addEventListener('click', () => {
+    explore.hidden = true;
+    read.hidden = false;
+    skip.setAttribute('href', '#read');
+    byId.get(active).querySelector('h3').focus();
+  });
+  start.addEventListener('click', () => openExplore('tpb-regression'));
+  for (const record of records) {
+    const btn = record.querySelector('.from-record');
+    btn.addEventListener('click', () => openExplore(record.id));
+    btn.hidden = false;
+  }
+  createIndex();
+  renderRegChart();
+  start.hidden = false;
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Interactive visual explainers for research on sport, activism, forced migration, identity, and society.">
+  <title>Research Visualizations</title>
+  <style>
+    :root { color-scheme: light; --ink: #192b35; --muted: #52636b; --line: #d9e1e3; --paper: #f5f7f5; --card: #fff; --accent: #1d6259; }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: var(--paper); color: var(--ink); font: 16px/1.6 system-ui, -apple-system, "Segoe UI", sans-serif; }
+    main { width: min(900px, calc(100% - 2rem)); margin: 0 auto; padding: 4rem 0; }
+    .skip { position: absolute; left: .75rem; top: .75rem; transform: translateY(-200%); background: var(--card); color: var(--accent); padding: .5rem .9rem; border: 2px solid var(--accent); border-radius: 6px; font-weight: 600; text-decoration: none; }
+    .skip:focus { transform: none; }
+    .intro { max-width: 680px; margin-bottom: 2rem; }
+    h1 { font-family: Georgia, "Times New Roman", serif; font-size: clamp(2.3rem, 6vw, 4rem); line-height: 1.05; letter-spacing: -.025em; margin: 0 0 1rem; }
+    .intro p { color: var(--muted); font-size: 1.1rem; margin: 0; }
+    h2 { font-size: .85rem; letter-spacing: .1em; text-transform: uppercase; color: var(--muted); margin: 2.5rem 0 1rem; }
+    .collections { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: .9rem; }
+    .list { display: grid; gap: .8rem; }
+    .item { display: block; color: inherit; text-decoration: none; background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 1.2rem 1.35rem; transition: border-color .15s, transform .15s; }
+    .item:hover, .item:focus-visible { border-color: var(--accent); transform: translateY(-2px); outline: 3px solid var(--accent); outline-offset: 2px; }
+    .item strong { display: block; font-family: Georgia, "Times New Roman", serif; font-size: 1.25rem; line-height: 1.3; }
+    .item .meta { display: block; color: var(--accent); font-size: .9rem; font-weight: 600; margin-top: .3rem; }
+    .item span.desc { display: block; color: var(--muted); margin-top: .45rem; }
+    footer { border-top: 1px solid var(--line); margin-top: 3rem; padding-top: 1rem; color: var(--muted); font-size: .9rem; }
+    @media (prefers-reduced-motion: reduce) { *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; } }
+  </style>
+</head>
+<body>
+  <a class="skip" href="#collections-heading">Skip to collections</a>
+  <main>
+    <header class="intro">
+      <h1>Research, made easier to explore.</h1>
+      <p>A collection of interactive visual explainers about sport, activism, forced migration, identity, and society. Choose a researcher's collection or jump straight into any study.</p>
+    </header>
+    <section aria-labelledby="collections-heading">
+      <h2 id="collections-heading">Collections by researcher</h2>
+      <nav class="collections" aria-label="Collections by researcher">
+        <a class="item" href="yannick.html">
+          <strong>Yannick Kluch</strong>
+          <span class="meta">6 research explainers</span>
+          <span class="desc">Athlete activism, racial justice and whiteness, campus support, arts-based reflexivity, and gender in advertising.</span>
+        </a>
+        <a class="item" href="alessio.html">
+          <strong>Alessio Norrito</strong>
+          <span class="meta">5 research explainers</span>
+          <span class="desc">Football and forced migration, refugee site sport delivery, sport for development in China, and football shirt materiality.</span>
+        </a>
+      </nav>
+    </section>
+    <section aria-labelledby="yannick-heading">
+      <h2 id="yannick-heading">Yannick Kluch papers</h2>
+      <nav class="list" aria-label="Yannick Kluch research explainers">
+        <a class="item" href="outputs/arts-based-reflexivity/index.html"><strong>Arts-based reflexivity</strong><span class="desc">How classroom arts-based research exercises can help graduate students practice reflexivity.</span></a>
+        <a class="item" href="outputs/collegiate-activism-support/index.html"><strong>Collegiate athletes and activism support</strong><span class="desc">Who participates in activism, which issues count as social justice causes, and whose support athletes feel.</span></a>
+        <a class="item" href="outputs/high-school-activism/index.html"><strong>High school athlete activism</strong><span class="desc">Motivations and the school, sport, family, and community structures around athlete activism.</span></a>
+        <a class="item" href="outputs/old-spice-masculinity/index.html"><strong>Masculinity in Old Spice campaigns</strong><span class="desc">How advertising constructs masculinity and the male body.</span></a>
+        <a class="item" href="outputs/social-justice-tpb/index.html"><strong>Student-athletes and social justice activism</strong><span class="desc">Student-athlete perspectives on taking action for social justice.</span></a>
+        <a class="item" href="outputs/white-athlete-whiteness/index.html"><strong>Racial justice activism and whiteness</strong><span class="desc">How white collegiate athlete activists discuss race, privilege, empathy, and accountability.</span></a>
+      </nav>
+    </section>
+    <section aria-labelledby="alessio-heading">
+      <h2 id="alessio-heading">Alessio Norrito papers</h2>
+      <nav class="list" aria-label="Alessio Norrito research explainers">
+        <a class="item" href="outputs_allesio/Between%20hope%20and%20cruel%20optimism%20-%20The%20dangers%20and%20possibilities%20of%20football%20in%20fostering%20hope%20for%20male%20refugees.html"><strong>Between hope and cruel optimism?</strong><span class="desc">When football gives people who have fled home something to hope for, and when the professional dream puts them at risk.</span></a>
+        <a class="item" href="outputs_allesio/Deconstructing%20sport%20for%20development%20and%20peace%20in%20China%20through%20assemblage%20theory.html"><strong>Sport for development and peace in China</strong><span class="desc">What happens when village sport, digital platforms, and global brands all shape what sport is meant to do.</span></a>
+        <a class="item" href="outputs_allesio/Organised%20sport%20in%20Niamey%E2%80%99s%20refugee%20sites%20-%20a%20multilevel%20analysis%20of%20changes%20between%202019%20and%202022.html"><strong>Organised sport in Niamey’s refugee sites</strong><span class="desc">How sport sessions could look familiar when the conditions for running them kept changing.</span></a>
+        <a class="item" href="outputs_allesio/The%20global%20life%20of%20the%20football%20shirt%20-%20A%20critical%20agenda.html"><strong>The global life of the football shirt</strong><span class="desc">How a football shirt gains different kinds of value as it moves between people.</span></a>
+        <a class="item" href="outputs_allesio/Understanding%20cross-cultural%20interactions%20and%20diversity%20in%20professional%20sports%20organizations%20-%20the%20case%20of%20football%20and%20forced%20migration%20in%20Germany%20and%20Italy.html"><strong>Football and forced migration in Germany and Italy</strong><span class="desc">What opens doors for players who have experienced forced migration, and what can keep those doors closed.</span></a>
+      </nav>
+    </section>
+    <footer>Each explainer presents a research paper in an accessible format and includes citations to the underlying source.</footer>
+  </main>
+</body>
+</html>
