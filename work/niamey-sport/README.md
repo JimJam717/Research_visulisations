@@ -4,9 +4,9 @@
 
 Enrico Michelini and Alessio Norrito, *Organised sport in Niamey’s refugee sites: a multilevel analysis of changes between 2019 and 2022*, *International Journal of Sport Policy and Politics* 18(1), 17–37 (2026, first published online in 2025). [DOI 10.1080/19406940.2025.2529202](https://doi.org/10.1080/19406940.2025.2529202)
 
-- **Source version** · [Supplied published issue PDF](<../../papers/inbox/Alessio/Organised sport in Niamey s refugee sites  a multilevel analysis of changes between 2019 and 2022.pdf#page=1>). The PDF viewer counts the cover as page 1. In the pages checked here, printed p. 22 is viewer p. 7 and printed p. 23 is viewer p. 8. SHA-256 `26090DD1929DC9EF6008119788433B72E34E750B5D7D5CD756930BAB164BF708`.
+- **Source version** · [Supplied published issue PDF](<../../papers/inbox/Alessio/Organised sport in Niamey s refugee sites  a multilevel analysis of changes between 2019 and 2022.pdf#page=1>). 22 PDF pages. The PDF viewer counts the cover as page 1. In the pages checked here, printed p. 22 is viewer p. 7 and printed p. 23 is viewer p. 8. SHA-256 `26090DD1929DC9EF6008119788433B72E34E750B5D7D5CD756930BAB164BF708`.
 - **Deliverable** · [Existing Read and Explore explainer](<../../outputs_allesio/Organised sport in Niamey’s refugee sites - a multilevel analysis of changes between 2019 and 2022.html#question>).
-- **Evidence** · [Claims checked for the pilot](evidence.md). The [older pilot audit](../../pilots/niamey-sport/audit.md) uses a repository copy with different pagination. The [working JSON](../../.explainer-work/niamey.json) supplied candidate claims and locators for checking against the issue PDF.
+- **Evidence** · [Claims checked for the pilot](evidence.md). The [older pilot audit](../../pilots/niamey-sport/audit.md) uses a repository copy with different pagination. The local scratch file `.explainer-work/niamey.json` supplied candidate claims and locators for checking against the issue PDF. See the [scoped review](check.md) for the current artifacts.
 
 ## Reader task and decisions
 

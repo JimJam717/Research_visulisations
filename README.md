@@ -14,6 +14,13 @@ When GitHub Pages is enabled, open the project site (`index.html`) or share a re
 
 Open `index.html`, `yannick.html`, or `alessio.html` via a local static file server (recommended so browser navigation and relative PDF links match GitHub Pages). No build step is required.
 
+## Paper review
+
+1. Find the paper in the [paper index](work/_index.md), or copy the [blank README and evidence record](_templates/paper-record/) into `work/<paper-id>/`. Add the source link, the PDF's SHA-256 and viewer page count, and the evidence for the reader's task. Replace `Pending.` with the deliverable link when the file exists. Use `Get-FileHash -Algorithm SHA256 -LiteralPath 'path/to/source.pdf'` on PowerShell.
+2. Run `python -I _tools/check_project.py --write-index` after registering or updating a paper, then run `python -I _tools/check_project.py` for the static check. It checks local links in the site and current paper records, exact path capitalization, static HTML IDs and targets, registered source hashes, and PDF page references against recorded lengths where available. The index also lists existing explainers awaiting records. Historical pilot notes are outside this check.
+3. Compare the final Read and Explore content directly with the registered PDF. Record which findings, values, attributions, caveats and citations you checked, and perform the applicable tasks in the [accessibility acceptance grid](skill/references/accessibility.md). Use the [review template](_templates/check.md) when you have results. Keep factual, static and accessibility outcomes separate, with any limited coverage or untested items explicit.
+4. Run `python -I _tools/check_project.py --fingerprints PAPER_ID` to fill in the review fingerprints when recording a review. The checker flags a changed PDF, deliverable or evidence record so the affected review can be repeated. HTML and Markdown hashes use normalized line endings. After adding or updating a review, refresh the index and rerun the static check.
+
 ## Project contents
 
 - `outputs/` contains the six explainers for Yannick Kluch's papers.
