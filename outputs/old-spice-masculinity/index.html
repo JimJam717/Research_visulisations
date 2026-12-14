@@ -126,6 +126,12 @@
     .view-switch button[aria-selected="true"] { border-color: var(--system-highlight); }
     .choice-btn[aria-pressed="true"] { outline: 2px solid var(--system-highlight); outline-offset: 2px; }
   }
+  .method-term { margin: .65rem 0; padding: .35rem .85rem; background: var(--surface-quiet); border: 0; border-radius: 6px; }
+  .method-term summary { min-height: 2.75rem; padding-block: .55rem; }
+  .method-shortcuts { display: flex; flex-wrap: wrap; align-items: center; gap: .65rem; margin-bottom: 1rem; color: var(--muted); }
+  .method-shortcuts button { max-width: 100%; overflow-wrap: anywhere; }
+  #method-help { width: min(36rem, calc(100% - 2rem)); max-height: calc(100% - 2rem); padding: clamp(1rem, 4vw, 2rem); color: var(--ink); background: var(--surface); border: 1px solid var(--line); border-top: 4px solid var(--accent); border-radius: 8px; }
+  #method-help::backdrop { background: var(--scrim); }
 </style>
 </head>
 <body>
@@ -281,6 +287,23 @@
         <section class="method" aria-labelledby="method">
           <h2 id="method">How the thesis worked</h2>
           <p>Kluch conducted a qualitative textual analysis of two Old Spice television and digital advertising campaigns (Smell Like a Man, Man from 2010 and Smell is Power from 2012), interpreting dialogue, visuals, voice, body staging, and award credits through feminist media theory, Connell's hegemonic masculinity, Mulvey's male gaze, Butler's gender performativity, and Black cultural studies.</p>
+          <h3>Research terms in plain language</h3>
+          <details class="method-term">
+            <summary>Textual analysis</summary>
+            <div>
+              <p><strong>What it means.</strong> A researcher reads an ad closely, treating images, gestures and voices as clues to meaning alongside the spoken words.</p>
+              <p><strong>Why it fits this study.</strong> Kluch wanted to compare how two campaigns presented an ideal man. Looking at how the actors move and speak helps explain how the ads convey that ideal. It leaves open how viewers understood it.</p>
+              <p class="locator"><a href="../../papers/inbox/Yannick/MA-THESIS_YKLUCH_2014.pdf#page=16">Chapter Outline, p. 9 (PDF p. 16)</a></p>
+            </div>
+          </details>
+          <details class="method-term">
+            <summary>Hegemonic masculinity</summary>
+            <div>
+              <p><strong>What it means.</strong> This term describes a model of manhood that a society treats as superior and that helps sustain unequal power. An ideal can hold that status even if few men live up to it.</p>
+              <p><strong>Why it fits this study.</strong> Kluch used this idea to ask what kind of man each campaign holds up for admiration and how two different styles of advertising can promote a similar ideal.</p>
+              <p class="locator"><a href="../../papers/inbox/Yannick/MA-THESIS_YKLUCH_2014.pdf#page=15">Introduction, pp. 8–9 (PDF pp. 15–16)</a></p>
+            </div>
+          </details>
           <p><strong>How far the findings reach.</strong> Textual analysis establishes what codes, binaries, and stereotypes appear inside the commercials and trade press. It cannot measure how diverse audiences actually responded or whether the ads changed men's body anxiety.</p>
           <p class="locator"><span>Abstract, Introduction, and Conclusion, PDF pp. 3 and 8 to 61.</span> <a class="pdf-action" href="../../papers/inbox/Yannick/MA-THESIS_YKLUCH_2014.pdf#page=8" aria-label="Open PDF at Introduction, printed p. 1 (PDF p. 8)">Open PDF</a></p>
         </section>
@@ -568,5 +591,6 @@
   start.hidden = false;
 })();
 </script>
+<script src="../method-help.js"></script>
 </body>
 </html>

@@ -126,6 +126,12 @@
     .view-switch button[aria-selected="true"] { border-color: var(--system-highlight); }
     .choice-btn[aria-pressed="true"] { outline: 2px solid var(--system-highlight); outline-offset: 2px; }
   }
+  .method-term { margin: .65rem 0; padding: .35rem .85rem; background: var(--surface-quiet); border: 0; border-radius: 6px; }
+  .method-term summary { min-height: 2.75rem; padding-block: .55rem; }
+  .method-shortcuts { display: flex; flex-wrap: wrap; align-items: center; gap: .65rem; margin-bottom: 1rem; color: var(--muted); }
+  .method-shortcuts button { max-width: 100%; overflow-wrap: anywhere; }
+  #method-help { width: min(36rem, calc(100% - 2rem)); max-height: calc(100% - 2rem); padding: clamp(1rem, 4vw, 2rem); color: var(--ink); background: var(--surface); border: 1px solid var(--line); border-top: 4px solid var(--accent); border-radius: 8px; }
+  #method-help::backdrop { background: var(--scrim); }
 </style>
 </head>
 <body>
@@ -268,6 +274,23 @@
         <section class="method" aria-labelledby="method">
           <h2 id="method">How the study worked</h2>
           <p>The instructor (Sandra L. Faulkner) and four doctoral students in qualitative media and communication courses at Bowling Green State University (Spring 2014 and Summer 2015) compiled course journals, visual reflexivity models, physical and blog collages, Summer 2015 Exquisite Corpse poems, and post-exercise written reflections (Table 1).</p>
+          <h3>Research terms in plain language</h3>
+          <details class="method-term">
+            <summary>Reflexivity</summary>
+            <div>
+              <p><strong>What it means.</strong> Researchers pause to ask how their own experiences, assumptions and position shape the questions they ask and how they interpret what they hear.</p>
+              <p><strong>Why it fits this study.</strong> Journal entries gave students a record of their thinking over time. They could return to their own choices as researchers and consider what they might have overlooked.</p>
+              <p class="locator"><a href="../../papers/inbox/Yannick/pkpadmin,+Journal+manager,+faulkner.pdf#page=3">Reflexivity Journal Exercise, pp. 199–200 (PDF pp. 3–4)</a></p>
+            </div>
+          </details>
+          <details class="method-term">
+            <summary>Arts-based research</summary>
+            <div>
+              <p><strong>What it means.</strong> Students use creative work, such as making a collage, to explore an idea and share their understanding with others.</p>
+              <p><strong>Why it fits this study.</strong> A collage gave students something concrete to discuss. Explaining how they chose and arranged images helped them talk about their role in research. The paper describes the exercise without testing whether it worked better than another teaching method.</p>
+              <p class="locator"><a href="../../papers/inbox/Yannick/pkpadmin,+Journal+manager,+faulkner.pdf#page=5">Collage exercise, pp. 201–202 (PDF pp. 5–6)</a></p>
+            </div>
+          </details>
           <p><strong>How far the findings reach.</strong> As a collaborative pedagogical reflection, the paper illustrates classroom practices and student metaphors from two seminars. It does not evaluate whether these exercises improved published research or worked outside graduate seminars.</p>
           <p class="locator"><span>Introduction, Methods context, and Author Bios, printed pp. 198 to 205 and 210 to 212 (PDF pp. 2 to 9 and 14 to 16).</span> <a class="pdf-action" href="../../papers/inbox/Yannick/pkpadmin,+Journal+manager,+faulkner.pdf#page=2" aria-label="Open PDF at Introduction, printed p. 198 (PDF p. 2)">Open PDF</a></p>
         </section>
@@ -552,5 +575,6 @@
   start.hidden = false;
 })();
 </script>
+<script src="../method-help.js"></script>
 </body>
 </html>

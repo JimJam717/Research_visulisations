@@ -138,6 +138,12 @@
     .view-switch button[aria-selected="true"] { border-color: var(--system-highlight); }
     .seg-group button[aria-pressed="true"], .pill-strip button[aria-pressed="true"] { outline: 2px solid var(--system-highlight); outline-offset: 2px; }
   }
+  .method-term { margin: .65rem 0; padding: .35rem .85rem; background: var(--surface-quiet); border: 0; border-radius: 6px; }
+  .method-term summary { min-height: 2.75rem; padding-block: .55rem; }
+  .method-shortcuts { display: flex; flex-wrap: wrap; align-items: center; gap: .65rem; margin-bottom: 1rem; color: var(--muted); }
+  .method-shortcuts button { max-width: 100%; overflow-wrap: anywhere; }
+  #method-help { width: min(36rem, calc(100% - 2rem)); max-height: calc(100% - 2rem); padding: clamp(1rem, 4vw, 2rem); color: var(--ink); background: var(--surface); border: 1px solid var(--line); border-top: 4px solid var(--accent); border-radius: 8px; }
+  #method-help::backdrop { background: var(--scrim); }
 </style>
 </head>
 <body>
@@ -277,7 +283,24 @@
 
         <section class="method" aria-labelledby="method">
           <h2 id="method">How the study worked</h2>
-          <p>The authors analyzed pre-programming survey responses from 2,092 NCAA student-athletes across 21 institutions (Divisions I, II, and III) using the 24-item Social Justice Scale grounded in Ajzen's Theory of Planned Behavior. After verifying that Black, Hispanic, and multiracial athletes did not differ significantly on the four scales (preliminary MANOVA p = .67), they ran a 2 x 2 MANOVA (gender by race) and a three-step hierarchical linear regression predicting behavioral intentions.</p>
+          <p>The authors analyzed pre-programming survey responses from 2,092 NCAA student-athletes across 21 institutions (Divisions I, II, and III) using the 24-item Social Justice Scale grounded in Ajzen's Theory of Planned Behavior. A preliminary MANOVA found no statistically significant difference across the four scores for Black, Hispanic and multiracial athletes (p = .67). The authors grouped these athletes together for the main comparisons. The test cannot establish that their experiences were identical. The team then compared scores by gender and race using MANOVA and examined intentions using hierarchical regression.</p>
+          <h3>Research terms in plain language</h3>
+          <details class="method-term">
+            <summary>MANOVA</summary>
+            <div>
+              <p><strong>What it means.</strong> Multivariate analysis of variance (MANOVA) tests whether groups differ in their average scores across several measures taken together.</p>
+              <p><strong>Why it fits this study.</strong> The researchers wanted to compare four scores by gender and racial group together. These covered attitudes, what athletes thought others expected, how much control they felt they had, and their intention to act. The overall test could flag a difference in that pattern. Follow-up tests on one score at a time (ANOVAs) helped locate it.</p>
+              <p class="locator"><a href="../../papers/inbox/Yannick/To%20Act%20or%20Not%20to%20Act__%20Student-Athlete%20Perceptions%20of%20Social%20Just.pdf#page=6">Statistical Analyses, manuscript p. 5 (PDF p. 6)</a></p>
+            </div>
+          </details>
+          <details class="method-term">
+            <summary>Hierarchical regression</summary>
+            <div>
+              <p><strong>What it means.</strong> Researchers add information in steps and check how much better each step accounts for differences in one outcome.</p>
+              <p><strong>Why it fits this study.</strong> The team first used gender and race to estimate intentions. Adding three beliefs showed how much more those beliefs explained. The last step checked whether the links between beliefs and intentions varied across groups. The survey measured plans, so it cannot tell us who acted.</p>
+              <p class="locator"><a href="../../papers/inbox/Yannick/To%20Act%20or%20Not%20to%20Act__%20Student-Athlete%20Perceptions%20of%20Social%20Just.pdf#page=6">Statistical Analyses, manuscript p. 5 (PDF p. 6)</a></p>
+            </div>
+          </details>
           <p><strong>How far the findings reach.</strong> The study captures cross-sectional intentions inside athletics departments already open to social-justice programming, relies mostly on White respondents (73.4%), and measures general intentions rather than observed action.</p>
           <p class="locator"><span>Methods, MS pp. 4 to 5 (PDF pp. 5 to 6).</span> <a class="pdf-action" href="../../papers/inbox/Yannick/To%20Act%20or%20Not%20to%20Act__%20Student-Athlete%20Perceptions%20of%20Social%20Just.pdf#page=5" aria-label="Open PDF at Methods, manuscript p. 4 (PDF p. 5)">Open PDF</a></p>
         </section>
@@ -723,5 +746,6 @@
   start.hidden = false;
 })();
 </script>
+<script src="../method-help.js"></script>
 </body>
 </html>
