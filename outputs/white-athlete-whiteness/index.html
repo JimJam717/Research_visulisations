@@ -171,6 +171,12 @@
     #network-lines path { stroke: var(--system-text); }
     .network-node[aria-pressed="true"], .matrix-cell-btn[aria-pressed="true"] { outline: 2px solid var(--system-highlight); }
   }
+  .method-term { margin: .65rem 0; padding: .35rem .85rem; background: var(--surface-quiet); border: 0; border-radius: 6px; }
+  .method-term summary { min-height: 2.75rem; padding-block: .55rem; }
+  .method-shortcuts { display: flex; flex-wrap: wrap; align-items: center; gap: .65rem; margin-bottom: 1rem; color: var(--muted); }
+  .method-shortcuts button { max-width: 100%; overflow-wrap: anywhere; }
+  #method-help { width: min(36rem, calc(100% - 2rem)); max-height: calc(100% - 2rem); padding: clamp(1rem, 4vw, 2rem); color: var(--ink); background: var(--surface); border: 1px solid var(--line); border-top: 4px solid var(--accent); border-radius: 8px; }
+  #method-help::backdrop { background: var(--scrim); }
 </style>
 </head>
 <body>
@@ -315,7 +321,24 @@
 
         <section class="method" aria-labelledby="method">
           <h2 id="method">How the study worked</h2>
-          <p>A six-author team (four white scholars and two Black scholars, meeting biweekly for reflexivity) conducted semi-structured Zoom interviews (43 to 93 minutes, averaging 63 minutes) with 12 white NCAA athlete activists (Division I, II, or III eligible; seven identified in Results as Division I, four as Division III, and one with division unstated). Using Interpretative Phenomenological Analysis, they first coded transcripts inductively and then re-coded them deductively through Critical Whiteness Studies.</p>
+          <p>A six-author team (four white scholars and two Black scholars, meeting biweekly for reflexivity) conducted semi-structured Zoom interviews (43 to 93 minutes, averaging 63 minutes) with 12 white NCAA athlete activists (Division I, II, or III eligible; seven identified in Results as Division I, four as Division III, and one with division unstated). Using interpretive phenomenological analysis, they first coded transcripts inductively and then re-coded them deductively through Critical Whiteness Studies.</p>
+          <h3>Research terms in plain language</h3>
+          <details class="method-term">
+            <summary>Interpretive phenomenological analysis</summary>
+            <div>
+              <p><strong>What it means.</strong> Researchers study how people make sense of their own experiences. They then interpret those accounts in the social setting where they arose.</p>
+              <p><strong>Why it fits this study.</strong> The team wanted to understand how white athletes saw race and racism in their decisions to take part in activism. Interviews give access to that perspective. Teammates might describe those same events differently.</p>
+              <p class="locator"><a href="../../papers/inbox/Yannick/Once%20You%20See%20It%20You%20Can_t%20Unsee%20It__%20Racial%20Justice%20Activism%20and.pdf#page=13">Methodology, manuscript p. 11 (PDF p. 13)</a></p>
+            </div>
+          </details>
+          <details class="method-term">
+            <summary>Inductive and deductive coding</summary>
+            <div>
+              <p><strong>What it means.</strong> Coding means labeling passages to find connections. In an inductive reading, the labels grow out of the interviews. In a deductive reading, a specific idea guides what the team looks for.</p>
+              <p><strong>Why it fits this study.</strong> The team first grouped what athletes said into themes. After peer review, they revisited those passages with a question from critical whiteness studies. How might these accounts challenge racial power or help keep it in place?</p>
+              <p class="locator"><a href="../../papers/inbox/Yannick/Once%20You%20See%20It%20You%20Can_t%20Unsee%20It__%20Racial%20Justice%20Activism%20and.pdf#page=17">Data analysis, manuscript pp. 15–16 (PDF pp. 17–18)</a></p>
+            </div>
+          </details>
           <p><strong>How far the findings reach.</strong> The analysis illuminates how 12 self-identified white activist athletes (recruited in part following an October 2020 webinar and reflecting on 2020 events) reasoned about race and privilege. It cannot measure behavioral impact on campuses or speak for Black teammates' experiences.</p>
           <p class="locator"><span>Methodology and Conclusion, MS pp. 11 to 19 and 31 to 32 (PDF pp. 13 to 21 and 33 to 34).</span> <a class="pdf-action" href="../../papers/inbox/Yannick/Once%20You%20See%20It%20You%20Can_t%20Unsee%20It__%20Racial%20Justice%20Activism%20and.pdf#page=14" aria-label="Open PDF at Participants and Footnote 1, MS p. 12 (PDF p. 14)">Open PDF</a></p>
         </section>
@@ -837,5 +860,6 @@
   arrange(); createMatrix(); createIndex(); start.hidden = false;
 })();
 </script>
+<script src="../method-help.js"></script>
 </body>
 </html>

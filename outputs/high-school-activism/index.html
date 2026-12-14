@@ -175,6 +175,12 @@
     #network-lines path { stroke: var(--system-text); }
     .network-node[aria-pressed="true"], .map-node[aria-pressed="true"] { outline: 2px solid var(--system-highlight); }
   }
+  .method-term { margin: .65rem 0; padding: .35rem .85rem; background: var(--surface-quiet); border: 0; border-radius: 6px; }
+  .method-term summary { min-height: 2.75rem; padding-block: .55rem; }
+  .method-shortcuts { display: flex; flex-wrap: wrap; align-items: center; gap: .65rem; margin-bottom: 1rem; color: var(--muted); }
+  .method-shortcuts button { max-width: 100%; overflow-wrap: anywhere; }
+  #method-help { width: min(36rem, calc(100% - 2rem)); max-height: calc(100% - 2rem); padding: clamp(1rem, 4vw, 2rem); color: var(--ink); background: var(--surface); border: 1px solid var(--line); border-top: 4px solid var(--accent); border-radius: 8px; }
+  #method-help::backdrop { background: var(--scrim); }
 </style>
 </head>
 <body>
@@ -344,6 +350,23 @@
         <section class="method" aria-labelledby="method">
           <h2 id="method">How the study worked</h2>
           <p>Grounded in Critical Positive Youth Development (CPYD) and Sociopolitical Development Theory (SPDT), the six-author research team held biweekly reflexivity meetings and conducted 56-minute average Zoom semi-structured interviews with 12 U.S. high school or recent-graduate interscholastic athletes. Transcripts were analyzed through inductive open, axial, and selective coding.</p>
+          <h3>Research terms in plain language</h3>
+          <details class="method-term">
+            <summary>Semi-structured interviews</summary>
+            <div>
+              <p><strong>What it means.</strong> Interviewers use a common set of questions and can ask follow-up questions as the conversation develops.</p>
+              <p><strong>Why it fits this study.</strong> The guide covered motivations, challenges and support. That gave athletes room to describe their own experiences while covering similar topics across interviews.</p>
+              <p class="locator"><a href="../../papers/inbox/Yannick/_Your%20voice%20is%20power!_%20Examining%20Motivations%20and%20Opportunity%20Stru.pdf#page=13">Interview procedure, PDF p. 13</a></p>
+            </div>
+          </details>
+          <details class="method-term">
+            <summary>Inductive coding</summary>
+            <div>
+              <p><strong>What it means.</strong> Researchers label passages in the interviews (open coding), connect related labels (axial coding) and group those connections into broader themes (selective coding).</p>
+              <p><strong>Why it fits this study.</strong> The team wanted a detailed account grounded in what athletes said. For instance, they linked stories about solidarity and room for discussion under school culture. That shows what support looked like in these interviews. It cannot tell us how often schools offer it.</p>
+              <p class="locator"><a href="../../papers/inbox/Yannick/_Your%20voice%20is%20power!_%20Examining%20Motivations%20and%20Opportunity%20Stru.pdf#page=13">Data analysis, PDF p. 13</a></p>
+            </div>
+          </details>
           <p><strong>How far the findings reach.</strong> This interpretive qualitative sample explains the pathways and supports described by 12 already-active youth athletes (7 from the U.S. West). It cannot estimate how common high school athlete activism is nationwide or test the effectiveness of specific school policies.</p>
           <p class="locator"><span>Theoretical framework, Methodology, and Limitations, PDF pp. 7 to 13 and 23.</span> <a class="pdf-action" href="../../papers/inbox/Yannick/_Your%20voice%20is%20power!_%20Examining%20Motivations%20and%20Opportunity%20Stru.pdf#page=8" aria-label="Open PDF at Methodology, PDF p. 8">Open PDF</a></p>
         </section>
@@ -826,5 +849,6 @@
   arrange(); createIndex(); start.hidden = false;
 })();
 </script>
+<script src="../method-help.js"></script>
 </body>
 </html>

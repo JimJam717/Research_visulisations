@@ -144,6 +144,12 @@
     .view-switch button[aria-selected="true"] { border-color: var(--system-highlight); }
     .seg-group button[aria-pressed="true"], .agent-pills button[aria-pressed="true"] { outline: 2px solid var(--system-highlight); outline-offset: 2px; }
   }
+  .method-term { margin: .65rem 0; padding: .35rem .85rem; background: var(--surface-quiet); border: 0; border-radius: 6px; }
+  .method-term summary { min-height: 2.75rem; padding-block: .55rem; }
+  .method-shortcuts { display: flex; flex-wrap: wrap; align-items: center; gap: .65rem; margin-bottom: 1rem; color: var(--muted); }
+  .method-shortcuts button { max-width: 100%; overflow-wrap: anywhere; }
+  #method-help { width: min(36rem, calc(100% - 2rem)); max-height: calc(100% - 2rem); padding: clamp(1rem, 4vw, 2rem); color: var(--ink); background: var(--surface); border: 1px solid var(--line); border-top: 4px solid var(--accent); border-radius: 8px; }
+  #method-help::backdrop { background: var(--scrim); }
 </style>
 </head>
 <body>
@@ -276,6 +282,23 @@
         <section class="method" aria-labelledby="method">
           <h2 id="method">How the study worked</h2>
           <p>The researchers conducted a secondary analysis of pre-programming online survey data collected by a partner organization across 42 NCAA schools (Divisions I, II, and III). Athletes rated seven social issues on a 1 to 4 scale and rated seven social agents on 1 to 6 scales for general support, instrumental support (likelihood of seeking help for a problem), and approval of social justice activism. Group differences were tested with chi-square analyses (Tables 1 and 2) and repeated-measures ANOVAs (Table 3).</p>
+          <h3>Research terms in plain language</h3>
+          <details class="method-term">
+            <summary>Chi-square test</summary>
+            <div>
+              <p><strong>What it means.</strong> This test compares the counts in a table with the counts we would expect if two categories were unrelated.</p>
+              <p><strong>Why it fits this study.</strong> The researchers asked whether athletes who reported activism and those who did not classified issues differently. For each issue, they could compare how many people in each group counted it as a social justice cause, taking group size into account.</p>
+              <p class="locator"><a href="../../papers/inbox/Yannick/Collegiete%20atheltes.pdf#page=8">Statistical Analyses, pp. 170–171 (PDF pp. 8–9)</a></p>
+            </div>
+          </details>
+          <details class="method-term">
+            <summary>Repeated-measures ANOVA</summary>
+            <div>
+              <p><strong>What it means.</strong> This form of analysis of variance (ANOVA) compares averages while keeping track of which ratings came from the same person.</p>
+              <p><strong>Why it fits this study.</strong> For each source of support, the same athlete rated general support, help with a problem and approval of activism. Keeping those ratings together let the team ask whether the pattern across the three kinds of support differed between activists and other athletes.</p>
+              <p class="locator"><a href="../../papers/inbox/Yannick/Collegiete%20atheltes.pdf#page=9">Statistical Analyses, p. 171 (PDF p. 9)</a></p>
+            </div>
+          </details>
           <p><strong>How far the findings reach.</strong> Participating campuses had already agreed to partner on race and social-justice programming, so perceived support may be higher than at campuses without such initiatives. All measures were self-reported and cross-sectional, capturing baseline associations rather than causal effects over time.</p>
           <p class="locator"><span>Methods and Limitations, printed pp. 168 to 171 and 176 to 177 (PDF pp. 6 to 9 and 14 to 15).</span> <a class="pdf-action" href="../../papers/inbox/Yannick/Collegiete%20atheltes.pdf#page=6" aria-label="Open PDF at Methods, printed p. 168 (PDF p. 6)">Open PDF</a></p>
         </section>
@@ -779,5 +802,6 @@
   start.hidden = false;
 })();
 </script>
+<script src="../method-help.js"></script>
 </body>
 </html>
